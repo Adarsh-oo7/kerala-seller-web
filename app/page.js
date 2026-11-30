@@ -4,11 +4,14 @@ import { BRAND } from './lib/brand';
 const HOME_URL = `${BRAND.url}/`;
 
 export const metadata = {
-  title: 'Kerala Sellers: Online Store, Marketplace & Billing App from ₹99/mo',
+  title: 'Kerala Sellers: Best Affordable Ecommerce, POS Billing & Stock App from ₹99/mo',
   description:
-    'Sellers in Kerala: start your online business in Kerala from ₹99/month with 0% commission. Launch your own store link, take WhatsApp orders, manage inventory & POS billing.',
+    'Leading affordable ecommerce platform in Kerala: launch your own online store, POS billing system, stock management & seller admin panel from ₹99/month with 0% commission.',
   keywords: [
     'Kerala Sellers',
+    'affordable ecommerce platform kerala',
+    'best ecommerce platform in kerala',
+    'own online store kerala',
     'online business in kerala',
     'sellers in kerala',
     'sell online in kerala',
@@ -16,6 +19,9 @@ export const metadata = {
     'direct selling kerala',
     'online store builder kerala',
     'billing software kerala',
+    'pos billing system kerala',
+    'stock management software kerala',
+    'seller admin panel',
   ],
   alternates: {
     canonical: HOME_URL,
@@ -138,11 +144,12 @@ function HomeJsonLd() {
           description: 'Starter plan: ₹99/month, up to 50 products, 0% platform commission',
         },
         featureList: [
-          'Online Storefront (keralasellers.in/shop/yourname)',
-          'Mobile POS Bluetooth 58mm Thermal Billing',
-          'Live Unified Multi-Channel Inventory Sync',
+          'Own Branded Online Storefront (keralasellers.in/shop/yourname & custom subdomain)',
+          'Mobile POS Bluetooth 58mm/80mm Thermal Billing System (GST & Non-GST)',
+          'Live Unified Multi-Channel Stock, Supplier & Purchase Management',
+          'Complete 22-Module Seller Admin Panel (Orders, Expenses, Loyalty, Staff Roles)',
           'WhatsApp and Instagram Order Management Link',
-          'Android and iOS Mobile Store Management App',
+          'Android and iOS Mobile Store Management App & Camera Barcode Scanner',
           'Direct Razorpay UPI, Card & Net Banking Settlements',
           '0% Marketplace Commission on Orders',
         ],

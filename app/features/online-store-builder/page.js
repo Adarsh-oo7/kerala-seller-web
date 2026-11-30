@@ -129,6 +129,8 @@ export default function OnlineStoreBuilderPage() {
         <div className="seo-links-box">
           <p className="seo-links-box__title">Related Feature Pages</p>
           <ul className="seo-links-box__list">
+            <li><Link href="/affordable-ecommerce-kerala" style={{ fontWeight: 700, color: '#1a4845' }}>Affordable Ecommerce Platform</Link></li>
+            <li><Link href="/features/seller-admin-panel" style={{ fontWeight: 700, color: '#1a4845' }}>Seller Admin Panel</Link></li>
             <li><Link href="/features/pos-billing-software">POS Billing Software</Link></li>
             <li><Link href="/features/order-management">Order Management</Link></li>
             <li><Link href="/features/inventory-management">Inventory Sync</Link></li>

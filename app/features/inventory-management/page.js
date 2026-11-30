@@ -26,12 +26,12 @@ const problems = [
 ];
 
 const features = [
-  { icon: <Package size={24} color="#1a4845" />, title: 'Real-Time Stock Tracking', desc: 'Set quantity per product. Every sale auto-deducts from stock. Always accurate, always live.' },
+  { icon: <Package size={24} color="#1a4845" />, title: 'Real-Time Online + POS Stock Sync', desc: 'Set quantity per product. Every online order or walk-in counter bill auto-deducts from the same master stock instantly.' },
   { icon: <Bell size={24} color="#1a4845" />, title: 'Low-Stock Alerts', desc: 'Set thresholds. Get notified before you run out — not after disappointing a customer.' },
   { icon: <Slash size={24} color="#1a4845" />, title: 'Auto Out-of-Stock Badges', desc: 'When stock hits zero, the product automatically shows as unavailable. Customers cannot order what you do not have.' },
-  { icon: <Layers size={24} color="#1a4845" />, title: 'Variant Stock Management', desc: 'Track stock for each size, colour, or variant independently. Sell small/medium/large separately.' },
-  { icon: <BarChart3 size={24} color="#1a4845" />, title: 'Stock Overview Dashboard', desc: 'See all products and their current stock levels at a glance. Spot what needs restocking immediately.' },
-  { icon: <Smartphone size={24} color="#1a4845" />, title: 'Update Stock on Mobile App', desc: 'Restock after a supply run or counter sale? Update product quantities in real time directly from the Kerala Sellers mobile app.' },
+  { icon: <Layers size={24} color="#1a4845" />, title: 'Variant & Nested Category Stock', desc: 'Track stock for each size, colour, or weight variant independently across multi-level categories.' },
+  { icon: <BarChart3 size={24} color="#1a4845" />, title: 'Stock Movement History & Audit Logs', desc: 'Full timestamped history of every stock change, restock, counter sale, and order deduction with user attribution.' },
+  { icon: <Store size={24} color="#1a4845" />, title: 'Suppliers, Purchases & Multi-Branch Locations', desc: 'Manage your supplier directory, record inward purchase bills, print product barcodes, and track inventory across shop branches.' },
 ];
 
 export default function InventoryManagementPage() {
@@ -152,6 +152,8 @@ export default function InventoryManagementPage() {
         <div className="seo-links-box">
           <p className="seo-links-box__title">Related Feature Pages</p>
           <ul className="seo-links-box__list">
+            <li><Link href="/affordable-ecommerce-kerala" style={{ fontWeight: 700, color: '#1a4845' }}>Affordable Ecommerce Platform</Link></li>
+            <li><Link href="/features/seller-admin-panel" style={{ fontWeight: 700, color: '#1a4845' }}>Seller Admin Panel</Link></li>
             <li><Link href="/features/online-store-builder">Store Builder</Link></li>
             <li><Link href="/features/pos-billing-software">POS Billing Software</Link></li>
             <li><Link href="/features/order-management">Order Management</Link></li>

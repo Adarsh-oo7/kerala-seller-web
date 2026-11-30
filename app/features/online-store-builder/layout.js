@@ -20,9 +20,17 @@ const features = [
 ];
 
 export const metadata = {
-  title: 'Online Store Builder in Kerala, No Code | Kerala Sellers',
+  title: 'Affordable Online Store Builder in Kerala from ₹99/mo | Own Ecommerce Store',
   description:
-    'Build your own online store in 10 minutes, no coding. Share one link, take orders and UPI payments with 0% commission. From ₹99/month.',
+    'Build your own affordable ecommerce store in 10 minutes with 0% commission. Custom subdomain, UPI checkout, POS billing, stock sync & admin panel from ₹99/month.',
+  keywords: [
+    'online store builder kerala',
+    'affordable ecommerce website builder',
+    'own online store kerala',
+    'no code ecommerce builder india',
+    'cheap online shop maker kerala',
+    'zero commission ecommerce store',
+  ],
   alternates: {
     canonical: PAGE_URL,
     languages: { 'en-IN': PAGE_URL, 'x-default': PAGE_URL },

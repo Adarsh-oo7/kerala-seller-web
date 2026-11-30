@@ -86,12 +86,15 @@ export function organizationJsonLd() {
       { '@type': 'Country', name: 'India' },
     ],
     knowsAbout: [
-      'E-commerce for small businesses',
+      'Affordable e-commerce platform for small businesses',
+      'Online store builder with custom subdomains',
+      'POS billing software and Bluetooth thermal printing',
+      'Real-time stock, inventory, supplier and purchase management',
+      'Seller admin panel and retail ERP software',
       'Instagram seller tools',
-      'WhatsApp commerce',
+      'WhatsApp commerce and order management',
       'Zero commission marketplace',
-      'Kerala local products',
-      'Online store builder',
+      'Kerala local products and direct selling',
     ],
     contactPoint: [
       {

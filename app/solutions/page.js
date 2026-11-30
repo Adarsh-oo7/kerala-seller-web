@@ -46,10 +46,12 @@ const sellerTypes = [
 ];
 
 const tools = [
+  { href: '/affordable-ecommerce-kerala', icon: <Store size={24} color="#1a4845" />, label: 'Affordable Ecommerce Platform', desc: 'Your own branded online store from ₹99/mo with 0% commission' },
   { href: '/features/online-store-builder', icon: <Store size={24} color="#1a4845" />, label: 'Online Store Builder', desc: 'Your own store link in 10 minutes (keralasellers.in/shop/name)' },
   { href: '/features/pos-billing-software', icon: <Printer size={24} color="#1a4845" />, label: 'POS Billing Software', desc: 'Turn your phone into a Bluetooth thermal billing machine' },
+  { href: '/features/inventory-management', icon: <Package size={24} color="#1a4845" />, label: 'Stock & Inventory ERP', desc: 'Live online + POS stock sync, stock history, suppliers & purchases' },
+  { href: '/features/seller-admin-panel', icon: <CheckCircle2 size={24} color="#1a4845" />, label: '22-Module Seller Admin Panel', desc: 'Orders, expenses, loyalty points, barcodes, staff roles & reports' },
   { href: '/features/order-management', icon: <CheckCircle2 size={24} color="#1a4845" />, label: 'Order Management', desc: 'All Instagram, WhatsApp & counter orders in one dashboard' },
-  { href: '/features/inventory-management', icon: <Package size={24} color="#1a4845" />, label: 'Inventory Sync', desc: 'Counter sales automatically update online stock in real time' },
 ];
 
 const journey = [

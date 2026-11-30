@@ -1042,11 +1042,13 @@ export default function SellerLanding() {
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
             {[
+              { href: '/affordable-ecommerce-kerala', label: 'Affordable Ecommerce Platform' },
+              { href: '/features/seller-admin-panel', label: 'Seller Admin Panel (22 Tools)' },
               { href: '/features', label: 'All Features & Add-ons' },
               { href: '/features/online-store-builder', label: 'Store Builder' },
               { href: '/features/pos-billing-software', label: 'POS Billing Software' },
               { href: '/features/order-management', label: 'Order Management' },
-              { href: '/features/inventory-management', label: 'Inventory Management' },
+              { href: '/features/inventory-management', label: 'Stock & Inventory Management' },
               { href: '/faq', label: 'FAQ' },
               { href: '/sell-online-kerala', label: 'Sell Online in Kerala' },
             ].map(item => (

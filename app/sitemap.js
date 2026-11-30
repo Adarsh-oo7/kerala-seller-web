@@ -1,35 +1,35 @@
 import { BRAND } from './lib/brand';
 
-const CONTENT_UPDATED = new Date('2026-10-24');
+const CONTENT_UPDATED = new Date('2026-11-22');
 const LEGAL_UPDATED = new Date('2026-09-01');
 
 export default function sitemap() {
   const now = new Date();
 
   return [
-    // ── Core seller-facing pages ──
+    // ── Core seller-facing & pillar pages ──
     { url: `${BRAND.url}/`,                              lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 1.0 },
+    { url: `${BRAND.url}/affordable-ecommerce-kerala`,   lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.95 },
     { url: `${BRAND.url}/sell-online-kerala`,            lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.95 },
     { url: `${BRAND.url}/register/seller`,               lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.85 },
     { url: `${BRAND.url}/list-your-business-kerala`,     lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.85 },
 
-    // ── Features hub ──
+    // ── Features hub & core system pages ──
     { url: `${BRAND.url}/features`,                      lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
+    { url: `${BRAND.url}/features/seller-admin-panel`,   lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
+    { url: `${BRAND.url}/features/online-store-builder`, lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/features/pos-billing-software`, lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/features/inventory-management`, lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/features/order-management`,     lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BRAND.url}/mobile-app`,                    lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
 
     // ── Seller persona pages ──
     { url: `${BRAND.url}/for/instagram-sellers`,         lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/for/whatsapp-sellers`,          lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/for/social-media-sellers`,      lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.8 },
-    { url: `${BRAND.url}/for/small-businesses`,          lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.8 },
+    { url: `${BRAND.url}/for/small-businesses`,          lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/for/home-businesses`,           lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/for/resellers`,                 lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.8 },
-
-    // ── Feature pages ──
-    { url: `${BRAND.url}/features/online-store-builder`, lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${BRAND.url}/features/pos-billing-software`, lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.85 },
-    { url: `${BRAND.url}/features/order-management`,     lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.75 },
-    { url: `${BRAND.url}/features/inventory-management`, lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.75 },
 
     // ── FAQ ──
     { url: `${BRAND.url}/faq`,                           lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.75 },

@@ -42,6 +42,12 @@ const DesktopNav = () => (
           <Link href="/features" className="nav-dropdown-item nav-dropdown-item--primary">
             All Features &amp; Add-ons
           </Link>
+          <Link href="/affordable-ecommerce-kerala" className="nav-dropdown-item" style={{ fontWeight: 700, color: '#059669' }}>
+            🛒 Affordable Ecommerce Platform
+          </Link>
+          <Link href="/features/seller-admin-panel" className="nav-dropdown-item" style={{ fontWeight: 700, color: '#1a4845' }}>
+            🎛️ Seller Admin Panel (22 Tools)
+          </Link>
           <Link href="/mobile-app" className="nav-dropdown-item" style={{ fontWeight: 700, color: '#1a4845' }}>
             📱 Mobile App (Android/iOS)
           </Link>
@@ -178,6 +184,14 @@ const MobileMenu = ({ isOpen, onClose }) => {
           </Link>
           <Link href="/features" className="mobile-nav-item" onClick={onClose} style={{ paddingLeft: 32, fontSize: '0.9rem', fontWeight: 600, color: '#059669' }}>
             <span className="nav-left">✨ Features &amp; Add-ons</span>
+            <ChevronRight size={14} />
+          </Link>
+          <Link href="/affordable-ecommerce-kerala" className="mobile-nav-item" onClick={onClose} style={{ paddingLeft: 32, fontSize: '0.9rem', fontWeight: 700, color: '#1a4845' }}>
+            <span className="nav-left">🛒 Affordable Ecommerce</span>
+            <ChevronRight size={14} />
+          </Link>
+          <Link href="/features/seller-admin-panel" className="mobile-nav-item" onClick={onClose} style={{ paddingLeft: 32, fontSize: '0.9rem', fontWeight: 700, color: '#1a4845' }}>
+            <span className="nav-left">🎛️ Seller Admin Panel</span>
             <ChevronRight size={14} />
           </Link>
           <Link href="/features/pos-billing-software" className="mobile-nav-item" onClick={onClose} style={{ paddingLeft: 32, fontSize: '0.9rem' }}>

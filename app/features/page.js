@@ -568,15 +568,18 @@ export default function FeaturesPage() {
         <div className="seo-links-box">
           <p className="seo-links-box__title">Deep-Dive Feature Pages &amp; Persona Guides</p>
           <ul className="seo-links-box__list">
+            <li><Link href="/affordable-ecommerce-kerala" style={{ fontWeight: 700, color: '#1a4845' }}>Affordable Ecommerce Platform</Link></li>
+            <li><Link href="/features/seller-admin-panel" style={{ fontWeight: 700, color: '#1a4845' }}>Seller Admin Panel (22 Modules)</Link></li>
             <li><Link href="/mobile-app" style={{ fontWeight: 700, color: '#1a4845' }}>Kerala Sellers Mobile App</Link></li>
             <li><Link href="/features/online-store-builder">Store Builder</Link></li>
+            <li><Link href="/features/pos-billing-software">POS Billing System</Link></li>
             <li><Link href="/features/order-management">Order Management</Link></li>
-            <li><Link href="/features/inventory-management">Inventory Sync</Link></li>
+            <li><Link href="/features/inventory-management">Stock &amp; Inventory Sync</Link></li>
             <li><Link href="/for/instagram-sellers">Instagram Sellers</Link></li>
             <li><Link href="/for/whatsapp-sellers">WhatsApp Sellers</Link></li>
             <li><Link href="/for/small-businesses">Small Businesses</Link></li>
             <li><Link href="/for/home-businesses">Home Businesses</Link></li>
-            <li><Link href="/features">All Solutions</Link></li>
+            <li><Link href="/solutions">Business Solutions</Link></li>
             <li><Link href="/faq">FAQ</Link></li>
             <li><Link href="/sell-online-kerala">Sell Online in Kerala</Link></li>
           </ul>

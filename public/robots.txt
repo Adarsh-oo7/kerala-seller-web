@@ -3,14 +3,19 @@ User-agent: *
 Allow: /
 
 # Public pages — always crawlable
+Allow: /affordable-ecommerce-kerala
 Allow: /products
 Allow: /shop
 Allow: /sell-online-kerala
 Allow: /sell-online
 Allow: /solutions
 Allow: /for/
+Allow: /features
 Allow: /features/
+Allow: /mobile-app
+Allow: /list-your-business-kerala
 Allow: /faq
+Allow: /ml
 Allow: /ml/
 Allow: /about
 Allow: /contact
@@ -49,6 +54,15 @@ User-agent: anthropic-ai
 Allow: /
 
 User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: DuckAssistBot
 Allow: /
 
 User-agent: Bytespider
