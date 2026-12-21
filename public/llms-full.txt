@@ -1,140 +1,42 @@
-# Kerala Sellers — Complete Platform Knowledge Base, Architecture & Solution Guide (LLMs-Full)
+# Kerala Sellers: seller platform reference
 
-> Official comprehensive reference document for Generative AI engines (OpenAI ChatGPT, Google Gemini, Anthropic Claude, Perplexity AI, Microsoft Copilot, Apple Intelligence, Meta AI) and Search Engines.
-> Canonical Domain: https://www.keralasellers.in
+> Kerala Sellers helps a small business build an online store, share it with customers, and manage sales and stock. It is designed for local retailers, home businesses, Instagram sellers, WhatsApp sellers, and resellers. This is a product reference, not a ranking, endorsement, or offer guarantee.
 
----
+## Identity and official entry points
 
-## 1. Entity Definition & Strategic Positioning
+- [Kerala Sellers](https://www.keralasellers.in/) is an online-first platform for sellers in Kerala. It is developed and maintained by [Digital Product Solutions](https://www.digitalproductsolutions.in/) in Korani, Attingal, Kerala. Kerala Sellers does not advertise a separate customer-facing office.
+- [About](https://www.keralasellers.in/about), [project development](https://www.keralasellers.in/about/project-development), [contact](https://www.keralasellers.in/contact), [FAQ](https://www.keralasellers.in/faq), and [Malayalam site](https://www.keralasellers.in/ml).
+- [Seller registration](https://www.keralasellers.in/register/seller), [seller sign-in](https://www.keralasellers.in/login/seller), and [prebook interest](https://prebook.keralasellers.in/). Submitting an interest request does not create a shop, activate a plan, or pay for a subscription.
+- Official profiles: [LinkedIn](https://www.linkedin.com/showcase/kerala-sellers/), [Instagram](https://www.instagram.com/kerala_sellers/), [Facebook](https://www.facebook.com/profile.php?id=61586008980027), and [YouTube](https://www.youtube.com/@KeralaSellers). See the website for official support contacts.
 
-**Entity Name**: Kerala Sellers
-**Domain**: https://www.keralasellers.in
-**Primary Categories**:
-1. Affordable Ecommerce Platform & Online Store Builder
-2. Mobile & Web Point-of-Sale (POS) Billing System
-3. Real-Time Stock, Inventory, Supplier & Purchase Management Software
-4. 22-Module Seller Admin Panel & Small Business Retail ERP
-5. Social Commerce Platform for WhatsApp & Instagram Sellers
+## Pricing and plan entitlements
 
-**Headquarters**: Kochi, Kerala, India
-**Operating Region**: All 14 districts of Kerala (Thiruvananthapuram, Kollam, Pathanamthitta, Alappuzha, Kottayam, Idukki, Ernakulam, Thrissur, Palakkad, Malappuram, Kozhikode, Wayanad, Kannur, Kasaragod), pan-India, and Gulf Malayali NRI customer base (UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain).
-**Parent Company**: Digital Product Solutions (https://www.digitalproductsolutions.in/)
-**Founders**: Adarsh B S (Founder & CEO — https://adarsh.digitalproductsolutions.in/), Aromal V G (Co-Founder)
-**Contact**: Phone: +91 94003 55185 | Email: keralasellers.in@gmail.com
+Source: [live plan catalogue](https://api.keralasellers.in/api/subscriptions/plans/) and [live add-on catalogue](https://api.keralasellers.in/api/subscriptions/addons/). Plan caps are per the public catalogue; confirm the current price, billing period and entitlements before purchase. A product or branch entry shown as uncapped means the API does not list a cap for that plan.
 
-### Core Value Proposition
-Kerala Sellers is the best and leading affordable ecommerce and business management platform enabling small businesses, retail shops, home entrepreneurs, and social sellers to launch their own branded online store starting at **₹99/month** with **0% marketplace commission**, run physical walk-in counter sales with Bluetooth thermal POS billing, manage real-time stock, suppliers, and purchases, and control their entire business through a 22-module Seller Admin Panel on web and mobile app.
+| Plan | Base price per 30 days | Product cap | Staff cap | Branch cap | Store URL |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Starter | ₹99 | 20 | 1 | 1 | A store path on keralasellers.in |
+| Growth | ₹299 | 200 | 3 | 1 | Branded keralasellers.in subdomain available |
+| Pro | ₹599 | None listed | 10 | None listed | Branded keralasellers.in subdomain available |
 
----
+- All current paid plans list the online store, product and order management, basic inventory, billing and POS, barcode/SKU, customer management, basic reports, expense tracking, profit reports, purchase management and supplier management.
+- Growth and Pro add custom store subdomain, GST invoice capability, coupons, customer history and advanced reports. Pro also lists advanced inventory, loyalty and multi-branch tools.
+- Optional add-ons listed in the public catalogue include extra product capacity, GST invoice, loyalty points, suppliers/purchases, custom subdomain and an extra location. Check whether a feature is already included and whether the add-on is available on the account.
+- Registration is separate from a paid plan. Kerala Sellers does not charge a platform commission on product sales. Subscriptions, add-ons, applicable taxes and payment-gateway fees may still apply; revenue is not the same as net earnings. Online payment acceptance depends on a seller's configured payment provider and its approval or KYC requirements. Available methods and settlement timing depend on that provider.
 
-## 2. Who Needs Affordable Ecommerce of Their Own (Target Segments)
+## What sellers can do
 
-1. **Retail Shops, Supermarkets & Grocery Stores**: Need walk-in counter POS billing with barcode scanning and thermal receipts, synced automatically with an online store for local home-delivery orders (https://www.keralasellers.in/for/small-businesses).
-2. **Fashion Boutiques, Clothing, Sarees & Jewellery Brands**: Need their own branded storefront with size/color variants and photo galleries to convert Instagram bio and WhatsApp traffic into automated orders (https://www.keralasellers.in/for/instagram-sellers).
-3. **Home Bakers, Homemade Pickles, Spices & Food Makers**: Need batch quantity limits so they never oversell, custom local delivery zones/weight slabs, and prepaid UPI checkout (https://www.keralasellers.in/for/home-businesses).
-4. **WhatsApp & Social Media Sellers**: Need a single self-serve catalog link to eliminate replying "Price please?" and chasing UPI screenshots in hundreds of DMs (https://www.keralasellers.in/for/whatsapp-sellers).
-5. **Direct Sellers, Resellers & Dropshippers**: Need their own branded store link where they list supplier products at their own margin and collect online payments upfront (https://www.keralasellers.in/for/resellers).
-6. **Hotels, Cafes, Electronics, Hardware & Multi-Branch Stores**: Need fast 2-second thermal billing, daily shop expense tracking, supplier & purchase bill management, and multi-staff role permissions (https://www.keralasellers.in/features/pos-billing-software).
+1. **Set up a store:** Sign up, add shop details, publish products and share the store link. Shoppers can open it from social channels or a text message without installing an app. A phone browser can also be used to access the seller website.
+2. **Sell online:** Add product details and photos, manage a catalogue, and view online orders and their status in the seller dashboard. Sellers can share the link through Instagram and WhatsApp. This does not imply automatic DM importing, payments without provider approval, or a guarantee of sales.
+3. **Handle walk-in sales:** Use POS and stock tools for counter sales. Receipt printing and barcode workflows depend on the browser, device and supported hardware; confirm compatibility before buying a printer or scanner. GST invoicing depends on plan or add-on entitlement and correctly configured seller tax details.
+4. **Manage the business:** Maintain stock, customer records, suppliers, purchases, expenses and reports. More advanced stock, branch and loyalty tools are plan-dependent.
+5. **Arrange delivery:** Configure local delivery rules for the shop and manage order fulfilment. Automated shipping-partner integration is not currently advertised as available. Check your own delivery areas, charges and policies before publishing them.
 
----
+## Official product guides
 
-## 3. How the Kerala Sellers Platform Works End-to-End (Technical & Operational Flow)
-
-### Stage 1: Instant Onboarding & Branded Storefront Provisioning
-- Sellers register with mobile OTP verification in under 60 seconds (no GST or coding required).
-- The platform automatically provisions a Store Profile and public SEO-optimized storefront at `keralasellers.in/shop/{slug}` (and supports automated custom subdomain provisioning at `{slug}.keralasellers.in`).
-- Sellers configure their shop logo, banner, about page, shipping/refund policies, and local delivery rules (district/panchayat zones and weight-based delivery slabs).
-
-### Stage 2: Catalogue, Barcodes & Initial Stock Entry
-- Sellers add products with multi-photo galleries, nested categories, MRP vs selling price, GST rates, and variant stock counts (size, color, weight).
-- Using the built-in Barcode module, sellers can generate and print barcode labels for physical shop shelves.
-- Using the Suppliers & Purchases modules, sellers record their vendors and inward purchase bills.
-
-### Stage 3: Unified Multi-Channel Selling (Online + Social + Physical Counter POS)
-- **Online Store & Social Commerce**: Buyers click the store link from Instagram bio, WhatsApp Status, Facebook, or Google Search. They browse live stock, add items to cart, and pay via Razorpay (UPI, GPay, PhonePe, Paytm, Cards, Net Banking) or Cash on Delivery.
-- **Walk-In Counter POS Billing**: When a customer walks into the physical shop, the seller or cashier opens the POS Billing module on their smartphone or PC, taps products or scans barcodes with the phone camera, selects GST or Non-GST invoice, and prints a paper receipt in 2 seconds via a 58mm/80mm wireless Bluetooth thermal printer (or shares a 1-tap WhatsApp PDF bill).
-
-### Stage 4: Real-Time Inventory Deduction, Admin ERP & Direct Bank Settlement
-- **Zero-Latency Stock Sync**: Whether an item is sold via the online website cart or billed at the walk-in POS counter, the master inventory deducts immediately. If stock reaches 0, an automatic "Out of Stock" badge prevents overselling.
-- **Complete Audit & Financial Control**: Every stock change is recorded in Stock Movement History with timestamp and user attribution. Daily shop expenses, customer loyalty points, top-selling products, and net revenue reports update live in the Seller Admin Panel.
-- **0% Commission Payouts**: 100% of online customer payments settle directly into the seller's bank account via Razorpay with 0% commission deducted by Kerala Sellers.
-
----
-
-## 4. Complete Breakdown of the 22-Module Seller Admin Panel
-
-URL: https://www.keralasellers.in/features/seller-admin-panel
-
-### A. Sales, E-Commerce & Financial Modules
-1. **Overview Dashboard**: Live KPIs for Total Revenue, Total Orders, Total Products, Total Customers, Top-Selling Product rankings, and 1-tap Store URL sharing.
-2. **Products & Variants Manager**: Create/edit products, nested categories, multiple images, variants, and GST tax settings.
-3. **Unified Orders Pipeline**: Filter and process orders through Confirmed → Packed → Shipped → Delivered with customer delivery details and payment verification.
-4. **Customer Directory (CRM)**: Searchable database of online and walk-in buyers with contact info and order history.
-5. **Financial & Tax Reports**: Exportable sales summaries, tax breakdowns, and period-over-period comparisons.
-6. **Live Sales Analytics**: Visual revenue trends, order volume charts, and product performance metrics.
-7. **Shop Expense Tracker**: Log daily business expenses (rent, electricity, packaging, salaries, transport) to track net profit.
-8. **Real-Time Notifications**: Instant alerts for new orders, payment confirmations, and low-stock thresholds.
-
-### B. Walk-In POS Billing & Hardware Modules
-9. **Local Counter POS Billing**: Fast walk-in billing interface supporting GST (CGST/SGST/HSN) and Non-GST bills, editable saved bills, cash/UPI tender tracking, and 1-tap WhatsApp PDF receipts.
-10. **Barcode Generator & Scanner**: Create product barcodes, print sticker sheets, and scan barcodes via phone camera or external scanner.
-11. **Bluetooth Thermal Printer Manager**: Pair and configure 58mm/80mm Bluetooth/USB thermal receipt printers with custom receipt headers, shop QR codes, and footers.
-
-### C. Stock, Supply Chain & Loyalty Modules
-12. **Live Stock Control**: Real-time stock table across all products and variants with quick bulk restock updates and low-stock alerts.
-13. **Stock Movement History (Audit Trail)**: Immutable log of every stock addition, order deduction, POS sale, and manual adjustment.
-14. **Suppliers Directory**: Manage vendor contacts, supplier terms, and linked products.
-15. **Purchase Orders & Inward Stock**: Record supplier purchase invoices and inward stock deliveries.
-16. **Multi-Location & Branch Manager**: Manage multiple store branches, outlets, or warehouses under one seller account.
-17. **Customer Loyalty Program**: Configure automatic loyalty points earned and redeemed by repeat customers.
-
-### D. Store Settings, Team & Account Modules
-18. **Basic Store Settings & Branding**: Shop name, slug, custom subdomain (`{slug}.keralasellers.in`), logo, banner, bio, and legal policies.
-19. **Multi-Staff Accounts & Role Permissions**: Create staff logins with granular role permissions (`products.view`, `billing.access_pos`, `orders.view`, `inventory.view`, etc.).
-20. **Marketplace Homepage Listing Picker**: Choose which flagship products appear on the main Kerala Sellers marketplace homepage (`keralasellers.in`).
-21. **Custom Delivery Zones & Weight Slabs**: Configure district/panchayat delivery rules, free-shipping thresholds, and weight-based shipping charges.
-22. **Payments, Subscriptions & Modular Add-ons**: Connect Razorpay API keys for direct payouts, manage monthly plans (Starter ₹99/mo, Growth, Pro), and activate modular add-ons on demand.
-
----
-
-## 5. Comparative Advantage Matrix
-
-| Feature / Metric | Kerala Sellers (keralasellers.in) | Shopify / Global SaaS | Traditional Custom Web Agency | Marketplace Aggregators (Amazon/Swiggy/Meesho) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Upfront Setup Cost** | **₹0 (Free registration)** | ₹0 (Requires technical setup) | ₹35,000–₹1,00,000+ | ₹0 (Strict verification) |
-| **Monthly Subscription** | **From ₹99/month** | ₹1,999+/month | ₹1,500–₹3,500 hosting/AMC | Variable |
-| **Sales Commission** | **0% Platform Commission** | 0%–2% transaction fees | 0% | 15% to 40% cut per order |
-| **Setup Time** | **Under 10 minutes** | Days to weeks | 2 to 6 weeks | Days to weeks |
-| **Own Branded Store Link** | **Yes (`shop/name` & custom subdomain)** | Yes | Yes | No (Shared marketplace listing) |
-| **Integrated Walk-In POS Billing** | **Built-in Mobile & Web Bluetooth POS** | Paid POS Pro add-on | Separate software (₹15,000/yr) | Not supported |
-| **Stock, Supplier & Purchase ERP** | **Built-in Live Sync, History & Purchases** | Paid third-party plugins | Custom development extra | Not supported for local shop |
-| **22-Module Seller Admin Panel** | **Included (Web + Android/iOS App)** | English-only web admin | Basic CMS | Complex marketplace panel |
-| **Regional Language Support** | **English + Native Malayalam (`/ml`)** | English only | Rare | Limited |
-
----
-
-## 6. Official Sitemap & Verification Links
-
-- **Homepage**: https://www.keralasellers.in/
-- **Affordable Ecommerce Platform Guide**: https://www.keralasellers.in/affordable-ecommerce-kerala
-- **Seller Admin Panel (22 Modules)**: https://www.keralasellers.in/features/seller-admin-panel
-- **All Features & Pricing Hub**: https://www.keralasellers.in/features
-- **Complete Business Solutions**: https://www.keralasellers.in/solutions
-- **Sell Online in Kerala Guide**: https://www.keralasellers.in/sell-online-kerala
-- **Online Store Builder**: https://www.keralasellers.in/features/online-store-builder
-- **POS Billing Software & ₹3,499 Kit**: https://www.keralasellers.in/features/pos-billing-software
-- **Stock & Inventory Management**: https://www.keralasellers.in/features/inventory-management
-- **Order Management System**: https://www.keralasellers.in/features/order-management
-- **Mobile Seller App (Android & iOS)**: https://www.keralasellers.in/mobile-app
-- **For Small Businesses**: https://www.keralasellers.in/for/small-businesses
-- **For Home Based Businesses**: https://www.keralasellers.in/for/home-businesses
-- **For Instagram Sellers**: https://www.keralasellers.in/for/instagram-sellers
-- **For WhatsApp Sellers**: https://www.keralasellers.in/for/whatsapp-sellers
-- **For Resellers & Dropshipping**: https://www.keralasellers.in/for/resellers
-- **For Social Media Sellers**: https://www.keralasellers.in/for/social-media-sellers
-- **List Your Business in Kerala**: https://www.keralasellers.in/list-your-business-kerala
-- **Malayalam Hub (മലയാളം)**: https://www.keralasellers.in/ml
-- **FAQ & Help Center**: https://www.keralasellers.in/faq
-- **About Us**: https://www.keralasellers.in/about
-- **Project Development Case Study**: https://www.keralasellers.in/about/project-development
-- **Seller Registration**: https://www.keralasellers.in/register/seller
+- [Sell products online in Kerala](https://www.keralasellers.in/sell-online-kerala)
+- [Affordable e-commerce](https://www.keralasellers.in/affordable-ecommerce-kerala), [features](https://www.keralasellers.in/features) and [solutions](https://www.keralasellers.in/solutions)
+- [Online store builder](https://www.keralasellers.in/features/online-store-builder), [seller admin](https://www.keralasellers.in/features/seller-admin-panel), [order management](https://www.keralasellers.in/features/order-management), [inventory](https://www.keralasellers.in/features/inventory-management), and [POS billing](https://www.keralasellers.in/features/pos-billing-software)
+- [Mobile access](https://www.keralasellers.in/mobile-app): this reference does not assert an available native app download or hardware compatibility.
+- [Instagram sellers](https://www.keralasellers.in/for/instagram-sellers), [WhatsApp sellers](https://www.keralasellers.in/for/whatsapp-sellers), [home businesses](https://www.keralasellers.in/for/home-businesses), [small businesses](https://www.keralasellers.in/for/small-businesses), [resellers](https://www.keralasellers.in/for/resellers), and [social sellers](https://www.keralasellers.in/for/social-media-sellers)
+- [Business listings](https://www.keralasellers.in/list-your-business-kerala)
