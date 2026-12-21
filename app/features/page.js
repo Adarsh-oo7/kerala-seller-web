@@ -29,11 +29,11 @@ const faqs = [
   },
   {
     q: 'Is there really 0% commission on sales?',
-    a: 'Yes, 0% commission forever! Unlike Amazon, Flipkart, or Swiggy which take 15% to 40% per sale, Kerala Sellers charges only a flat monthly subscription. 100% of your earnings go straight to your bank account via Razorpay.',
+    a: 'Kerala Sellers charges 0% platform commission. A paid plan is required; gateway fees and applicable taxes may apply.',
   },
   {
     q: 'How affordable is Kerala Sellers compared to building a website?',
-    a: 'Building a custom website costs ₹20,000 to ₹1,00,000+ with recurring hosting fees. Kerala Sellers gives you a live online store in 10 minutes with free setup and low flat monthly plans starting at budget-friendly rates for small businesses.',
+    a: 'Kerala Sellers offers free registration and a Starter store from ₹99/month for up to 20 products. Gateway fees, taxes and optional extras may apply.',
   },
 ];
 
@@ -59,7 +59,7 @@ const coreFeatures = [
   {
     icon: <Store size={28} color="#1a4845" />,
     title: 'Branded Online Store Builder',
-    desc: 'Upload your shop logo, custom banner, store bio, and list products in 10 minutes. Share your store URL anywhere.',
+    desc: 'Upload your shop logo, custom banner, store bio, and list products at your own pace. Share your store URL anywhere.',
     tag: 'No Coding',
   },
   {
@@ -161,14 +161,14 @@ export default function FeaturesPage() {
             <span className="seo-hero__pill">✓ Custom Subdomains</span>
             <span className="seo-hero__pill">✓ Easy Shipping Partners</span>
             <span className="seo-hero__pill">✓ 100% Mobile Ready</span>
-            <span className="seo-hero__pill">✓ 0% Commission Forever</span>
+            <span className="seo-hero__pill">✓ 0% platform commission</span>
             <span className="seo-hero__pill">✓ POS Billing Add-on</span>
           </div>
 
           <div className="seo-hero__cta">
             <Link href="/register/seller" className="seo-btn-primary" id="features-hero-start-btn">
               <Store size={20} />
-              <span>Start Your Free Store Now →</span>
+              <span>Create Free Seller Account →</span>
             </Link>
             <Link href="/sell-online-kerala" className="seo-btn-secondary">
               <span>View Business Solutions</span>
@@ -332,7 +332,7 @@ export default function FeaturesPage() {
                 Works smoothly on Android and iPhone with zero app installation needed.
               </p>
               <Link href="/register/seller" className="seo-btn-primary" style={{ width: '100%', justifyContent: 'center' }}>
-                Try Mobile Store Free →
+                Create Free Seller Account →
               </Link>
             </div>
           </div>
@@ -422,7 +422,7 @@ export default function FeaturesPage() {
               0% Commission. Flat Monthly Plans.
             </h2>
             <p style={{ fontSize: '1rem', color: '#4b5563', maxWidth: 680, margin: '0 auto 12px' }}>
-              Pay only a fixed monthly plan for your store. Keep 100% of every sale. No revenue share, no hidden fees.
+              Pay only a fixed monthly plan for your store. 0% platform commission; payment-gateway fees, applicable taxes and selected add-ons are separate.
             </p>
             <p style={{ fontSize: '0.88rem', color: '#64748b', maxWidth: 720, margin: '0 auto 32px', lineHeight: 1.6 }}>
               ⚠️ Note: Razorpay payment gateway fees (typically ~2% + GST per transaction) apply when your customer pays online. These are charged by Razorpay, not Kerala Sellers. You can also collect cash on delivery at 0% fee.
@@ -448,7 +448,7 @@ export default function FeaturesPage() {
                 ))}
               </ul>
               <Link href="/register/seller" id="pricing-free-cta"
-                onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('seller_registration_start', { source: 'pricing_free_cta' })}
+                onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('seller_registration_cta_click', { source: 'pricing_free_cta' })}
                 style={{ display: 'block', textAlign: 'center', background: '#f1f5f9', color: '#1a4845', fontWeight: 700, padding: '12px', borderRadius: 12, textDecoration: 'none', fontSize: '0.95rem' }}>
                 Create Free Account
               </Link>
@@ -457,20 +457,20 @@ export default function FeaturesPage() {
             {/* STARTER PLAN */}
             <div style={{ background: '#fff', border: '2px solid #1a4845', borderRadius: 20, padding: '28px 24px', display: 'flex', flexDirection: 'column', gap: 16, position: 'relative' }}>
               <div style={{ position: 'absolute', top: -14, left: '50%', transform: 'translateX(-50%)', background: '#1a4845', color: '#a3e635', padding: '4px 16px', borderRadius: 20, fontSize: 12, fontWeight: 800, whiteSpace: 'nowrap' }}>
-                ⭐ Most Popular
+                Starter plan
               </div>
               <div>
                 <span style={{ background: '#f0fdf4', color: '#166534', padding: '4px 12px', borderRadius: 12, fontSize: 12, fontWeight: 700 }}>STARTER</span>
                 <div style={{ fontSize: '2rem', fontWeight: 900, color: '#1a4845', margin: '12px 0 2px' }}>₹99<span style={{ fontSize: '1rem', fontWeight: 400, color: '#64748b' }}>/month</span></div>
                 <div style={{ fontSize: '0.85rem', color: '#64748b' }}>billed monthly · cancel anytime</div>
                 <p style={{ fontSize: '0.88rem', color: '#374151', marginTop: 10, lineHeight: 1.5 }}>
-                  Starter plan: ₹99/month, excluding applicable payment-gateway charges and taxes. Includes up to 50 products. POS hardware and selected add-ons are charged separately.
+                  Starter plan: ₹99/month, excluding applicable payment-gateway charges and taxes. Includes up to 20 products. POS hardware and selected add-ons are charged separately.
                 </p>
               </div>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 8, fontSize: '0.88rem', color: '#374151' }}>
                 {[
                   'Live online store link',
-                  'Up to 50 products catalogue',
+                  'Up to 20 products catalogue',
                   'Order management dashboard',
                   'Real-time inventory sync',
                   'Razorpay UPI/card checkout support',
@@ -484,7 +484,7 @@ export default function FeaturesPage() {
               <Link href="/register/seller" id="pricing-starter-cta"
                 onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('start_99_store_click', { source: 'pricing_starter_cta' })}
                 style={{ display: 'block', textAlign: 'center', background: '#1a4845', color: '#a3e635', fontWeight: 800, padding: '13px', borderRadius: 12, textDecoration: 'none', fontSize: '1rem' }}>
-                Start Your ₹99 Store →
+                Create Free Seller Account →
               </Link>
             </div>
 
@@ -501,7 +501,7 @@ export default function FeaturesPage() {
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 8, fontSize: '0.88rem', color: '#374151' }}>
                 {[
                   'Custom subdomain (yourshop.keralasellers.in)',
-                  'POS & Billing (counter billing module)',
+                  'Extra capacity and selected upgraded features',
                   'Multi-staff logins',
                   'Extra product capacity',
                   'Barcode & thermal printer support',
@@ -526,7 +526,7 @@ export default function FeaturesPage() {
               <div style={{ color: 'rgba(255,255,255,0.8)', fontSize: '0.88rem', marginTop: 4 }}>58mm wireless thermal printer · paper rolls · setup guide · one-time purchase, no monthly rental</div>
             </div>
             <Link href="/features/pos-billing-software" id="pricing-pos-kit-cta"
-              onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('pos_kit_view', { source: 'pricing_section' })}
+              onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('pos_registration_cta_click', { source: 'pricing_section' })}
               style={{ display: 'inline-block', background: '#a3e635', color: '#1a4845', fontWeight: 800, padding: '12px 24px', borderRadius: 12, textDecoration: 'none', whiteSpace: 'nowrap' }}>
               View POS Kit Details →
             </Link>
@@ -535,7 +535,7 @@ export default function FeaturesPage() {
           {/* FINE PRINT / TERMS */}
           <div style={{ marginTop: 24, padding: '20px 24px', background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: 12, fontSize: '0.82rem', color: '#64748b', lineHeight: 1.8 }}>
             <p style={{ margin: '0 0 12px' }}>
-              <strong>Starter plan terms:</strong> Starter plan: ₹99/month, excluding applicable payment-gateway charges and taxes. Includes up to 50 products. POS hardware and selected add-ons are charged separately. Plans renew automatically each month; you can cancel anytime from your seller dashboard before your next billing date to avoid renewal. Unused subscription time is non-refundable.
+              <strong>Starter plan terms:</strong> Starter plan: ₹99/month, excluding applicable payment-gateway charges and taxes. Includes up to 20 products. POS hardware and selected add-ons are charged separately. Check the current plan terms and renewal options before subscribing.
             </p>
             <p style={{ margin: '0 0 12px' }}>
               <strong>Payment Gateway:</strong> Payment-gateway charges may apply according to the payment provider’s current pricing and applicable taxes. Please review the provider’s current terms before accepting payments. Kerala Sellers charges 0% marketplace commission on your sales.
@@ -559,7 +559,7 @@ export default function FeaturesPage() {
           "Whatever a seller is searching for — a store, an order tool, a way to sell on WhatsApp, a custom subdomain, or shipping partners — Kerala Sellers is the solution."
         </p>
         <Link href="/register/seller" className="seo-closer__cta" id="features-bottom-cta">
-          Create Your Free Online Store →
+          Create Free Seller Account →
         </Link>
       </section>
 

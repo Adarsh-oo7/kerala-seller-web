@@ -4,9 +4,9 @@ import { BRAND } from './lib/brand';
 const HOME_URL = `${BRAND.url}/`;
 
 export const metadata = {
-  title: 'Kerala Sellers | Online Store, POS Billing & Inventory',
+  title: 'Kerala Sellers | Sell Products Online in Kerala',
   description:
-    'Build an online store in Kerala, share your catalogue on WhatsApp and Instagram, and manage POS billing, orders and inventory from ₹99/month.',
+    'Sell products online in Kerala with your own store, POS billing and inventory. Create a free account; activate from ₹99/month for up to 20 products.',
   keywords: [
     'Kerala Sellers',
     'affordable ecommerce platform kerala',
@@ -96,7 +96,7 @@ function HomeJsonLd() {
         '@id': `${BRAND.url}/#software`,
         name: 'Kerala Sellers',
         applicationCategory: 'BusinessApplication',
-        operatingSystem: 'Web, Android, iOS',
+        operatingSystem: 'Web',
         description:
           'All-in-one business software, ecommerce store builder, and mobile POS billing platform for small businesses in Kerala. Plans start from ₹99/month with 0% marketplace commission.',
         url: BRAND.url,
@@ -105,15 +105,15 @@ function HomeJsonLd() {
           price: '99',
           priceCurrency: 'INR',
           billingDuration: 'P1M',
-          description: 'Starter plan: ₹99/month, up to 50 products, 0% platform commission',
+          description: 'Starter plan: ₹99/month, up to 20 products, 0% platform commission',
         },
         featureList: [
-          'Own Branded Online Storefront (keralasellers.in/shop/yourname & custom subdomain)',
+          'Own Branded Online Storefront (keralasellers.in/shop/yourname & custom subdomain on eligible plans)',
           'Mobile POS Bluetooth 58mm/80mm Thermal Billing System (GST & Non-GST)',
           'Live Unified Multi-Channel Stock, Supplier & Purchase Management',
           'Complete 22-Module Seller Admin Panel (Orders, Expenses, Loyalty, Staff Roles)',
           'WhatsApp and Instagram Order Management Link',
-          'Android and iOS Mobile Store Management App & Camera Barcode Scanner',
+          'Mobile Store Management and Barcode Scanner with compatible devices',
           'Direct Razorpay UPI, Card & Net Banking Settlements',
           '0% Marketplace Commission on Orders',
         ],
@@ -135,7 +135,7 @@ function HomeJsonLd() {
             name: 'How much does an online store cost on Kerala Sellers?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Registration is free. The Starter Plan is ₹99/month for up to 50 products with 0% marketplace commission. No coding is required to set up a store.',
+              text: 'Registration is free. The Starter Plan is ₹99/month for up to 20 products with 0% marketplace commission. No coding is required to set up a store.',
             },
           },
           {
@@ -151,7 +151,7 @@ function HomeJsonLd() {
             name: 'Can I use Kerala Sellers for shop billing and POS?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes. Kerala Sellers includes a built-in mobile POS billing system that connects via Bluetooth to 58mm/80mm thermal receipt printers, generating paper receipts in 2 seconds and automatically syncing offline stock with your online store.',
+              text: 'Yes. Kerala Sellers includes a built-in mobile POS billing system that connects via Bluetooth to 58mm/80mm thermal receipt printers, generating paper receipts with compatible hardware and automatically syncing offline stock with your online store.',
             },
           },
           {

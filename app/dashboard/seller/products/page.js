@@ -337,7 +337,7 @@ export default function ProductsPage() {
 
   const handleFormSubmit = () => {
     if (!editingProduct && typeof window !== 'undefined' && typeof window.ksTrack === 'function') {
-      window.ksTrack('first_product_added', { product_count: (products?.length || 0) + 1 });
+      window.ksTrack('seller_product_created');
     }
     handleCloseModal();
     fetchProducts();

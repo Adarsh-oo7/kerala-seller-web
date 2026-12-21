@@ -34,7 +34,7 @@ export default function AboutPage() {
           <div className="hero-cta">
             <Link href="/register/seller" className="primary-button">
               <Store className="storeicon" />
-              <span>Start Free Store Now</span>
+              <span>Create Free Seller Account</span>
             </Link>
             <Link href="/#what-is" className="secondary-button">
               <span>See how it works</span>
@@ -200,7 +200,7 @@ export default function AboutPage() {
           <div className="section-header">
             <h2 className="section-title">What stays the same</h2>
             <p className="section-subtitle">
-              0% commission. Your store link. Setup in about 10 minutes.
+              0% platform commission. Create a free account; activate a plan from ₹99/month.
             </p>
           </div>
 

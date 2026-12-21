@@ -528,7 +528,7 @@ export default function ProjectDevelopmentCaseStudyPage() {
             <div style={{ background: '#f8fafc', padding: '24px', textAlign: 'center' }}>
               <img
                 src="/assets/images/Banner/1.png"
-                alt="Kerala Sellers 10-Minute Merchant Store Creation Workflow"
+                alt="Kerala Sellers Merchant store creation workflow"
                 style={{
                   maxWidth: '100%',
                   height: 'auto',
@@ -560,7 +560,7 @@ export default function ProjectDevelopmentCaseStudyPage() {
                 Zero Code Experience
               </span>
               <h3 style={{ fontSize: '1.4rem', color: '#1a4845', margin: '0 0 14px', fontWeight: 700 }}>
-                10-Minute Instant Setup for Local Sellers
+                Guided setup for local sellers
               </h3>
               <p style={{ fontSize: '0.95rem', color: '#64748b', lineHeight: 1.6, margin: '0 0 20px' }}>
                 Rather than spending weeks configuring databases or DNS records, sellers enter their phone number, verify via OTP, set their shop name, upload products, and start accepting online orders within minutes.

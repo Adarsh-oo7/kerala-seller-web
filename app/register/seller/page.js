@@ -1,7 +1,7 @@
 // 'use client' directive is important for Next.js to treat this as a client-side component
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import axios from 'axios';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
@@ -57,11 +57,7 @@ const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL ||
 const REGISTER_API = `${API_BASE_URL}/user/register/`;
 const CHECK_EXISTS_API = `${API_BASE_URL}/user/check-exists/`;
 
-console.log(' Seller Register:', { 
-  API_BASE_URL, 
-  LOCAL: process.env.NEXT_PUBLIC_API_BASE_URL,
-  REGISTER_API 
-});
+
 
 
 
@@ -82,6 +78,7 @@ export default function RegisterSellerPage() {
         otp: '',
     });
     const router = useRouter();
+    const funnel = useRef({started:false, viewed:false, completed:false});
 
     // Firebase specific states
     const [recaptchaVerifier, setRecaptchaVerifier] = useState(null);
@@ -90,8 +87,9 @@ export default function RegisterSellerPage() {
     // Initialize reCAPTCHA Verifier
     useEffect(() => {
         // ── GA4: seller entered registration funnel ──
-        if (typeof window !== 'undefined' && typeof window.ksTrack === 'function') {
-          window.ksTrack('seller_registration_start');
+        if (!funnel.current.viewed && typeof window.ksTrack === 'function') {
+          funnel.current.viewed = true;
+          window.ksTrack('seller_registration_view');
         }
         if (typeof window !== 'undefined' && !recaptchaVerifier) {
 
@@ -102,23 +100,23 @@ export default function RegisterSellerPage() {
                     const verifier = new RecaptchaVerifier(auth, 'recaptcha-container', {
                         'size': 'invisible',
                         'callback': (response) => {
-                            console.log("reCAPTCHA callback fired!");
+
                         },
                         'expired-callback': () => {
-                            console.log("reCAPTCHA expired!");
+
                             setError('Security check expired. Please try sending OTP again.');
                         }
                     });
                     
                     verifier.render().then((widgetId) => {
-                        console.log("reCAPTCHA rendered with widget ID:", widgetId);
+
                         setRecaptchaVerifier(verifier);
                     }).catch(err => {
-                        console.warn("reCAPTCHA render skipped or failed:", err);
+
                     });
                 }
             } catch (e) {
-                console.error("Error initializing reCAPTCHA:", e);
+
             }
         }
         
@@ -214,7 +212,7 @@ export default function RegisterSellerPage() {
     // âœ… NEW: Check if seller exists before sending OTP
     const checkSellerExists = async () => {
         try {
-            console.log(' Checking if seller exists...');
+
             
             const response = await axios.post(CHECK_EXISTS_API, {
                 phone: formData.phone.trim(),
@@ -226,11 +224,11 @@ export default function RegisterSellerPage() {
                 }
             });
 
-            console.log(' Check result:', response.data);
+
             return response.data;
 
         } catch (err) {
-            console.error(' Check seller exists failed:', err);
+
             throw new Error('Failed to verify availability. Please try again.');
         }
     };
@@ -250,17 +248,21 @@ export default function RegisterSellerPage() {
             return;
         }
 
+        if (!funnel.current.started && typeof window.ksTrack === 'function') {
+            funnel.current.started = true;
+            window.ksTrack('seller_registration_start');
+        }
         setIsLoading(true);
 
         try {
             // âœ… STEP 1: Check if phone/email already exists
-            console.log(' Step 1: Checking if seller already exists...');
+
             
             const checkResult = await checkSellerExists();
             
             if (checkResult.exists) {
                 // âŒ Phone or email already exists
-                console.log(' Seller already exists:', checkResult.field);
+
                 
                 if (checkResult.field === 'phone') {
                     setValidationErrors(prev => ({
@@ -281,18 +283,19 @@ export default function RegisterSellerPage() {
             }
 
             // âœ… STEP 2: Phone and email are available - Send Firebase OTP
-            console.log(' Phone and email available. Sending Firebase OTP...');
+
             
             const phoneNumber = `+91${formData.phone.trim()}`;
-            console.log(' Sending OTP via Firebase for phone:', phoneNumber);
+
 
             const result = await signInWithPhoneNumber(auth, phoneNumber, recaptchaVerifier);
             setConfirmationResult(result);
-            console.log(' OTP sent successfully via Firebase');
+            if (typeof window.ksTrack === 'function') window.ksTrack('seller_otp_sent');
+
             setStep(2);
 
         } catch (err) {
-            console.error(' Error:', err);
+
             let errorMessage = 'Failed to send OTP. Please try again.';
 
             if (err.code === 'auth/invalid-phone-number') {
@@ -336,8 +339,8 @@ export default function RegisterSellerPage() {
             const user = userCredential.user;
 
             const firebaseIdToken = await user.getIdToken();
-            console.log(' Firebase OTP verified successfully. User UID:', user.uid);
-            console.log(' Firebase ID Token obtained.');
+
+
 
             const registrationData = {
                 phone: formData.phone.trim(),
@@ -349,11 +352,7 @@ export default function RegisterSellerPage() {
                 firebase_id_token: firebaseIdToken,
             };
 
-            console.log(' Sending registration data to Django:', {
-                ...registrationData,
-                password: '***hidden***',
-                firebase_id_token: '***hidden***'
-            });
+
 
             const response = await axios.post(REGISTER_API, registrationData, {
                 timeout: 15000,
@@ -362,10 +361,11 @@ export default function RegisterSellerPage() {
                 }
             });
 
-            console.log(' Registration successful (Django response):', response.data);
+
 
             // ── GA4: fire seller funnel event ──
-            if (typeof window !== 'undefined' && typeof window.ksTrack === 'function') {
+            if (!funnel.current.completed && typeof window.ksTrack === 'function') {
+              funnel.current.completed = true;
               window.ksTrack('seller_registration_complete', { method: 'phone_otp' });
             }
 
@@ -386,7 +386,7 @@ export default function RegisterSellerPage() {
             router.push('/login/seller?message=Shop created. Sign in with your phone and password.');
 
         } catch (err) {
-            console.error(' Firebase OTP or Django registration error:', err);
+
             let errorMessage = 'Registration failed. Please try again.';
 
             if (err.code === 'auth/invalid-verification-code') {
@@ -437,10 +437,11 @@ export default function RegisterSellerPage() {
             const phoneNumber = `+91${formData.phone.trim()}`;
             const result = await signInWithPhoneNumber(auth, phoneNumber, recaptchaVerifier);
             setConfirmationResult(result);
-            console.log(' New OTP sent successfully via Firebase');
+            if (typeof window.ksTrack === 'function') window.ksTrack('seller_otp_sent');
+
             setError('OTP has been resent to your phone');
         } catch (err) {
-            console.error(' Firebase Resend OTP error:', err);
+
             let errorMessage = 'Failed to resend OTP. Please try again.';
             if (err.code === 'auth/too-many-requests') {
                 errorMessage = 'Too many OTP resend attempts. Please wait before trying again.';
@@ -480,7 +481,7 @@ export default function RegisterSellerPage() {
                         <h1 className='sellerregistercardtitle' style={styles.title}>Create Seller Account</h1>
                         <p className='sellerregistercardsubtitle' style={styles.subtitle}>
                             {step === 1
-                                ? "Join Kerala Sellers and start selling your products online"
+                                ? "Create an account to explore the dashboard. Activate your store when ready."
                                 : "We've sent a verification code to your phone"}
                         </p>
                     </div>
@@ -495,10 +496,10 @@ export default function RegisterSellerPage() {
                         textAlign: 'left'
                     }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontWeight: 800, color: '#166534', fontSize: '0.88rem', marginBottom: 4 }}>
-                            <span>⚡ Launch Your Store in 10 Minutes</span>
+                            <span>Create your free seller account</span>
                         </div>
                         <p style={{ margin: 0, fontSize: '0.82rem', color: '#334155', lineHeight: 1.45 }}>
-                            Starter plan at <strong>₹99/month</strong> • <strong>0% marketplace commission</strong> • No GST required • Direct UPI payouts
+                            Register free. Activate an eligible online store from <strong>₹99/month for up to 20 products</strong>. Payment-gateway fees, taxes and optional add-ons apply separately. GST registration depends on your business requirements.
                         </p>
                     </div>
 

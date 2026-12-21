@@ -143,7 +143,7 @@ export default function OrderManagementPage() {
         <p className="seo-closer__quote">&ldquo;Whatever a seller is searching for — a store, an order tool, a way to sell on WhatsApp, or a way to grow — KeralaSellers is the solution.&rdquo;</p>
         <Link href="/register/seller" className="seo-btn-primary" id="om-bottom-cta" style={{ background: '#a3e635', color: '#1a4845' }}>
           <Store size={18} />
-          <span>Create Your Free Online Store →</span>
+          <span>Create Free Seller Account →</span>
         </Link>
       </section>
 

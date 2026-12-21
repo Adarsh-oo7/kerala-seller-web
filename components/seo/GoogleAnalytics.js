@@ -9,10 +9,8 @@
  *   ksTrack('start_99_store_click')
  *   ksTrack('seller_registration_start')
  *   ksTrack('seller_registration_complete')
- *   ksTrack('first_product_added')
- *   ksTrack('store_link_created')
- *   ksTrack('store_activated')
- *   ksTrack('first_order_received')
+ *   ksTrack('seller_product_created')
+ *   Activation and first-order events require verified backend transitions.
  *   ksTrack('paid_plan_started')
  *   ksTrack('pricing_view')
  *   ksTrack('pos_kit_view')
@@ -66,8 +64,9 @@ export default function GoogleAnalytics() {
 
   // Fire page_view on every client-side route change
   useEffect(() => {
-    if (typeof window !== 'undefined' && typeof window.gtag === 'function' && GA4_ID) {
-      window.gtag('config', GA4_ID, { page_path: pathname });
+    if (typeof window !== 'undefined' && window.ksAnalyticsReady && typeof window.gtag === 'function' && GA4_ID && window.ksLastPagePath !== pathname) {
+      window.ksLastPagePath = pathname;
+      window.gtag('event', 'page_view', { page_path: pathname });
     }
   }, [pathname]);
 
@@ -89,11 +88,16 @@ export default function GoogleAnalytics() {
             gtag('js', new Date());
             var isDebug = window.location.search.indexOf('debug_ga=true') !== -1;
             gtag('config', '${GA4_ID}', {
-              page_path: window.location.pathname,
+              send_page_view: false,
               anonymize_ip: true,
               cookie_flags: 'SameSite=None;Secure',
               debug_mode: isDebug
             });
+            window.ksAnalyticsReady = true;
+            if (window.ksLastPagePath !== window.location.pathname) {
+              window.ksLastPagePath = window.location.pathname;
+              gtag('event', 'page_view', {page_path: window.location.pathname});
+            }
             window.ksTrack = function(eventName, params) {
               try {
                 if (isDebug) console.log('[GA4 Event]', eventName, params);

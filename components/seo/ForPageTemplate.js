@@ -17,7 +17,7 @@ const videoTitles = {
   'small-businesses': 'Manage Your Shop & Orders From Your Phone',
   'social-media-sellers': 'Manage Orders From All Social Media Channels in One Place',
   resellers: 'Run Your Reselling Business From One Store Link',
-  'list-your-business-kerala': 'Put Your Kerala Business Online in 10 Minutes',
+  'list-your-business-kerala': 'Put Your Kerala Business Online',
 };
 
 const videoIds = {
@@ -67,12 +67,13 @@ export default function ForPageTemplate({ data, breadcrumbLabel }) {
           <div className="seo-hero__cta">
             <Link href="/register/seller" className="seo-btn-primary" id={`for-${slug}-start-btn`}>
               <Store size={18} />
-              <span>Create Your Free Store →</span>
+              <span>Create Free Seller Account →</span>
             </Link>
             <Link href="/sell-online-kerala" className="seo-btn-secondary">
               See How It Works
             </Link>
           </div>
+          <p style={{fontSize:"0.9rem",marginTop:12}}>Registration is free. Starter activation costs ₹99 for 30 days, up to 20 products; gateway charges, taxes and optional extras are separate.</p>
         </div>
       </section>
 
@@ -97,7 +98,7 @@ export default function ForPageTemplate({ data, breadcrumbLabel }) {
       {/* HOW IT WORKS STEPS */}
       <HowItWorksSteps
         title={`How ${breadcrumbLabel} Start & Grow with KeralaSellers`}
-        subtitle="No developer needed. No complicated software. Easy to manage 100% from your phone."
+        subtitle="No developer needed. No complicated software. Manage your store from a compatible phone."
       />
 
       {/* FEATURES / CAPABILITIES */}
@@ -162,7 +163,7 @@ export default function ForPageTemplate({ data, breadcrumbLabel }) {
         </p>
         <Link href="/register/seller" className="seo-btn-primary" id={`for-${slug}-bottom-cta`} style={{ background: '#a3e635', color: '#1a4845' }}>
           <Store size={18} />
-          <span>Create Your Free Online Store →</span>
+          <span>Create Free Seller Account →</span>
         </Link>
       </section>
 

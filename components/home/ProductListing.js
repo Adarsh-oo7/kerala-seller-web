@@ -115,7 +115,7 @@ function useInfiniteScroll(callback, hasMore, isLoading) {
   }, [callback, hasMore, isLoading]);
 }
 
-export default function ProductListing() {
+export default function ProductListing({catalogueLinks}) {
   const [products, setProducts] = useState([]);
   const [filteredProducts, setFilteredProducts] = useState([]);
   const [categories, setCategories] = useState([]);
@@ -602,6 +602,7 @@ export default function ProductListing() {
           These listings come from sellers who already take orders on Instagram and WhatsApp.
         </p>
         
+        {catalogueLinks}
         {/* ==========================================
             ðŸ”½ OLD SEARCH AND FILTERS - COMMENTED OUT
             ========================================== */}

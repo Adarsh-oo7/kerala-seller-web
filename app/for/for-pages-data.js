@@ -15,12 +15,12 @@ export const FOR_PAGES = {
       badge: '📱 For Social Media Sellers',
       h1: ['All-in-One Platform for ', 'Social Media Sellers'],
       sub: 'Stop managing orders in scattered DMs across Instagram, WhatsApp, and Facebook. Get a single store link, one order dashboard, and 0% commission — so you can focus on selling, not chasing messages.',
-      pills: ['✓ One store link', '✓ All orders in one place', '✓ 0% commission', '✓ Ready in 10 minutes'],
+      pills: ['✓ One store link', '✓ All orders in one place', '✓ 0% commission', '✓ Free account setup'],
     },
     stats: [
       { n: 'Trusted', l: 'By Social Sellers' },
       { n: '0%', l: 'Commission' },
-      { n: '10 min', l: 'Setup' },
+      { n: '20', l: 'Starter Products' },
       { n: '3+', l: 'Platforms Covered' },
     ],
     problems: [
@@ -33,7 +33,7 @@ export const FOR_PAGES = {
     features: [
       { emoji: '🔗', title: 'One Store Link for All Platforms', desc: 'Share one link in your Instagram bio, WhatsApp status, Facebook page, and anywhere else. All orders come to one dashboard.' },
       { emoji: '📋', title: 'Unified Order Dashboard', desc: 'See every order — from Instagram, WhatsApp, or any source — in a single clean view with customer details and payment status.' },
-      { emoji: '💰', title: '0% Commission, Flat Monthly Fee', desc: 'No percentage cut. Pay a small fixed monthly fee and keep 100% of every sale you make.' },
+      { emoji: '💰', title: '0% Commission, Flat Monthly Fee', desc: 'No percentage cut. Pay a small fixed monthly fee and keep your sale revenue before payment-gateway fees and applicable taxes.' },
       { emoji: '📊', title: 'Inventory Synced Across Everything', desc: 'Update stock once. It reflects everywhere — no more manually telling each platform your item is sold out.' },
       { emoji: '🔔', title: 'Instant Order Notifications', desc: 'Get notified the moment a customer places an order — so you never miss a sale.' },
     ],
@@ -69,7 +69,7 @@ export const FOR_PAGES = {
     stats: [
       { n: 'Trusted', l: 'By IG Sellers' },
       { n: '0%', l: 'Commission' },
-      { n: '10 min', l: 'Setup' },
+      { n: '20', l: 'Starter Products' },
       { n: '1 link', l: 'Runs Everything' },
     ],
     problems: [
@@ -118,7 +118,7 @@ export const FOR_PAGES = {
     stats: [
       { n: 'Trusted', l: 'By WA Sellers' },
       { n: '0%', l: 'Commission' },
-      { n: '10 min', l: 'Setup' },
+      { n: '20', l: 'Starter Products' },
       { n: '24/7', l: 'Orders Accepted' },
     ],
     problems: [
@@ -173,7 +173,7 @@ export const FOR_PAGES = {
     problems: [
       { emoji: '😩', problem: 'Using WhatsApp, Excel, and handwritten notebooks to manage orders and stock', solution: 'One digital dashboard replaces all three. Orders, stock, billing — all organised and searchable.' },
       { emoji: '💸', problem: 'Paying 15–30% commission to marketplace platforms just to sell online', solution: '0% commission. Flat monthly subscription. Every rupee of profit stays with you.' },
-      { emoji: '😰', problem: 'No time or money to build a proper website for the business', solution: 'Your store is live in 10 minutes. No developers, no hosting, no one-time website cost.' },
+      { emoji: '😰', problem: 'No time or money to build a proper website for the business', solution: 'Prepare your store profile and products without coding. Activate a plan when ready.' },
       { emoji: '📦', problem: 'Overselling when stock runs out because you update different places manually', solution: 'Inventory syncs automatically. Customers see real stock. Overselling becomes impossible.' },
       { emoji: '🧾', problem: 'Generating receipts manually or using a separate billing tool', solution: 'Built-in billing add-on to generate receipts for offline and online sales from one system.' },
     ],
@@ -185,11 +185,11 @@ export const FOR_PAGES = {
       { emoji: '💳', title: 'All Payment Methods', desc: 'UPI, cards, net banking, wallets — all via Razorpay. Money goes directly to your account.' },
     ],
     faqs: [
-      { q: 'Cheriya businessinu online tool — do I really need it?', a: 'If you are taking orders on WhatsApp or phone, losing track of stock, or manually managing payments, yes. Kerala Sellers organises all of that in one place and takes 10 minutes to set up.' },
+      { q: 'Cheriya businessinu online tool — do I really need it?', a: 'If you are taking orders on WhatsApp or phone, losing track of stock, or manually managing payments, yes. Kerala Sellers organises all of that in one place with a guided setup workflow.' },
       { q: 'Is this suitable for a shop that also sells offline?', a: 'Yes. The billing add-on lets you generate receipts for offline sales too. You manage physical shop and online store from the same dashboard.' },
       { q: 'How is this different from using Swiggy/Zomato/Amazon?', a: 'Those platforms take 15–40% commission and own the customer relationship. On Kerala Sellers, it is your store, your customer data, and 0% commission.' },
       { q: 'Can I manage multiple product categories?', a: 'Yes. Create categories and subcategories for your products. Customers can filter and browse your catalogue just like a proper e-commerce store.' },
-      { q: 'What if my business is not registered?', a: 'No GST number or business registration is required to sign up. Individual sellers and unregistered businesses are welcome.' },
+      { q: 'What if my business is not registered?', a: 'No GST number is required simply to create an account. Registration and tax obligations depend on your products, turnover and business circumstances.' },
     ],
     links: [
       { href: '/for/home-businesses', label: 'Home Businesses' },
@@ -216,13 +216,13 @@ export const FOR_PAGES = {
     stats: [
       { n: 'Trusted', l: 'By Home Sellers' },
       { n: '0%', l: 'Commission' },
-      { n: '10 min', l: 'Setup' },
+      { n: '20', l: 'Starter Products' },
       { n: 'Kerala', l: 'Focused Delivery' },
     ],
     problems: [
       { emoji: '😩', problem: 'Customers think home businesses are "not professional" — no proper brand presence', solution: 'Your own branded store link gives your home business a professional online identity.' },
       { emoji: '😵', problem: 'Taking pre-orders and custom orders through WhatsApp and losing track of what was promised to whom', solution: 'Every order is tracked with the customer name, item, date, and payment status. Nothing gets lost.' },
-      { emoji: '💸', problem: 'Veetil ninnu business online aakkan costaan — website builders charge thousands', solution: 'Your store is live in 10 minutes with zero upfront cost. Monthly plan is far cheaper than any website.' },
+      { emoji: '💸', problem: 'Veetil ninnu business online aakkan costaan — website builders charge thousands', solution: 'Register free, add products and activate a suitable plan when ready.' },
       { emoji: '📦', problem: 'Selling more than you can produce — over-promising when WhatsApp orders pile up', solution: 'Set exact quantities per product. When your baked goods or handmade items hit zero, orders stop automatically.' },
       { emoji: '🌐', problem: 'Customers outside your local area cannot find or order from you easily', solution: 'Share your store link anywhere online. Customers across Kerala — and beyond — can order and pay online.' },
     ],
@@ -248,7 +248,7 @@ export const FOR_PAGES = {
     },
     faqs: [
       { q: 'What is the best home based business in Kerala to start with low investment?', a: 'The easiest are the ones that use skills you already have: a home bakery, pickles and snacks, tailoring, handmade crafts, or reselling. Start with a few products, share your Kerala Sellers store link on WhatsApp and Instagram, and add more as orders grow. Plans start at ₹99/month with no commission.' },
-      { q: 'Veetil ninnu business online aakkan enthu cheyyanam?', a: 'Register on Kerala Sellers with your phone number, add your shop name and logo, upload your products with photos and prices, and share your store link on Instagram and WhatsApp. That is all. Setup takes 10 minutes.' },
+      { q: 'Veetil ninnu business online aakkan enthu cheyyanam?', a: 'Register on Kerala Sellers with your phone number, add your shop name and logo, upload your products with photos and prices, and share your store link on Instagram and WhatsApp. Complete plan and payment setup requirements before going live.' },
       { q: 'Can direct sellers and resellers in Kerala use Kerala Sellers?', a: 'Yes. Kerala Sellers is built for direct sellers, resellers, and home entrepreneurs across Kerala. You can upload products, share your store link in WhatsApp groups and Instagram, and take online payments with zero marketplace commission.' },
       { q: 'I am a home baker — can I take pre-orders and limit quantities?', a: 'Yes. You can set available quantities per product, disable ordering when you are fully booked, and accept custom order notes from customers.' },
       { q: 'Do I need a FSSAI license or any registration to sell food online?', a: 'Kerala Sellers does not require any business registration to sign up. However, for selling food commercially, FSSAI registration is advisable under Indian food safety law. Please check local compliance requirements.' },
@@ -280,7 +280,7 @@ export const FOR_PAGES = {
     stats: [
       { n: 'Trusted', l: 'By Kerala Resellers' },
       { n: '0%', l: 'Commission' },
-      { n: '10 min', l: 'Setup' },
+      { n: '20', l: 'Starter Products' },
       { n: '₹99', l: 'Plans From / Month' },
     ],
     problems: [
@@ -304,7 +304,7 @@ export const FOR_PAGES = {
       items: [
         { title: '1. Pick a Niche You Know', desc: 'Choose products your friends and followers already ask about, such as sarees, kids wear, kitchen items, or skincare.' },
         { title: '2. Find a Reliable Supplier', desc: 'Work with a wholesaler or manufacturer who confirms stock quickly and ships on time. Kerala Sellers does not supply products.' },
-        { title: '3. Build Your Store', desc: 'Register free, add the products with your own photos and prices, and connect payments. It takes about 10 minutes.' },
+        { title: '3. Build Your Store', desc: 'Register free, add the products with your own photos and prices, and connect payments. Activate your plan when ready.' },
         { title: '4. Share and Grow', desc: 'Share your link in WhatsApp groups and Instagram every day. Repeat customers come back to the same store instead of your DMs.' },
       ],
     },
@@ -339,7 +339,7 @@ export const FOR_PAGES = {
     stats: [
       { n: 'Free', l: 'Registration' },
       { n: '0%', l: 'Commission' },
-      { n: '10 min', l: 'Setup' },
+      { n: '20', l: 'Starter Products' },
       { n: '14', l: 'Districts Served' },
     ],
     problems: [
@@ -358,9 +358,9 @@ export const FOR_PAGES = {
     guide: {
       eyebrow: 'HOW TO LIST YOUR BUSINESS',
       title: 'Submit Your Business Online in Kerala in 4 Steps',
-      lead: 'Everything happens on your phone. Most businesses finish in about 10 minutes.',
+      lead: 'Everything happens on your phone. Complete the setup steps at your own pace.',
       items: [
-        { title: '1. Register Free', desc: 'Sign up as a seller with your phone number and business name. No GST or registration certificate is needed to start.' },
+        { title: '1. Register Free', desc: 'Sign up as a seller with your phone number and business name. GST and other registrations may be necessary depending on your business.' },
         { title: '2. Add Your Details', desc: 'Upload your logo and banner, write a short description, and add your WhatsApp number and address.' },
         { title: '3. Add Products', desc: 'List what you sell with photos and prices. Start with your best sellers and add more later.' },
         { title: '4. Go Live and Share', desc: 'Pick a plan from ₹99/month to publish your shop, then share the link on WhatsApp, Instagram, and your Google Business Profile.' },

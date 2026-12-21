@@ -134,9 +134,9 @@ export default function PosBillingSoftwarePage() {
 
           <div className="seo-hero__cta">
             <Link href="/register/seller" className="seo-btn-primary" id="pos-hero-start-btn"
-              onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('pos_kit_view', { source: 'pos_hero_start_btn' })}>
+              onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('pos_registration_cta_click', { source: 'pos_hero_start_btn' })}>
               <Store size={20} />
-              <span>Start Mobile Billing Free →</span>
+              <span>Create Free Seller Account →</span>
             </Link>
             <Link href="#how-it-works" className="seo-btn-secondary">
               <span>How It Works</span>
@@ -202,10 +202,10 @@ export default function PosBillingSoftwarePage() {
         <div style={{
           background: 'linear-gradient(135deg, #1a4845 0%, #2d6b5e 100%)',
           borderRadius: 20,
-          padding: '40px 32px',
+          padding: 'clamp(18px, 4vw, 32px)',
           color: '#ffffff',
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
           gap: 32,
           alignItems: 'center',
         }}>
@@ -217,21 +217,21 @@ export default function PosBillingSoftwarePage() {
               ₹3,499 Bluetooth POS Billing Kit
             </h3>
             <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.9)', lineHeight: 1.6, margin: '0 0 20px' }}>
-              Includes 58mm wireless Bluetooth thermal printer, starter thermal paper rolls, setup guide, and full mobile billing software access.
+              Optional hardware kit; billing software and compatible plans or add-ons may be charged separately. Confirm the current contents and availability before ordering.
             </p>
             <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 24px', display: 'flex', flexDirection: 'column', gap: 8, fontSize: 14 }}>
               <li>✓ <strong>1-Year Manufacturer Warranty:</strong> Covered under manufacturer terms against hardware defects</li>
               <li>✓ <strong>Tested Android Compatibility:</strong> Tested with Android devices running Android 8.0 and later, subject to device &amp; Bluetooth compatibility</li>
               <li>✓ <strong>58mm Thermal Printer:</strong> 58mm wireless Bluetooth thermal printer + starter paper rolls + charging cable</li>
               <li>✓ <strong>Transit Guarantee:</strong> 7-day replacement guarantee in case of verified transit damage</li>
-              <li>✓ <strong>30% Pre-book reservation:</strong> Pay ₹1,049.70 to book your printer kit with doorstep delivery</li>
+              <li>✓ <strong>Hardware enquiry:</strong> Ask the team for current availability, price, booking terms and delivery before paying.</li>
               <li>✓ <strong>Instant Digital Bills:</strong> 1-tap WhatsApp PDF receipt sharing + auto stock sync</li>
             </ul>
             <Link href="/register/seller" className="seo-btn-primary" id="pos-order-kit-cta"
-              onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('pos_prebook_start', { source: 'pos_hardware_block' })}
+              onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('pos_kit_interest_click', { source: 'pos_hardware_block' })}
               style={{ background: '#a3e635', color: '#1a4845' }}>
               <Printer size={18} />
-              <span>Order Billing Kit Free Setup →</span>
+              <span>Explore Billing Plans / Enquire About Kit →</span>
             </Link>
           </div>
           <div style={{ textStyle: 'center', textAlign: 'center', background: 'rgba(255,255,255,0.08)', borderRadius: 16, padding: 24, border: '1px solid rgba(255,255,255,0.15)' }}>
@@ -280,10 +280,10 @@ export default function PosBillingSoftwarePage() {
           &ldquo;Turn your smartphone into a complete POS billing machine and accept counter sales with 0% commission.&rdquo;
         </p>
         <Link href="/register/seller" className="seo-btn-primary" id="pos-bottom-cta"
-          onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('pos_kit_view', { source: 'pos_bottom_cta' })}
+          onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('pos_registration_cta_click', { source: 'pos_bottom_cta' })}
           style={{ background: '#a3e635', color: '#1a4845' }}>
           <Store size={18} />
-          <span>Start Mobile Billing Free →</span>
+          <span>Create Free Seller Account →</span>
         </Link>
       </section>
 

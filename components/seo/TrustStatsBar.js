@@ -9,7 +9,7 @@ export default function TrustStatsBar({
   stats = [
     { n: 'Trusted', l: 'By Kerala Sellers' },
     { n: '0%', l: 'Commission Cut' },
-    { n: '10 min', l: 'Store Setup' },
+    { n: '20', l: 'Starter Products' },
     { n: '14', l: 'Kerala Districts' },
   ],
 }) {

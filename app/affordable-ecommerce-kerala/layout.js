@@ -4,7 +4,7 @@ const PAGE_URL = `${BRAND.url}/affordable-ecommerce-kerala`;
 
 const faqs = [
   {
-    q: 'Which is the best and most affordable ecommerce platform in Kerala to start my own online store?',
+    q: 'How much does an affordable ecommerce platform in Kerala cost?',
     a: 'Kerala Sellers (keralasellers.in) is the leading affordable ecommerce platform in Kerala. You get your own branded online store (keralasellers.in/shop/yourname or custom subdomain yourshop.keralasellers.in), integrated POS billing system, real-time stock management, and a full seller admin panel starting at just ₹99/month with 0% commission on sales.',
   },
   {
@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: 'How much does Kerala Sellers cost compared to Shopify or hiring a web agency?',
-    a: 'Hiring an agency costs ₹35,000–₹1,00,000 upfront plus hosting fees. Shopify starts at ₹1,999/month plus transaction fees and paid plugins. Kerala Sellers starts at ₹99/month (Starter Plan, up to 50 products) with ₹0 setup cost, 0% platform commission, and modular add-ons so you only pay for extras your shop actually uses.',
+    a: 'The Starter plan is ₹99 per 30 days for up to 20 products. Register free; payment gateway charges, taxes and hardware or add-ons may apply separately. Compare plans based on the features you need.',
   },
   {
     q: 'Can I manage my ecommerce store, billing, and stock from my smartphone?',
@@ -65,7 +65,7 @@ function AffordableEcommerceJsonLd() {
           price: '99',
           priceCurrency: 'INR',
           billingDuration: 'P1M',
-          description: 'Starter Plan: ₹99/month for up to 50 products, 0% marketplace commission, free setup',
+          description: 'Starter Plan: ₹99/month for up to 20 products, 0% marketplace commission, free setup',
         },
         featureList: [
           'Own Branded Ecommerce Storefront & Custom Subdomain (yourshop.keralasellers.in)',
@@ -132,7 +132,7 @@ export const metadata = {
         url: `${BRAND.url}/assets/images/Banner/5.png`,
         width: 1200,
         height: 630,
-        alt: 'Kerala Sellers — Best Affordable Ecommerce, Billing & Stock Management Platform',
+        alt: 'Kerala Sellers — Affordable Ecommerce, Billing & Stock Management Platform',
       },
     ],
   },
@@ -140,7 +140,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Affordable Ecommerce Platform in Kerala | From ₹99/mo',
     description:
-      'Own ecommerce store + POS billing + stock management + admin panel. 0% commission, 10-minute setup.',
+      'Own ecommerce store + POS billing + stock management + admin panel. 0% platform commission; free registration.',
   },
   robots: {
     index: true,

@@ -23,16 +23,15 @@ export default function SellerLanding() {
           </div>
 
           <h1 className="hero-title">
-            Your Own Online Store and{' '}
-            <span className="hero-highlight">Business Management Platform</span>
+            Sell your products online in Kerala
           </h1>
 
           <p className="hero-subtitle" style={{ fontSize: '1.25rem', fontWeight: 700, color: '#1a4845', marginBottom: '8px' }}>
-            Your Own Online Store. All Your Business Tools. Starting at ₹99/Month.
+            Your own online store, counter billing and inventory from ₹99/month.
           </p>
 
           <p className="hero-subtitle" style={{ marginTop: 0 }}>
-            Create your own ecommerce store, manage products and inventory, handle billing, and connect with customers through one affordable platform built for small businesses in Kerala.
+            Share one store link on Instagram and WhatsApp, reduce repeated price enquiries, and manage online orders and counter sales from a single inventory.
           </p>
 
           {/* 5 CORE PILLARS PILLS */}
@@ -79,8 +78,8 @@ export default function SellerLanding() {
               <span className="stat-label">Commission</span>
             </div>
             <div className="stat-item">
-              <span className="stat-number">10min</span>
-              <span className="stat-label">Setup Time</span>
+              <span className="stat-number">20</span>
+              <span className="stat-label">Starter Products</span>
             </div>
             <div className="stat-item">
               <span className="stat-number">₹0</span>
@@ -91,14 +90,14 @@ export default function SellerLanding() {
           <div className="hero-cta">
             <Link href="/register/seller" className="primary-button">
               <Store className="storeicon" />
-              <span>Start Your ₹99 Store Now</span>
+              <span>Create Free Seller Account</span>
             </Link>
             <Link href="/features" className="secondary-button">
               <span>View Plans &amp; Features</span>
             </Link>
           </div>
           <p style={{ marginTop: '14px', fontSize: '0.85rem', color: '#64748b' }}>
-            Starter plan: ₹99/month, excluding applicable payment-gateway charges &amp; taxes • Up to 50 products • 0% platform commission • No technical skills required
+            Starter plan: ₹99/month, excluding applicable payment-gateway charges &amp; taxes • Up to 20 products • 0% platform commission • No technical skills required
           </p>
 
           {/* MOBILE APP QUICK HIGHLIGHT */}
@@ -187,7 +186,7 @@ export default function SellerLanding() {
                 </p>
                 <div style={{ background: '#f8fafc', borderRadius: 12, padding: '12px 14px', borderLeft: '4px solid #10b981' }}>
                   <p style={{ margin: 0, fontSize: '0.86rem', color: '#1e293b', fontWeight: 600 }}>
-                    💡 How it solves your problem: Avoid paying ₹35,000–₹1,00,000 to web design agencies. Get a professional store live in 10 minutes from ₹99/mo.
+                    💡 How it solves your problem: Create an affordable storefront with your own link from ₹99/month on the Starter plan.
                   </p>
                 </div>
               </div>
@@ -486,7 +485,7 @@ export default function SellerLanding() {
             textAlign: 'center'
           }}>
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: '#1a4845', color: '#a3e635', padding: '6px 16px', borderRadius: 30, fontSize: '0.84rem', fontWeight: 800, marginBottom: 16 }}>
-              <Zap size={16} /> 10-Minute Launch Guide
+              <Zap size={16} /> Seller setup guide
             </div>
             <h2 style={{ fontSize: 'clamp(1.5rem, 3vw, 2.2rem)', fontWeight: 800, color: '#1a4845', margin: '0 0 10px 0' }}>
               Create Your Online Store in 3 Simple Steps
@@ -593,7 +592,7 @@ export default function SellerLanding() {
                 <ArrowRight size={20} />
               </Link>
               <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 14, fontSize: '0.82rem', color: '#64748b' }}>
-                <span>✓ 10-Minute Setup</span>
+                <span>✓ Free registration</span>
                 <span>✓ 0% Platform Commission</span>
                 <span>✓ Direct UPI Settlements</span>
                 <span>✓ Mobile App Included</span>
@@ -677,6 +676,7 @@ export default function SellerLanding() {
 
           <div className="video-wrapper">
             <iframe
+              loading="lazy"
               width="100%"
               height="100%"
               src="https://www.youtube.com/embed/ggkqC6ALK_c"
@@ -705,7 +705,7 @@ export default function SellerLanding() {
             <FeatureCard
               icon={<TrendingUp className="overviewicon" />}
               title="Easy Setup"
-              text="No technical knowledge required. Launch in 10 minutes."
+              text="No technical knowledge required. Activate an online store when ready."
               color="#8b5cf6"
               delay="300ms"
             />
@@ -729,6 +729,7 @@ export default function SellerLanding() {
 
           <div className="video-wrapper">
             <iframe
+              loading="lazy"
               width="100%"
               height="100%"
               src="https://www.youtube.com/embed/GTeeLBSYkjw"
@@ -789,6 +790,7 @@ export default function SellerLanding() {
 
           <div className="video-wrapper">
             <iframe
+              loading="lazy"
               width="100%"
               height="100%"
               src="https://www.youtube.com/embed/ETjJ4BHp06o"
@@ -953,7 +955,7 @@ export default function SellerLanding() {
           <div className="cta-wrapper" style={{ marginTop: 32, display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href="/mobile-app" className="cta-primary">
               <Smartphone size={20} />
-              <span>Download the Mobile App</span>
+              <span>Explore Mobile Store Management</span>
             </Link>
             <Link href="/register/seller" className="cta-primary" style={{ background: '#1a4845', color: '#a3e635' }}>
               <Store size={20} />
@@ -967,19 +969,19 @@ export default function SellerLanding() {
             <Star size={56} color="#f59e0b" style={{ marginBottom: '24px' }} />
             <h2 className="cta-title">Ready to move off DMs?</h2>
             <p className="cta-text">
-              Join Kerala sellers who already sell on Instagram and WhatsApp. Get your store from a simple monthly plan. Launch in 10 minutes.
+              Join Kerala sellers who already sell on Instagram and WhatsApp. Get your store from a simple monthly plan. Activate an online store when ready.
             </p>
             <div className="cta-buttons">
               <Link href="/register/seller" className="cta-primary">
                 <Store className="storeicon" />
-                <span>Create Your Free Store</span>
+                <span>Create Free Seller Account</span>
               </Link>
         <Link href="/products" className="cta-secondary">
           <span>Browse products</span>
         </Link>
             </div>
             <p style={{ marginTop: '24px', fontSize: '0.95rem', color: '#64748b' }}>
-              No credit card required • 100% free to start • Launch in 10 minutes
+              Free account registration; activate from ₹99/month for 20 products. Fees and optional extras are separate.
             </p>
           </div>
         </div>

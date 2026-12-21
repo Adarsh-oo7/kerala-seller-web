@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     q: 'Do I need technical skills to use Kerala Sellers?',
-    a: 'None at all. If you can use Instagram or WhatsApp, you can use Kerala Sellers. Setup takes about 10 minutes.',
+    a: 'None at all. If you can use Instagram or WhatsApp, you can use Kerala Sellers. Complete store setup at your own pace and activate an eligible plan.',
   },
   {
     q: 'Is there a commission on each sale?',
@@ -34,7 +34,7 @@ const faqs = [
 const solutionsStats = [
   { n: 'Trusted', l: 'By Kerala Sellers' },
   { n: '0%', l: 'Commission Cut' },
-  { n: '10 min', l: 'Live Setup Time' },
+  { n: '20', l: 'Starter Products' },
   { n: '14+', l: 'Districts Covered' },
 ];
 
@@ -55,7 +55,7 @@ const tools = [
 ];
 
 const journey = [
-  { step: 'START', desc: 'Create your free online store in 10 minutes. No coding. No website cost.' },
+  { step: 'START', desc: 'Create a free account and prepare a store. Activate a paid plan when ready.' },
   { step: 'SELL', desc: 'Share your store link on Instagram, WhatsApp, and Facebook. Customers order themselves.' },
   { step: 'MANAGE', desc: 'View orders, update stock, and track payments — all from one mobile-friendly dashboard.' },
   { step: 'GROW', desc: 'See your top products, revenue trends, and customer data. Make smarter decisions.' },
@@ -82,7 +82,7 @@ export default function SolutionsPage() {
           <div className="seo-hero__cta">
             <Link href="/register/seller" className="seo-btn-primary" id="solutions-start-btn">
               <Store size={20} />
-              <span>Start Your Free Store →</span>
+              <span>Create Free Seller Account →</span>
             </Link>
             <Link href="/sell-online-kerala" className="seo-btn-secondary">
               <span>See How It Works</span>
@@ -188,7 +188,7 @@ export default function SolutionsPage() {
         </p>
         <Link href="/register/seller" className="seo-btn-primary" id="solutions-bottom-cta" style={{ background: '#a3e635', color: '#1a4845' }}>
           <Store size={18} />
-          <span>Create Your Free Online Store →</span>
+          <span>Create Free Seller Account →</span>
         </Link>
       </section>
 

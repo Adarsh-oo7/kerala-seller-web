@@ -58,7 +58,7 @@ function PosBillingJsonLd() {
           '@type': 'Offer',
           price: '0',
           priceCurrency: 'INR',
-          description: 'Free to start, POS billing & Bluetooth printer support',
+          description: 'POS software available on eligible paid plans, optional compatible hardware separate',
         },
       },
       {

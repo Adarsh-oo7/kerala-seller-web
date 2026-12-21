@@ -1,4 +1,5 @@
 import { BRAND } from '../lib/brand';
+import MalayalamDocumentLanguage from './MalayalamDocumentLanguage';
 
 // ⚠️ DRAFT — NOINDEX until native Malayalam speaker review is complete.
 // DO NOT publish without review. Contact team for reviewer.
@@ -30,5 +31,5 @@ export const metadata = {
 };
 
 export default function MlHomeLayout({ children }) {
-  return children;
+  return <div lang="ml-IN"><MalayalamDocumentLanguage />{children}</div>;
 }

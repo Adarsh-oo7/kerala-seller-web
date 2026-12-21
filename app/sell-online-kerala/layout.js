@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: 'Is there any commission on sales?',
-    a: '0% commission forever. You pay a small fixed monthly store plan. Sales go to you via Razorpay.',
+    a: '0% platform commission. An activated plan is required; payment gateway fees and applicable taxes may apply.',
   },
   {
     q: 'How much does it cost to start an online store in Kerala?',
@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: 'Do I need technical knowledge to set up my online store?',
-    a: 'No. Register with your phone, add shop details and products. Setup takes about 10 minutes.',
+    a: 'No. Register with your phone, add shop details and products. Activate your store after completing setup and plan requirements.',
   },
   {
     q: 'What payment methods can my customers use?',
@@ -76,7 +76,7 @@ export const metadata = {
   openGraph: {
     title: 'Sell products online in Kerala | 0% commission',
     description:
-      'Get your own Kerala store link. Sell clothes, food, jewellery, and crafts without marketplace commission. Launch in 10 minutes.',
+      'Get your own Kerala store link. Sell clothes, food, jewellery, and crafts without marketplace commission. Register free and activate from ₹99/month.',
     url: PAGE_URL,
     siteName: BRAND.name,
     locale: 'en_IN',
@@ -93,7 +93,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Sell products online in Kerala | 0% commission',
-    description: 'Own store link for Instagram and WhatsApp sellers in Kerala. Launch in 10 minutes.',
+    description: 'Own store link for Instagram and WhatsApp sellers in Kerala. Register free and activate from ₹99/month.',
   },
   robots: {
     index: true,

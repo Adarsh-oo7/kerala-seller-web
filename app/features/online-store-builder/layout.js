@@ -3,7 +3,7 @@ import { BRAND } from '../../lib/brand';
 const PAGE_URL = `${BRAND.url}/features/online-store-builder`;
 
 const faqs = [
-  { q: 'Online kada undakkan enthu cheyyanam?', a: 'Kerala Sellers-il register cheyyuka — phone number, shop name, logo, products add cheyyuka, oru store link kittum. Setup time: 10 minutes.' },
+  { q: 'Online kada undakkan enthu cheyyanam?', a: 'Kerala Sellers-il register cheyyuka — phone number, shop name, logo, products add cheyyuka, oru store link kittum. Activate your store after setup and plan requirements are complete.' },
   { q: 'Do I need a domain name or hosting to build my online store?', a: 'No. Your store is hosted on Kerala Sellers at keralasellers.in/shop/yourshopname — no separate domain, hosting, or server setup needed.' },
   { q: 'Can I customise my store with my brand colours and logo?', a: 'Yes. You can add your shop name, logo, banner image, and store description. More customisation options are available on higher-tier plans.' },
   { q: 'How many products can I add to my store?', a: 'Product limits depend on your subscription plan. Plans start from affordable monthly rates with increasing product counts.' },
@@ -40,7 +40,7 @@ export const metadata = {
     description: 'No-code online store builder for Kerala sellers. Share a link, accept orders, get paid. 0% commission.',
     url: PAGE_URL, siteName: BRAND.name, locale: 'en_IN', type: 'website',
   },
-  twitter: { card: 'summary_large_image', title: 'Online Store Builder & Ecommerce Website Maker | Kerala Sellers', description: 'Build your online store in Kerala in 10 minutes. No code, 0% commission.' },
+  twitter: { card: 'summary_large_image', title: 'Online Store Builder & Ecommerce Website Maker | Kerala Sellers', description: 'Build your own store in Kerala. Free registration; eligibility and paid plan required.' },
   robots: { index: true, follow: true },
 };
 
@@ -66,7 +66,7 @@ function JsonLd() {
         name: 'Kerala Sellers Online Store Builder',
         applicationCategory: 'BusinessApplication',
         operatingSystem: 'Web',
-        offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR', description: 'Free to start' },
+        offers: { '@type': 'Offer', price: '99', priceCurrency: 'INR', billingDuration:'P1M', description: 'Starter plan for up to 20 products; registration is free' },
       },
       {
         '@type': 'FAQPage',

@@ -8,8 +8,8 @@ const faqs = [
     a: 'Yes. The Kerala Sellers mobile app allows you to create and edit products, update pricing, view and manage orders, monitor stock in real time, track customer details, and print receipts directly from your smartphone.',
   },
   {
-    q: 'Is the Kerala Sellers mobile app available for Android and iOS?',
-    a: 'Yes, the mobile app is built for Android (supporting Android 8.0 and above) with direct APK and Google Play Store support, as well as iOS compatibility for iPhones and iPads.',
+    q: 'How can I access Kerala Sellers on my phone?',
+    a: 'Use the browser-based seller dashboard on a compatible phone. Ask support about current app installation and compatible hardware before purchasing.',
   },
   {
     q: 'Can I connect a Bluetooth thermal printer to print bills from the app?',
@@ -35,7 +35,7 @@ function MobileAppJsonLd() {
         url: PAGE_URL,
         name: 'Kerala Sellers Mobile App | Manage Your Online Store from Your Phone',
         description:
-          'Download the Kerala Sellers mobile app. Manage products, orders, inventory, payments, and Bluetooth POS billing from your smartphone.',
+          'Use the mobile seller dashboard. Manage products, orders, inventory, payments, and Bluetooth POS billing from your smartphone.',
         inLanguage: 'en-IN',
         isPartOf: { '@id': `${BRAND.url}/#website` },
         breadcrumb: {
@@ -44,18 +44,6 @@ function MobileAppJsonLd() {
             { '@type': 'ListItem', position: 1, name: 'Home', item: BRAND.url },
             { '@type': 'ListItem', position: 2, name: 'Mobile App', item: PAGE_URL },
           ],
-        },
-      },
-      {
-        '@type': 'SoftwareApplication',
-        name: 'Kerala Sellers Mobile App',
-        applicationCategory: 'BusinessApplication',
-        operatingSystem: 'Android 8.0+, iOS',
-        offers: {
-          '@type': 'Offer',
-          price: '0',
-          priceCurrency: 'INR',
-          description: 'Free to download for registered Kerala Sellers',
         },
       },
       {
@@ -84,7 +72,7 @@ function MobileAppJsonLd() {
 export const metadata = {
   title: 'Kerala Sellers Mobile App: Manage Your Store on Phone',
   description:
-    'Manage products, orders, stock, payments and Bluetooth POS billing from your phone with the Kerala Sellers app for Android and iOS.',
+    'Manage products, orders, stock, payments and Bluetooth POS billing from your phone with the Kerala Sellers mobile dashboard.',
   alternates: {
     canonical: PAGE_URL,
   },

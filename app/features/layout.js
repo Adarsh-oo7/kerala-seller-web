@@ -13,11 +13,11 @@ const faqs = [
   },
   {
     q: 'Is there really 0% commission on sales?',
-    a: 'Yes, 0% commission forever! Unlike Amazon, Flipkart, or Swiggy which take 15% to 40% per sale, Kerala Sellers charges only a flat monthly subscription. 100% of your earnings go straight to your bank account via Razorpay.',
+    a: 'Kerala Sellers charges 0% platform commission. A paid plan is required; gateway fees and applicable taxes may apply.',
   },
   {
     q: 'How affordable is Kerala Sellers compared to building a website?',
-    a: 'Building a custom website costs ₹20,000 to ₹1,00,000+ with recurring hosting fees. Kerala Sellers gives you a live online store in 10 minutes with free setup and low flat monthly plans starting at budget-friendly rates for small businesses.',
+    a: 'Kerala Sellers offers free registration and a Starter store from ₹99/month for up to 20 products. Gateway fees, taxes and optional extras may apply.',
   },
   {
     q: 'How does WhatsApp and Instagram selling work with Kerala Sellers?',
@@ -55,7 +55,7 @@ function FeaturesJsonLd() {
           '@type': 'Offer',
           price: '0',
           priceCurrency: 'INR',
-          description: 'Free setup, zero commission',
+          description: 'Free registration; paid activation from ₹99/month',
         },
       },
       {

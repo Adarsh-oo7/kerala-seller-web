@@ -11,7 +11,7 @@ import TestimonialsGrid from '../../../components/seo/TestimonialsGrid';
 import { Store, Smartphone, ShoppingCart, Package, Share2, Sparkles, CheckCircle2 } from 'lucide-react';
 
 const faqs = [
-  { q: 'Online kada undakkan enthu cheyyanam?', a: 'Kerala Sellers-il register cheyyuka — phone number, shop name, logo, products add cheyyuka, oru store link kittum. Setup time: 10 minutes.' },
+  { q: 'Online kada undakkan enthu cheyyanam?', a: 'Kerala Sellers-il register cheyyuka — phone number, shop name, logo, products add cheyyuka, oru store link kittum. Activate your store after setup and plan requirements are complete.' },
   { q: 'Do I need a domain name or hosting to build my online store?', a: 'No. Your store is hosted on Kerala Sellers at keralasellers.in/shop/yourshopname — no separate domain, hosting, or server setup needed.' },
   { q: 'Can I customise my store with my brand colours and logo?', a: 'Yes. You can add your shop name, logo, banner image, and store description. More customisation options are available on higher-tier plans.' },
   { q: 'How many products can I add to my store?', a: 'Product limits depend on your subscription plan. Plans start from affordable monthly rates with increasing product counts.' },
@@ -21,7 +21,7 @@ const faqs = [
 const problems = [
   {
     problem: "Hiring a developer costs ₹20,000–₹1,00,000 and takes weeks",
-    solution: "Build your own store in 10 minutes for free without writing a single line of code.",
+    solution: "Create a free account, prepare your store without coding, and activate a plan when ready.",
   },
   {
     problem: "Customers ask 'price?' 50 times a day in Instagram & WhatsApp DMs",
@@ -29,7 +29,7 @@ const problems = [
   },
   {
     problem: "Paying high 15%–40% marketplace commissions to Amazon or Meesho",
-    solution: "0% commission forever. Keep 100% of your hard-earned profits.",
+    solution: "0% platform commission. Keep 100% of your hard-earned profits.",
   },
 ];
 
@@ -52,7 +52,7 @@ export default function OnlineStoreBuilderPage() {
             <Sparkles size={14} color="#a3e635" />
             <span>Online Store Builder for Small Businesses</span>
           </div>
-          <h1 className="seo-hero__h1" id="osb-h1">Build Your <em>Online Store</em> in 10 Minutes</h1>
+          <h1 className="seo-hero__h1" id="osb-h1">Build Your <em>Online Store</em> in Kerala</h1>
           <p className="seo-hero__sub">No coding. No website developers. No hosting costs. Get your own shareable store link ready for Instagram, WhatsApp, and Google.</p>
           <div className="seo-hero__pills">
             {['✓ Free to start', '✓ No coding needed', '✓ Mobile-first', '✓ 0% commission'].map(p => <span key={p} className="seo-hero__pill">{p}</span>)}
@@ -60,7 +60,7 @@ export default function OnlineStoreBuilderPage() {
           <div className="seo-hero__cta">
             <Link href="/register/seller" className="seo-btn-primary" id="osb-start-btn">
               <Store size={18} />
-              <span>Build Your Store Free →</span>
+              <span>Create Free Seller Account →</span>
             </Link>
             <Link href="/sell-online-kerala" className="seo-btn-secondary">See Full Platform</Link>
           </div>
@@ -72,9 +72,9 @@ export default function OnlineStoreBuilderPage() {
 
       {/* DEMO VIDEO SECTION */}
       <DemoVideoSection
-        title="Build Your Online Store in 10 Minutes"
+        title="Build Your Online Store"
         subtitle="Watch how easily you can customize your store link, upload products, and start receiving orders."
-        videoTitle="Build Your Online Store in 10 Minutes"
+        videoTitle="Build Your Online Store"
         youtubeId="GTeeLBSYkjw"
       />
 
@@ -120,7 +120,7 @@ export default function OnlineStoreBuilderPage() {
         <p className="seo-closer__quote">&ldquo;Whatever a seller is searching for — a store, an order tool, a way to sell on WhatsApp, or a way to grow — KeralaSellers is the solution.&rdquo;</p>
         <Link href="/register/seller" className="seo-btn-primary" id="osb-bottom-cta" style={{ background: '#a3e635', color: '#1a4845' }}>
           <Store size={18} />
-          <span>Create Your Free Online Store →</span>
+          <span>Create Free Seller Account →</span>
         </Link>
       </section>
 

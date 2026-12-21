@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     q: 'Do I need technical skills to use Kerala Sellers?',
-    a: 'None at all. If you can use Instagram or WhatsApp, you can use Kerala Sellers. Setup takes about 10 minutes.',
+    a: 'None at all. If you can use Instagram or WhatsApp, you can use Kerala Sellers. Complete store setup at your own pace and activate an eligible plan.',
   },
   {
     q: 'Is there a commission on each sale?',

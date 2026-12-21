@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "Can I sell only in Kerala? I don't want pan-India shipping.",
-    a: "Yes! Kerala Sellers is built specifically for Kerala-focused sellers. You control your delivery zones — you can set local district-level delivery or all-Kerala. Most sellers on our platform do Kerala-only delivery.",
+    a: "Yes! Kerala Sellers is built specifically for Kerala-focused sellers. You control your delivery zones — you can set local district-level delivery or all-Kerala. Set delivery areas according to your own business.",
   },
   {
     q: "I already sell on Instagram and WhatsApp. Why do I need this?",
@@ -30,19 +30,19 @@ const faqs = [
   },
   {
     q: "Is there any commission on sales?",
-    a: "0% commission — forever. You pay only a small fixed monthly subscription for your store. Every rupee from sales goes directly to you via Razorpay into your bank account.",
+    a: "Kerala Sellers charges 0% platform commission. A subscription is needed to activate your online store, and payment-gateway fees and applicable taxes may apply.",
   },
   {
     q: "How much does it cost to start an online store in Kerala?",
-    a: "Creating an account is free. After setup, you choose a monthly subscription plan based on how many products you sell. Plans start at very affordable rates — much cheaper than building your own website or paying Amazon/Flipkart commissions.",
+    a: "Creating an account is free. After setup, you choose a monthly subscription plan based on how many products you sell. Starter activation starts at ₹99/month for up to 20 products. Payment fees, applicable taxes and selected add-ons are separate.",
   },
   {
     q: "I run a home bakery / sell homemade food. Can I use this?",
-    a: "Absolutely. Many of our sellers run home bakeries, homemade pickle businesses, handcraft shops, and jewellery pages. You set your products, prices, and availability. Customers order online and you deliver locally.",
+    a: "Absolutely. The platform can be used by home bakeries, pickle businesses, craft shops, and jewellery pages. You set your products, prices, and availability. Customers order online and you deliver locally.",
   },
   {
     q: "Do I need technical knowledge to set up my online store?",
-    a: "No coding or technical skills needed. Setup takes about 10 minutes: register with your phone number, fill in shop details, add product photos and prices, and your store is live. We have tutorial videos for every step.",
+    a: "No coding or technical skills needed. Register, complete your shop profile, add products, and activate an eligible store. Payment setup and plan requirements can affect the time needed. We have tutorial videos for every step.",
   },
   {
     q: "What payment methods can my customers use?",
@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "Is Kerala Sellers different from Amazon or Flipkart?",
-    a: "Very different. On Amazon/Flipkart you compete with thousands of sellers and pay 15-40% commission. On Kerala Sellers you have your own branded store, 0% commission, and you sell to your existing Kerala audience. It's your store — not a marketplace.",
+    a: "Kerala Sellers offers a branded store link and a seller dashboard. Marketplaces have their own pricing and discovery models; compare the current fees, fulfilment terms and customer reach.",
   },
 ];
 
@@ -68,8 +68,8 @@ const problems = [
     solution: "One clean order dashboard. All orders in one place with customer details and payment status.",
   },
   {
-    problem: "Paying 15–40% commission to Meesho, Amazon, or other marketplaces",
-    solution: "0% commission forever. Pay only a small fixed monthly fee. Every rupee of profit is yours.",
+    problem: "Paying a percentage fee on sales through marketplace platforms",
+    solution: "0% platform commission. Pay only a small fixed monthly fee. Payment-gateway fees and applicable taxes may still apply.",
   },
   {
     problem: "No professional store link to share — just a personal Instagram account",
@@ -77,7 +77,7 @@ const problems = [
   },
   {
     problem: "Building a website costs ₹20,000–₹1,00,000 and takes months",
-    solution: "Your online store is live in 10 minutes. No technical knowledge needed. No one-time setup cost.",
+    solution: "Create a free account and add your shop details. The Starter plan activates an eligible store from ₹99/month.",
   },
   {
     problem: "Losing track of stock — overselling or forgetting to update availability",
@@ -89,7 +89,7 @@ const features = [
   { icon: <Store size={24} color="#1a4845" />, title: "Your Own Branded Online Store", desc: "Get a personal store URL: keralasellers.in/shop/yourname. Professional, shareable, and 100% yours." },
   { icon: <MessageCircle size={24} color="#1a4845" />, title: "Perfect for Instagram & WhatsApp Sellers", desc: "Put your store link in Instagram bio or WhatsApp status. Customers browse and order without DMs." },
   { icon: <DollarSign size={24} color="#1a4845" />, title: "0% Commission — Forever", desc: "We charge a small fixed monthly fee. Every rupee from sales goes directly into your bank account." },
-  { icon: <Zap size={24} color="#1a4845" />, title: "Launch in 10 Minutes", desc: "Register with OTP, add shop details, upload products — your store is live. No coding. No waiting." },
+  { icon: <Zap size={24} color="#1a4845" />, title: "Guided store setup", desc: "Register, prepare shop details and products, and activate an eligible paid plan." },
   { icon: <Package size={24} color="#1a4845" />, title: "Product Catalogue & Stock Sync", desc: "Upload product images, set prices, manage variants, track stock — all from your phone." },
   { icon: <LayoutDashboard size={24} color="#1a4845" />, title: "Order Management Dashboard", desc: "All orders in one clean dashboard. See customer details, payment status, and delivery info at a glance." },
   { icon: <Receipt size={24} color="#1a4845" />, title: "Billing for Offline Shops", desc: "Offline shop? Use the billing add-on to generate receipts. Bridge your physical store with online selling." },
@@ -111,17 +111,17 @@ export default function SellOnlineKeralaPage() {
           </div>
 
           <h1 className="seo-hero__h1" id="sok-h1">
-            Sell Products Online in Kerala <em>Without the Complexity</em>
+            I Want to Sell My Products Online <em>in Kerala</em>
           </h1>
 
           <p className="seo-hero__sub">
-            Create your own online store, accept orders, manage stock, and grow your business — all from your phone with 0% commission.
-            <br /><em style={{ fontStyle: 'normal', opacity: 0.85, fontSize: '0.9em' }}>നിങ്ങൾക്ക് സ്വന്തമായി ഒരു ഓൺലൈൻ കട — 10 മിനിറ്റിൽ തുടങ്ങാം.</em>
+            Create a free seller account, prepare your products, and activate your store from ₹99/month for up to 20 products. Share your own link on Instagram and WhatsApp to organise orders and inventory.
+            <br /><em style={{ fontStyle: 'normal', opacity: 0.85, fontSize: '0.9em' }}>കേരളത്തിൽ സ്വന്തം ഉൽപ്പന്നങ്ങൾ ഓൺലൈനായി വിൽക്കാം.</em>
           </p>
 
           <div className="seo-hero__pills">
             <span className="seo-hero__pill">✓ 0% Commission</span>
-            <span className="seo-hero__pill">✓ 10-Minute Setup</span>
+            <span className="seo-hero__pill">✓ Free account registration</span>
             <span className="seo-hero__pill">✓ Mobile-First App</span>
             <span className="seo-hero__pill">✓ WhatsApp &amp; Instagram Ready</span>
           </div>
@@ -129,7 +129,7 @@ export default function SellOnlineKeralaPage() {
           <div className="seo-hero__cta">
             <Link href="/register/seller" className="seo-btn-primary" id="sok-hero-cta">
               <Store size={18} />
-              <span>Create Your Online Store Free →</span>
+              <span>Create Free Seller Account →</span>
             </Link>
             <Link href="#how-it-works" className="seo-btn-secondary">
               See How It Works
@@ -141,10 +141,10 @@ export default function SellOnlineKeralaPage() {
       {/* TRUST STATS BAR */}
       <TrustStatsBar
         stats={[
-          { n: 'Trusted', l: 'By Kerala Sellers' },
+          { n: '₹99', l: 'Starter per 30 days' },
           { n: '0%', l: 'Commission Cut' },
-          { n: '10 min', l: 'Store Setup' },
-          { n: '100%', l: 'Mobile Ready' },
+          { n: '20', l: 'Starter Products' },
+          { n: '0₹', l: 'Registration Fee' },
         ]}
       />
 
@@ -166,7 +166,7 @@ export default function SellOnlineKeralaPage() {
       {/* HOW IT WORKS */}
       <div id="how-it-works">
         <HowItWorksSteps
-          title="From Zero to Live Online Store in 10 Minutes"
+          title="How to create and activate your online store"
           subtitle="Everything is designed for non-technical sellers in Kerala."
         />
       </div>
@@ -206,7 +206,7 @@ export default function SellOnlineKeralaPage() {
         </p>
         <Link href="/register/seller" className="seo-btn-primary" id="sok-bottom-cta" style={{ background: '#a3e635', color: '#1a4845' }}>
           <Store size={18} />
-          <span>Create Your Free Online Store →</span>
+          <span>Create Free Seller Account →</span>
         </Link>
       </section>
 

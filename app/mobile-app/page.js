@@ -17,8 +17,8 @@ const mobileFaqs = [
     a: 'Yes. The Kerala Sellers mobile app allows you to create and edit products, update pricing, view and manage orders, monitor stock in real time, track customer details, and print receipts directly from your smartphone.',
   },
   {
-    q: 'Is the Kerala Sellers mobile app available for Android and iOS?',
-    a: 'Yes, the mobile app is built for Android (supporting Android 8.0 and above) with direct APK and Google Play Store support, as well as iOS compatibility for iPhones and iPads.',
+    q: 'How can I access Kerala Sellers on my phone?',
+    a: 'Use the browser-based seller dashboard on a compatible phone. Ask support about current app installation and compatible hardware before purchasing.',
   },
   {
     q: 'Can I connect a Bluetooth thermal printer to print bills from the app?',
@@ -37,7 +37,7 @@ const mobileFaqs = [
 const mobileStats = [
   { n: '100%', l: 'Store in Your Hand' },
   { n: '2 sec', l: 'Bluetooth Print' },
-  { n: 'Android', l: '8.0+ & iOS Ready' },
+  { n: 'Android', l: 'Mobile web access' },
   { n: '0%', l: 'Commission Cut' },
 ];
 
@@ -114,7 +114,7 @@ export default function MobileAppPage() {
             <span className="seo-hero__pill">✓ 58mm Bluetooth Printing</span>
             <span className="seo-hero__pill">✓ Camera Barcode Scanner</span>
             <span className="seo-hero__pill">✓ Unified Stock Sync</span>
-            <span className="seo-hero__pill">✓ Android 8.0+ &amp; iOS</span>
+            <span className="seo-hero__pill">✓ Mobile dashboard</span>
           </div>
 
           <div className="seo-hero__cta">
@@ -125,7 +125,7 @@ export default function MobileAppPage() {
               onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('start_99_store_click', { source: 'mobile_app_hero' })}
             >
               <Store size={20} />
-              <span>Start Your ₹99 Store Now →</span>
+              <span>Create Free Seller Account →</span>
             </Link>
             <Link href="#app-features" className="seo-btn-secondary">
               <span>See App Features</span>
@@ -230,10 +230,10 @@ export default function MobileAppPage() {
               Run Your Store on Any Smartphone
             </h3>
             <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.9)', lineHeight: 1.6, margin: '0 0 20px' }}>
-              Tested with Android devices running Android 8.0 and later. Supports Samsung, Xiaomi, Vivo, Oppo, Realme, OnePlus, and iOS devices.
+              Check current app and printer compatibility with support. You can use the browser-based dashboard on a compatible phone.
             </p>
             <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 24px', display: 'flex', flexDirection: 'column', gap: 8, fontSize: 14 }}>
-              <li>✓ <strong>Quick Installation:</strong> Direct app APK &amp; Google Play Store package</li>
+              <li>✓ <strong>Quick Installation:</strong> Ask support for available installation options</li>
               <li>✓ <strong>Bluetooth 4.0/5.0:</strong> Connects to all standard 58mm/80mm thermal receipt printers</li>
               <li>✓ <strong>Secure &amp; Private:</strong> Safe OTP authentication and encrypted data transmission</li>
               <li>✓ <strong>Buyer Independence:</strong> Your customers shop via web browser — zero app download required for buyers</li>
@@ -243,10 +243,10 @@ export default function MobileAppPage() {
                 href="/register/seller"
                 className="seo-btn-primary"
                 style={{ background: '#a3e635', color: '#1a4845', fontWeight: 800 }}
-                onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('seller_registration_start', { source: 'mobile_app_download_cta' })}
+                onClick={() => typeof window !== 'undefined' && typeof window.ksTrack === 'function' && window.ksTrack('seller_registration_cta_click', { source: 'mobile_app_download_cta' })}
               >
                 <Store size={18} />
-                <span>Register &amp; Get Mobile App Access →</span>
+                <span>Create Free Seller Account →</span>
               </Link>
             </div>
           </div>

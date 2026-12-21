@@ -7,7 +7,7 @@ import { CheckCircle2 } from 'lucide-react';
  * Desktop: Connecting timeline steps. Mobile: Vertical clean sequence.
  */
 export default function HowItWorksSteps({
-  title = 'From Zero to Live Store in 10 Minutes',
+  title = 'Prepare and activate your online store',
   subtitle = 'Simple step-by-step setup built for busy Kerala sellers.',
   eyebrow = 'HOW IT WORKS',
   steps = [

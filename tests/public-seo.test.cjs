@@ -1,0 +1,11 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const S=require('../app/lib/public-seo.cjs');
+const store={store_slug:'demo-shop',name:'Demo',verification_status:'verified'};
+const p={id:12,name:'Test product',is_active:true,online_stock:1,total_stock:1,sale_type:'BOTH'};
+const active={indexable:true,store,official_url:'https://www.keralasellers.in/shop/demo-shop/',products:[p]};
+test('use API explicit eligibility; missing/false must fail closed',()=>{assert.equal(S.indexedShop(active),true);assert.equal(S.indexedShop({...active,indexable:false}),false);assert.equal(S.indexedShop({...active,indexable:undefined}),false);assert.equal(S.indexedShop({...active,store:{...store,verification_status:'rejected'}}),false)});
+test('normalize canonical and accept only trusted matching tenant domain',()=>{assert.equal(S.canonicalStore(active),'https://www.keralasellers.in/shop/demo-shop');assert.equal(S.canonicalStore({...active,official_url:'https://demo-shop.keralasellers.in/'}),'https://demo-shop.keralasellers.in');for(const official_url of ['https://attacker.example/','https://other.keralasellers.in/','http://demo-shop.keralasellers.in','https://demo-shop.keralasellers.in/cart','https://user@demo-shop.keralasellers.in/'])assert.equal(S.canonicalStore({...active,official_url}),'https://www.keralasellers.in/shop/demo-shop')});
+test('never emit a numeric phone slug as canonical',()=>assert.equal(S.canonicalStore({store_slug:'9999999999'}),null));
+test('products must be in eligible storefront, listed and in stock',()=>{assert.equal(S.eligibleProduct(active,12),p);assert.equal(S.eligibleProduct(active,13),null);assert.equal(S.eligibleProduct({...active,indexable:false},12),null);assert.equal(S.eligibleProduct({...active,products:[{...p,online_stock:0}]},12),null);assert.equal(S.shopProductUrl(active,12),'https://www.keralasellers.in/shop/demo-shop/product/12')});
+test('offline catalogue can display in-store stock, not fake online inventory',()=>{const offline={...active,reason:'OFFLINE_ONLY_NO_CHECKOUT',products:[{...p,online_stock:0,total_stock:2,sale_type:'OFFLINE'}]};assert.ok(S.eligibleProduct(offline,12));assert.equal(S.eligibleProduct({...offline,reason:null},12),null)});

@@ -16,7 +16,7 @@ import {
 
 const faqs = [
   {
-    q: 'Which is the best and most affordable ecommerce platform in Kerala to start my own online store?',
+    q: 'How much does an affordable ecommerce platform in Kerala cost?',
     a: 'Kerala Sellers (keralasellers.in) is the leading affordable ecommerce platform in Kerala. You get your own branded online store (keralasellers.in/shop/yourname or custom subdomain yourshop.keralasellers.in), integrated POS billing system, real-time stock management, and a full seller admin panel starting at just ₹99/month with 0% commission on sales.',
   },
   {
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: 'How much does Kerala Sellers cost compared to Shopify or hiring a web agency?',
-    a: 'Hiring an agency costs ₹35,000–₹1,00,000 upfront plus hosting fees. Shopify starts at ₹1,999/month plus transaction fees and paid plugins. Kerala Sellers starts at ₹99/month (Starter Plan, up to 50 products) with ₹0 setup cost, 0% platform commission, and modular add-ons so you only pay for extras your shop actually uses.',
+    a: 'The Starter plan is ₹99 per 30 days for up to 20 products. Register free; payment gateway charges, taxes and hardware or add-ons may apply separately. Compare plans based on the features you need.',
   },
   {
     q: 'Can I manage my ecommerce store, billing, and stock from my smartphone?',
@@ -45,13 +45,13 @@ const stats = [
   { n: '₹99/mo', l: 'Own Ecommerce Store' },
   { n: '0%', l: 'Sales Commission' },
   { n: '4-in-1', l: 'Store + POS + Stock + Admin' },
-  { n: '10 min', l: 'Live Setup Time' },
+  { n: '20', l: 'Starter Products' },
 ];
 
 const problems = [
   {
     problem: 'Web agencies charge ₹35,000–₹1,00,000 upfront + annual hosting and developer maintenance fees',
-    solution: 'Launch your own branded ecommerce store in 10 minutes starting at ₹99/month with ₹0 setup cost and zero coding.',
+    solution: 'Create an account and prepare your product catalogue. Activate a Starter store from ₹99/month for up to 20 products.',
   },
   {
     problem: 'Global builders like Shopify cost ₹1,999+/month and charge extra for POS billing, WhatsApp, and staff tools',
@@ -59,7 +59,7 @@ const problems = [
   },
   {
     problem: 'Marketplaces (Amazon, Flipkart, Swiggy, Meesho) take 15%–40% commission and own your customers',
-    solution: '0% platform commission forever. Your brand, your direct customer data, and 100% of money settled directly to your bank account via Razorpay.',
+    solution: '0% platform commission. Customers pay through your configured gateway; gateway fees and applicable taxes may apply.',
   },
   {
     problem: 'Using separate software for website orders, counter POS billing, and stock inventory leads to double-selling',
@@ -160,7 +160,7 @@ const workingSteps = [
   {
     step: 'Step 4',
     title: 'Automated Stock Sync, Order Fulfilment & Direct Bank Payouts',
-    desc: 'Every online order or counter bill updates your master stock count in real time. Track orders from Confirmed → Packed → Shipped → Delivered while Razorpay settles 100% of online payments directly to your bank account with 0% commission.',
+    desc: 'Manage stock and orders with your configured dashboard. Payments are subject to gateway terms, fees and taxes.',
   },
 ];
 
@@ -177,11 +177,11 @@ export default function AffordableEcommerceKeralaPage() {
         <div className="seo-hero__inner">
           <div className="seo-hero__badge">
             <Sparkles size={15} color="#a3e635" />
-            <span>#1 Leading Affordable Ecommerce &amp; Retail Platform in Kerala</span>
+            <span>Affordable Ecommerce &amp; Retail Platform in Kerala</span>
           </div>
 
           <h1 className="seo-hero__h1" id="aff-ecom-h1">
-            Best Affordable <em>Ecommerce for Your Own Brand</em> — With POS Billing, Stock &amp; Admin Panel
+            Affordable <em>Ecommerce for Your Own Brand</em> — with POS Billing and Inventory
           </h1>
 
           <p className="seo-hero__sub">
@@ -199,7 +199,7 @@ export default function AffordableEcommerceKeralaPage() {
           <div className="seo-hero__cta">
             <Link href="/register/seller" className="seo-btn-primary" id="aff-ecom-hero-cta">
               <Store size={19} />
-              <span>Start Your ₹99 Store Free →</span>
+              <span>Create Free Seller Account →</span>
             </Link>
             <Link href="#how-platform-works" className="seo-btn-secondary">
               <span>See How the Platform Works</span>
@@ -223,7 +223,7 @@ export default function AffordableEcommerceKeralaPage() {
           </p>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 24 }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: 24 }}>
           {platformPillars.map((p) => (
             <div
               key={p.title}
@@ -331,7 +331,7 @@ export default function AffordableEcommerceKeralaPage() {
           <div className="seo-section__header">
             <p className="seo-section__eyebrow">TRANSPARENT COST &amp; FEATURE COMPARISON</p>
             <h2 className="seo-section__h2" id="compare-h2">
-              Why Kerala Sellers Is the Best &amp; Most Affordable Ecommerce Platform
+              Compare Kerala Sellers Subscription Plans
             </h2>
             <p className="seo-section__lead">
               Compare the true cost of owning and running an online + offline store across platforms.
@@ -343,29 +343,26 @@ export default function AffordableEcommerceKeralaPage() {
               <thead>
                 <tr style={{ background: '#1a4845', color: '#ffffff' }}>
                   <th style={{ padding: '16px 20px', fontWeight: 700 }}>Feature / Cost Metric</th>
-                  <th style={{ padding: '16px 20px', fontWeight: 800, background: '#123432', color: '#a3e635' }}>Kerala Sellers (Recommended)</th>
-                  <th style={{ padding: '16px 20px', fontWeight: 700 }}>Shopify / Global SaaS</th>
-                  <th style={{ padding: '16px 20px', fontWeight: 700 }}>Custom Web Agency</th>
-                  <th style={{ padding: '16px 20px', fontWeight: 700 }}>Amazon / Swiggy / Meesho</th>
+                  <th style={{ padding: '16px 20px', fontWeight: 800, background: '#123432', color: '#a3e635' }}>Starter</th>
+                  <th style={{ padding: '16px 20px', fontWeight: 700 }}>Growth</th>
+                  <th style={{ padding: '16px 20px', fontWeight: 700 }}>Pro</th>
                 </tr>
               </thead>
               <tbody>
                 {[
-                  ['Upfront Setup Cost', '₹0 (Free Registration)', '₹0 (Requires tech setup)', '₹35,000 – ₹1,00,000+', '₹0 (Strict onboarding)'],
-                  ['Monthly Plan', 'From ₹99 / month', '₹1,999+ / month', '₹1,500 – ₹3,500 hosting/AMC', 'Variable listing fees'],
-                  ['Sales Commission', '0% Commission Forever', '0% – 2% extra transaction fee', '0%', '15% to 40% cut per order'],
-                  ['Own Branded Store Link', 'Yes (shop link & custom subdomain)', 'Yes', 'Yes', 'No (Competitors shown next to you)'],
-                  ['Walk-in POS Billing System', 'Built-in Mobile & Web POS + Thermal Print', 'Paid POS Pro add-on (₹7,000/mo)', 'Costs ₹15,000+ extra software', 'Not available'],
-                  ['Stock, Supplier & Purchase ERP', 'Built-in Live Sync, History & Purchases', 'Requires paid third-party apps', 'Custom quote required', 'Marketplace warehouse only'],
-                  ['Seller Admin Panel & Mobile App', '22-Module Web Admin + Android/iOS App', 'Complex English-only dashboard', 'Basic CMS, rarely mobile-friendly', 'Complex seller central'],
-                  ['Local Support & Language', 'English + Malayalam Support (Kochi)', 'Global ticket support', 'Slow developer dependency', 'Automated bot tickets'],
+                  ['Price per 30 days', '₹99', '₹299', '₹599'],
+                  ['Product limit', '20', '200', 'No plan cap'],
+                  ['Store link', 'Path URL', 'Custom subdomain eligible', 'Custom subdomain eligible'],
+                  ['POS, stock, supplier & purchase tools', 'Included', 'Included', 'Included'],
+                  ['GST invoice and advanced reports', 'Not included', 'Included', 'Included'],
+                  ['Advanced inventory, loyalty, multi-branch', 'Not included', 'Not included', 'Included'],
+                  ['Optional hardware, taxes and gateway fees', 'Separate', 'Separate', 'Separate'],
                 ].map((row, i) => (
                   <tr key={row[0]} style={{ borderBottom: '1px solid #e2e8f0', background: i % 2 === 0 ? '#ffffff' : '#f8fafc' }}>
                     <td style={{ padding: '14px 20px', fontWeight: 700, color: '#0f172a' }}>{row[0]}</td>
                     <td style={{ padding: '14px 20px', fontWeight: 800, color: '#166534', background: '#f0fdf4' }}>✓ {row[1]}</td>
                     <td style={{ padding: '14px 20px', color: '#475569' }}>{row[2]}</td>
                     <td style={{ padding: '14px 20px', color: '#475569' }}>{row[3]}</td>
-                    <td style={{ padding: '14px 20px', color: '#475569' }}>{row[4]}</td>
                   </tr>
                 ))}
               </tbody>

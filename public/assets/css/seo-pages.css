@@ -900,3 +900,10 @@
   .seo-ps-grid { grid-template-columns: 1fr; }
   .seo-ps-card__arrow { transform: rotate(90deg); margin: 4px 0; }
 }
+
+/* Prevent intrinsic card widths from expanding narrow mobile pages. */
+@media (max-width: 640px) {
+  .seo-section, .seo-hero, .seo-btn-primary, .seo-btn-secondary { box-sizing: border-box; min-width: 0; max-width: 100%; }
+  .seo-section > div { min-width: 0; overflow-wrap: anywhere; }
+  .seo-btn-primary, .seo-btn-secondary { white-space: normal; }
+}
