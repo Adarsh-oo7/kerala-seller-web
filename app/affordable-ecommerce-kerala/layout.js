@@ -37,7 +37,7 @@ function AffordableEcommerceJsonLd() {
         '@type': 'WebPage',
         '@id': `${PAGE_URL}#webpage`,
         url: PAGE_URL,
-        name: 'Best & Leading Affordable Ecommerce Platform in Kerala — Own Store, POS Billing, Stock & Admin Panel',
+        name: 'Affordable Ecommerce Platform in Kerala — Own Store, POS Billing, Stock & Admin Panel',
         description:
           'Launch your own affordable ecommerce store in Kerala from ₹99/month with 0% commission. Complete platform with online store builder, POS billing system, stock management, and seller admin panel.',
         inLanguage: 'en-IN',
@@ -66,13 +66,6 @@ function AffordableEcommerceJsonLd() {
           priceCurrency: 'INR',
           billingDuration: 'P1M',
           description: 'Starter Plan: ₹99/month for up to 50 products, 0% marketplace commission, free setup',
-        },
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '4.9',
-          reviewCount: '142',
-          bestRating: '5',
-          worstRating: '1',
         },
         featureList: [
           'Own Branded Ecommerce Storefront & Custom Subdomain (yourshop.keralasellers.in)',
@@ -106,7 +99,7 @@ function AffordableEcommerceJsonLd() {
 }
 
 export const metadata = {
-  title: 'Best Affordable Ecommerce Platform in Kerala: Own Store, POS Billing & Stock from ₹99/mo',
+  title: 'Affordable Ecommerce Platform in Kerala | Kerala Sellers',
   description:
     'Looking for affordable ecommerce for your own business? Launch your own online store, POS billing system, stock management & seller admin panel from ₹99/mo with 0% commission.',
   keywords: [
@@ -125,14 +118,9 @@ export const metadata = {
   ],
   alternates: {
     canonical: PAGE_URL,
-    languages: {
-      'en-IN': PAGE_URL,
-      'ml-IN': `${BRAND.url}/ml/online-vilpana`,
-      'x-default': PAGE_URL,
-    },
   },
   openGraph: {
-    title: 'Best & Leading Affordable Ecommerce Platform for Your Own Store | Kerala Sellers',
+    title: 'Affordable Ecommerce Platform for Your Own Store | Kerala Sellers',
     description:
       'Your own online store, counter POS billing, stock & purchase management, and full seller admin panel starting at ₹99/month. 0% commission.',
     url: PAGE_URL,
@@ -150,7 +138,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Best Affordable Ecommerce Platform in Kerala | From ₹99/mo',
+    title: 'Affordable Ecommerce Platform in Kerala | From ₹99/mo',
     description:
       'Own ecommerce store + POS billing + stock management + admin panel. 0% commission, 10-minute setup.',
   },

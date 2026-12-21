@@ -8,29 +8,7 @@ import { Star, MapPin } from 'lucide-react';
 export default function TestimonialsGrid({
   title = 'Trusted by Sellers Across Kerala',
   subtitle = 'See how home bakers, Instagram boutiques, and local shop owners run their business with KeralaSellers.',
-  testimonials = [
-    {
-      name: 'Priya R.',
-      business: 'Handmade Jewellery & Crafts',
-      location: 'Kochi, Kerala',
-      text: 'I used to spend hours answering DM inquiries on Instagram. Now I put my KeralaSellers store link in my bio, customers pick items and checkout directly. It cut my order handling time by 80%!',
-      rating: 5,
-    },
-    {
-      name: 'Anil Kumar',
-      business: 'Retail & Gourmet Bakery',
-      location: 'Calicut, Kerala',
-      text: 'Having counter POS billing and my online WhatsApp catalogue share the same stock inventory means no double entries and zero overselling. Very easy for non-technical shop owners.',
-      rating: 5,
-    },
-    {
-      name: 'Fathima S.',
-      business: 'Boutique & Sarees',
-      location: 'Trivandrum, Kerala',
-      text: 'Zero commission makes a huge difference compared to Meesho or Amazon. I keep 100% of my revenue and money goes straight to my bank via Razorpay UPI.',
-      rating: 5,
-    },
-  ],
+  testimonials = [],
 }) {
   if (!testimonials || testimonials.length === 0) return null;
 

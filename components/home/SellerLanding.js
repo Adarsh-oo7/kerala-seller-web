@@ -404,7 +404,7 @@ export default function SellerLanding() {
             </span>
             <h2 className="section-title">The Old Way vs The Kerala Sellers Way</h2>
             <p className="section-subtitle">
-              See why hundreds of Kerala retail shops, home bakers, and social sellers are making the switch.
+              Compare store management options for Kerala retail shops, home bakers, and social sellers.
             </p>
           </div>
 
@@ -459,7 +459,7 @@ export default function SellerLanding() {
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 14 }}>
                 {[
                   'Starting at just ₹99/month. Zero upfront investment, no developer needed',
-                  '0% marketplace commission — 100% of your earnings go straight to your bank account',
+                  '0% marketplace commission; payment gateway fees and applicable taxes may still apply',
                   '1 branded store link in your bio and status: customers self-browse & order 24/7',
                   'Instant Razorpay UPI, card, and net banking checkout with automated verification',
                   'Unified real-time inventory: counter sales and online orders auto-sync live',
@@ -691,7 +691,7 @@ export default function SellerLanding() {
             <FeatureCard
               icon={<CheckCircle className="overviewicon" />}
               title="0% Commission"
-              text="Keep 100% of your profits. No hidden charges ever."
+              text="No platform commission on sales. Payment gateway fees and applicable taxes may still apply."
               color="#10b981"
               delay="0ms"
             />
@@ -959,33 +959,6 @@ export default function SellerLanding() {
               <Store size={20} />
               <span>Start Your Mobile Store (₹99/mo)</span>
             </Link>
-          </div>
-        </div>
-
-        <div className="section" data-animate id="success">
-          <div className="section-header">
-            <h2 className="section-title">Join Kerala's Growing Community of Online Sellers</h2>
-            <p className="section-subtitle">
-              Real stories from Kerala entrepreneurs
-            </p>
-          </div>
-
-          <div className="trust-grid">
-            <TestimonialCard
-              name="Ramesh Kumar"
-              location="Thiruvananthapuram"
-              text="Zero commission helped me earn ₹2.5L+ monthly. Best decision for my electronics business!"
-            />
-            <TestimonialCard
-              name="Priya Menon"
-              location="Kochi"
-              text="Started my handicrafts store in just 10 minutes. Very easy platform to use."
-            />
-            <TestimonialCard
-              name="Abdul Rehman"
-              location="Kozhikode"
-              text="My own store link boosted my spices brand. Customers trust me more now!"
-            />
           </div>
         </div>
 

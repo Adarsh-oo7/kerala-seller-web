@@ -8,7 +8,7 @@ const LINKS = [
   { label: 'Facebook', href: BRAND.profiles.facebook },
   { label: 'YouTube @KeralaSellers', href: BRAND.profiles.youtube },
   { label: 'LinkedIn', href: BRAND.profiles.linkedin },
-  { label: 'Google listing', href: BRAND.profiles.google },
+  { label: 'Digital Product Solutions on Google', href: BRAND.profiles.google },
   { label: 'Email', href: `mailto:${BRAND.email}` },
   { label: BRAND.parent.name, href: BRAND.parent.url },
 ];
@@ -21,7 +21,7 @@ export default function OfficialProfilesList() {
           <div>
             <h4>{item.label}</h4>
             <p>
-              <a href={item.href} target="_blank" rel="noopener noreferrer me">
+              <a href={item.href} target="_blank" rel={(item.href === BRAND.parent.url || item.href === BRAND.profiles.google) ? "noopener noreferrer" : "noopener noreferrer me"}>
                 {item.label === 'Email' ? BRAND.email : item.href.replace(/^https?:\/\//, '')}
               </a>
             </p>

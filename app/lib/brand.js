@@ -46,13 +46,9 @@ export const BRAND = {
 
 export const BRAND_SAME_AS = [
   BRAND.profiles.linkedin,
-  BRAND.profiles.google,
   BRAND.profiles.instagram,
-  BRAND.profiles.instagramAlt,
   BRAND.profiles.facebook,
   BRAND.profiles.youtube,
-  BRAND.parent.url,
-  BRAND.developer.portfolio,
 ];
 
 export function organizationJsonLd() {
@@ -73,14 +69,6 @@ export function organizationJsonLd() {
     },
     email: BRAND.email,
     telephone: BRAND.phoneTel,
-    foundingDate: '2024',
-    numberOfEmployees: { '@type': 'QuantitativeValue', value: 12 },
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: 'Kochi',
-      addressRegion: 'Kerala',
-      addressCountry: 'IN',
-    },
     areaServed: [
       { '@type': 'State', name: 'Kerala' },
       { '@type': 'Country', name: 'India' },

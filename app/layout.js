@@ -23,7 +23,7 @@ export const metadata = {
   // 38 chars — default fallback title for pages without their own
   title: 'Kerala Sellers | Sell Online in Kerala',
   description:
-    'Own Kerala store for Instagram & WhatsApp sellers. Share a store link, take orders in one place, keep 100% of sales. Zero commission. Free setup.',
+    'Online store, POS billing and inventory tools for Kerala businesses. Share your store via Instagram or WhatsApp. Zero platform commission; payment fees and taxes may apply.',
   authors: [{ name: 'Adarsh B S' }, { name: 'Aromal V G' }],
   creator: 'Digital Product Solutions',
   publisher: 'Kerala Sellers',

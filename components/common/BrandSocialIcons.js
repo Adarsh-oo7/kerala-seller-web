@@ -9,7 +9,7 @@ const ITEMS = [
   { href: BRAND.profiles.instagramAlt, label: 'Instagram second page', Icon: Instagram },
   { href: BRAND.profiles.youtube, label: 'YouTube', Icon: Youtube },
   { href: BRAND.profiles.linkedin, label: 'LinkedIn', Icon: Linkedin },
-  { href: BRAND.profiles.google, label: 'Google Business', Icon: Globe },
+  { href: BRAND.profiles.google, label: 'Digital Product Solutions on Google', Icon: Globe },
   { href: `mailto:${BRAND.email}`, label: 'Email', Icon: Mail },
   { href: BRAND.parent.url, label: BRAND.parent.name, Icon: Globe },
 ];
@@ -22,7 +22,7 @@ export default function BrandSocialIcons({ className = 'footer-socials', iconCla
           key={item.href + item.label}
           href={item.href}
           target={item.href.startsWith('mailto:') ? undefined : '_blank'}
-          rel={item.href.startsWith('mailto:') ? undefined : 'noopener noreferrer me'}
+          rel={item.href.startsWith('mailto:') ? undefined : (item.href === BRAND.parent.url || item.href === BRAND.profiles.google) ? 'noopener noreferrer' : 'noopener noreferrer me'}
           aria-label={item.label}
         >
           <item.Icon className={iconClassName} />

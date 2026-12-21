@@ -4,9 +4,9 @@ import { BRAND } from './lib/brand';
 const HOME_URL = `${BRAND.url}/`;
 
 export const metadata = {
-  title: 'Kerala Sellers: Best Affordable Ecommerce, POS Billing & Stock App from ₹99/mo',
+  title: 'Kerala Sellers | Online Store, POS Billing & Inventory',
   description:
-    'Leading affordable ecommerce platform in Kerala: launch your own online store, POS billing system, stock management & seller admin panel from ₹99/month with 0% commission.',
+    'Build an online store in Kerala, share your catalogue on WhatsApp and Instagram, and manage POS billing, orders and inventory from ₹99/month.',
   keywords: [
     'Kerala Sellers',
     'affordable ecommerce platform kerala',
@@ -92,42 +92,6 @@ function HomeJsonLd() {
         },
       },
       {
-        '@type': 'LocalBusiness',
-        '@id': `${BRAND.url}/#localbusiness`,
-        name: BRAND.name,
-        image: `${BRAND.url}/assets/images/logo/KERALA%20SELLERS%20transp.png`,
-        description:
-          'Kerala Sellers is a zero-commission e-commerce platform for Instagram and WhatsApp sellers in Kerala. Launch your own online store in under 10 minutes.',
-        url: BRAND.url,
-        telephone: BRAND.phoneTel,
-        email: BRAND.email,
-        address: {
-          '@type': 'PostalAddress',
-          addressLocality: 'Kochi',
-          addressRegion: 'Kerala',
-          addressCountry: 'IN',
-        },
-        geo: {
-          '@type': 'GeoCoordinates',
-          latitude: '9.9312',
-          longitude: '76.2673',
-        },
-        areaServed: [
-          { '@type': 'State', name: 'Kerala' },
-          { '@type': 'Country', name: 'India' },
-        ],
-        sameAs: [
-          BRAND.profiles.instagram,
-          BRAND.profiles.facebook,
-          BRAND.profiles.youtube,
-          BRAND.profiles.linkedin,
-        ],
-        openingHours: 'Mo-Su 00:00-23:59',
-        priceRange: '₹',
-        currenciesAccepted: 'INR',
-        paymentAccepted: 'UPI, Credit Card, Debit Card, Net Banking',
-      },
-      {
         '@type': 'SoftwareApplication',
         '@id': `${BRAND.url}/#software`,
         name: 'Kerala Sellers',
@@ -171,7 +135,7 @@ function HomeJsonLd() {
             name: 'How much does an online store cost on Kerala Sellers?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Registration is free. The Starter Plan is ₹99/month for up to 50 products with 0% marketplace commission. No coding or web developer is required, and setup takes under 10 minutes.',
+              text: 'Registration is free. The Starter Plan is ₹99/month for up to 50 products with 0% marketplace commission. No coding is required to set up a store.',
             },
           },
           {
@@ -179,7 +143,7 @@ function HomeJsonLd() {
             name: 'Does Kerala Sellers charge a commission on sales?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'No. Kerala Sellers charges 0% marketplace commission on all sales. 100% of customer payments go directly into your bank account via integrated Razorpay UPI, cards, and net banking.',
+              text: 'No. Kerala Sellers charges 0% marketplace commission on all sales. Payment gateway fees and applicable taxes may still apply.',
             },
           },
           {
