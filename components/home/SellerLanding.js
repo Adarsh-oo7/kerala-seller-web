@@ -7,6 +7,7 @@ import {
   Smartphone, Printer, Bell, Check, MessageCircle, Receipt,
   ShieldCheck, ShoppingBag, Sparkles, XCircle, Zap
 } from 'lucide-react';
+import VideoPreview from '../common/VideoPreview';
 import SellerStartLinks from '../common/SellerStartLinks';
 import BrandSocialIcons from '../common/BrandSocialIcons';
 import { BRAND } from '../../app/lib/brand';
@@ -670,21 +671,12 @@ export default function SellerLanding() {
             </div>
             <h2 className="section-title">What is Kerala Sellers?</h2>
             <p className="section-subtitle">
-              Watch this 2-minute video to see how you get a store and start taking orders
+              Watch the official introduction to Kerala Sellers for local shops and small businesses.
             </p>
           </div>
 
           <div className="video-wrapper">
-            <iframe
-              loading="lazy"
-              width="100%"
-              height="100%"
-              src="https://www.youtube.com/embed/ggkqC6ALK_c"
-              title="What is Kerala Sellers"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
+            <VideoPreview youtubeId="ggkqC6ALK_c" />
           </div>
 
           <div className="features-grid">
@@ -728,16 +720,7 @@ export default function SellerLanding() {
           </div>
 
           <div className="video-wrapper">
-            <iframe
-              loading="lazy"
-              width="100%"
-              height="100%"
-              src="https://www.youtube.com/embed/GTeeLBSYkjw"
-              title="How to Create Store"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
+            <VideoPreview youtubeId="GTeeLBSYkjw" />
           </div>
 
           <div className="steps-container">
@@ -789,16 +772,7 @@ export default function SellerLanding() {
           </div>
 
           <div className="video-wrapper">
-            <iframe
-              loading="lazy"
-              width="100%"
-              height="100%"
-              src="https://www.youtube.com/embed/ETjJ4BHp06o"
-              title="Setup Razorpay"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
+            <VideoPreview youtubeId="ETjJ4BHp06o" />
           </div>
 
           <div className="steps-container">
