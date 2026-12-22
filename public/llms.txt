@@ -28,3 +28,4 @@ The [public plan catalogue](https://api.keralasellers.in/api/subscriptions/plans
 ## Seller guides
 
 - [Instagram](https://www.keralasellers.in/for/instagram-sellers), [WhatsApp](https://www.keralasellers.in/for/whatsapp-sellers), [home businesses](https://www.keralasellers.in/for/home-businesses), [retail and small businesses](https://www.keralasellers.in/for/small-businesses), [resellers](https://www.keralasellers.in/for/resellers), and [social sellers](https://www.keralasellers.in/for/social-media-sellers)
+- [Home bakery seller guide](https://www.keralasellers.in/for/home-bakeries): catalogue information, realistic product quantities, fulfilment and food-compliance checklist; [boutique and clothing seller guide](https://www.keralasellers.in/for/boutiques): size/colour catalogue, stock, online orders and counter billing.

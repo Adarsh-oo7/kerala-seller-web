@@ -94,6 +94,7 @@ export const FOR_PAGES = {
       { q: 'Will Kerala Sellers replace my Instagram account?', a: 'No. You keep your Instagram exactly as it is. Kerala Sellers adds the ordering layer — followers who are ready to buy go from your post to your store. It is additive, not a replacement.' },
     ],
     links: [
+      { href: '/for/boutiques', label: 'Online store for boutiques and clothing sellers' },
       { href: '/for/whatsapp-sellers', label: 'WhatsApp Sellers' },
       { href: '/for/social-media-sellers', label: 'Social Media Sellers' },
       { href: '/features/online-store-builder', label: 'Store Builder' },
@@ -143,6 +144,8 @@ export const FOR_PAGES = {
       { q: 'Is the store link safe to share in WhatsApp groups?', a: 'Completely safe. It is a standard web link (keralasellers.in/shop/yourname) — no tracking or spam. Safe to share in groups, broadcast lists, and statuses.' },
     ],
     links: [
+      { href: '/for/home-bakeries', label: 'Online store for home bakeries' },
+      { href: '/for/boutiques', label: 'Product catalogue for boutiques' },
       { href: '/for/instagram-sellers', label: 'Instagram Sellers' },
       { href: '/for/home-businesses', label: 'Home Businesses' },
       { href: '/features/order-management', label: 'Order Management' },
@@ -192,6 +195,8 @@ export const FOR_PAGES = {
       { q: 'What if my business is not registered?', a: 'No GST number is required simply to create an account. Registration and tax obligations depend on your products, turnover and business circumstances.' },
     ],
     links: [
+      { href: '/for/boutiques', label: 'Boutique online store and counter billing' },
+      { href: '/for/home-bakeries', label: 'Bakery order and catalogue guide' },
       { href: '/for/home-businesses', label: 'Home Businesses' },
       { href: '/features/online-store-builder', label: 'Store Builder' },
       { href: '/features/inventory-management', label: 'Inventory Management' },
@@ -238,7 +243,7 @@ export const FOR_PAGES = {
       title: 'Home Based Business Ideas That Sell Well in Kerala',
       lead: 'Popular low-investment businesses Kerala sellers already run from home. Each one works with a store link shared on WhatsApp and Instagram.',
       items: [
-        { title: 'Home Bakery & Cakes', desc: 'Birthday cakes, brownies, and plum cakes for Christmas. Set daily quantities so you never take more orders than your oven can handle. Get FSSAI registration before selling food.' },
+        { title: 'Home Bakery & Cakes', desc: 'Birthday cakes, brownies, and plum cakes for Christmas. Set daily quantities so you never take more orders than your oven can handle. Check the applicable FSSAI registration or licence requirements before selling food.' },
         { title: 'Pickles, Masala & Snacks', desc: 'Homemade achar, chammanthi podi, banana chips, and halwa sell all year to Keralites in Kerala and the Gulf. List each pack size as its own product.' },
         { title: 'Boutique & Tailoring', desc: 'Churidar stitching, kurtis, set mundu, and kids wear. Post new designs on Instagram and let customers order sizes directly from your store.' },
         { title: 'Handmade Jewellery & Crafts', desc: 'Resin art, terracotta, thread bangles, and gift hampers. Good photos and a store link do the selling while you make the next piece.' },
@@ -250,12 +255,14 @@ export const FOR_PAGES = {
       { q: 'What is the best home based business in Kerala to start with low investment?', a: 'The easiest are the ones that use skills you already have: a home bakery, pickles and snacks, tailoring, handmade crafts, or reselling. Start with a few products, share your Kerala Sellers store link on WhatsApp and Instagram, and add more as orders grow. Plans start at ₹99/month with no commission.' },
       { q: 'Veetil ninnu business online aakkan enthu cheyyanam?', a: 'Register on Kerala Sellers with your phone number, add your shop name and logo, upload your products with photos and prices, and share your store link on Instagram and WhatsApp. Complete plan and payment setup requirements before going live.' },
       { q: 'Can direct sellers and resellers in Kerala use Kerala Sellers?', a: 'Yes. Kerala Sellers is built for direct sellers, resellers, and home entrepreneurs across Kerala. You can upload products, share your store link in WhatsApp groups and Instagram, and take online payments with zero marketplace commission.' },
-      { q: 'I am a home baker — can I take pre-orders and limit quantities?', a: 'Yes. You can set available quantities per product, disable ordering when you are fully booked, and accept custom order notes from customers.' },
-      { q: 'Do I need a FSSAI license or any registration to sell food online?', a: 'Kerala Sellers does not require any business registration to sign up. However, for selling food commercially, FSSAI registration is advisable under Indian food safety law. Please check local compliance requirements.' },
+      { q: 'I am a home baker — can I take pre-orders and limit quantities?', a: 'Set available quantities per product and update stock as you reach capacity. State the lead time and confirm requested dates or custom details directly; this is not an automatic appointment calendar.' },
+      { q: 'Do I need a FSSAI license or any registration to sell food online?', a: 'An account is not a food business licence. Before selling food, check the registration or licensing requirements applicable to your business through the official FSSAI FoSCoS website, and comply with local requirements.' },
       { q: 'Can I set different prices for different customer groups?', a: 'Currently each product has one price. You can create multiple product listings for different variants or package sizes at different price points.' },
       { q: 'What happens if a customer orders and I cannot fulfil it?', a: 'You can cancel orders from your dashboard and initiate a refund through Razorpay. It is best to set accurate stock quantities to avoid this — but the option is there.' },
     ],
     links: [
+      { href: '/for/home-bakeries', label: 'Home bakery online store and order guide' },
+      { href: '/for/boutiques', label: 'Online clothing store for boutique sellers' },
       { href: '/for/resellers', label: 'Resellers & Dropshipping' },
       { href: '/for/small-businesses', label: 'Small Businesses' },
       { href: '/for/whatsapp-sellers', label: 'WhatsApp Sellers' },

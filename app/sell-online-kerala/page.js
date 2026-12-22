@@ -18,7 +18,7 @@ import {
 const faqs = [
   {
     q: "How do I sell my products online in Kerala?",
-    a: "Register on Kerala Sellers for free, add your shop name and logo, upload your products with photos and prices, then share your unique store link (keralasellers.in/shop/yourname) on Instagram, WhatsApp, Facebook, or anywhere. Your customers can browse and order directly — no DMs needed.",
+    a: "Register free, create your profile and catalogue, choose a paid plan and configure payment and delivery settings. Share the activated store link on Instagram or WhatsApp; store orders appear in your dashboard.",
   },
   {
     q: "Can I sell only in Kerala? I don't want pan-India shipping.",
@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "I already sell on Instagram and WhatsApp. Why do I need this?",
-    a: "Right now you're typing the same price replies hundreds of times. With Kerala Sellers, customers visit your store link, add to cart themselves, and place orders. You get an organised order list instead of scattered DMs. Zero commission, so all income stays yours.",
+    a: "Right now you're typing the same price replies hundreds of times. With Kerala Sellers, customers visit your store link, add to cart themselves, and place orders. You get an organised order list instead of scattered DMs. 0% platform commission; payment-provider fees and taxes may apply.",
   },
   {
     q: "Is there any commission on sales?",
@@ -34,11 +34,11 @@ const faqs = [
   },
   {
     q: "How much does it cost to start an online store in Kerala?",
-    a: "Creating an account is free. After setup, you choose a monthly subscription plan based on how many products you sell. Starter activation starts at ₹99/month for up to 20 products. Payment fees, applicable taxes and selected add-ons are separate.",
+    a: "Account registration is free. Starter store activation is ₹99 for 30 days and includes up to 20 products, store and POS tools. Gateway fees, applicable taxes and optional extras are separate.",
   },
   {
     q: "I run a home bakery / sell homemade food. Can I use this?",
-    a: "Absolutely. The platform can be used by home bakeries, pickle businesses, craft shops, and jewellery pages. You set your products, prices, and availability. Customers order online and you deliver locally.",
+    a: "Eligible home businesses can list lawful products with descriptions, prices and quantities. Check applicable food or other business requirements and arrange fulfilment yourself.",
   },
   {
     q: "Do I need technical knowledge to set up my online store?",
@@ -81,18 +81,18 @@ const problems = [
   },
   {
     problem: "Losing track of stock — overselling or forgetting to update availability",
-    solution: "Stock management built in. Auto-update when products sell out. Never oversell again.",
+    solution: "Stock management built in. Auto-update when products sell out. Keep quantities accurate as stock changes.",
   },
 ];
 
 const features = [
   { icon: <Store size={24} color="#1a4845" />, title: "Your Own Branded Online Store", desc: "Get a personal store URL: keralasellers.in/shop/yourname. Professional, shareable, and 100% yours." },
   { icon: <MessageCircle size={24} color="#1a4845" />, title: "Perfect for Instagram & WhatsApp Sellers", desc: "Put your store link in Instagram bio or WhatsApp status. Customers browse and order without DMs." },
-  { icon: <DollarSign size={24} color="#1a4845" />, title: "0% Commission — Forever", desc: "We charge a small fixed monthly fee. Every rupee from sales goes directly into your bank account." },
+  { icon: <DollarSign size={24} color="#1a4845" />, title: "0% Platform Commission", desc: "Activate a paid store plan; Kerala Sellers does not charge platform commission. Payment-provider fees and applicable taxes may apply." },
   { icon: <Zap size={24} color="#1a4845" />, title: "Guided store setup", desc: "Register, prepare shop details and products, and activate an eligible paid plan." },
   { icon: <Package size={24} color="#1a4845" />, title: "Product Catalogue & Stock Sync", desc: "Upload product images, set prices, manage variants, track stock — all from your phone." },
   { icon: <LayoutDashboard size={24} color="#1a4845" />, title: "Order Management Dashboard", desc: "All orders in one clean dashboard. See customer details, payment status, and delivery info at a glance." },
-  { icon: <Receipt size={24} color="#1a4845" />, title: "Billing for Offline Shops", desc: "Offline shop? Use the billing add-on to generate receipts. Bridge your physical store with online selling." },
+  { icon: <Receipt size={24} color="#1a4845" />, title: "Billing for Offline Shops", desc: "Current paid plans include counter billing and POS tools. Compatible printer hardware is separate; advanced invoicing depends on entitlement." },
   { icon: <Smartphone size={24} color="#1a4845" />, title: "Mobile-First Dashboard", desc: "Manage your entire business from your phone. Designed for Kerala sellers who work on mobile." },
   { icon: <Globe size={24} color="#1a4845" />, title: "Built for Kerala & Local Delivery", desc: "Set your delivery zones — district-level or all-Kerala. Built for local businesses, not pan-India logistics." },
   { icon: <Share2 size={24} color="#1a4845" />, title: "Share Anywhere — Social Media", desc: "Your store link works everywhere. Share on bio, status, stories, groups — customers click and order." },
@@ -115,7 +115,7 @@ export default function SellOnlineKeralaPage() {
           </h1>
 
           <p className="seo-hero__sub">
-            Create a free seller account, prepare your products, and activate your store from ₹99/month for up to 20 products. Share your own link on Instagram and WhatsApp to organise orders and inventory.
+            Start an online business in Kerala with products you already sell. Create a free seller account, prepare your catalogue and activate your own store from ₹99 per 30 days for up to 20 products. Share the link on Instagram and WhatsApp; manage store orders and inventory. Payment-provider fees, taxes and selected extras are separate.
             <br /><em style={{ fontStyle: 'normal', opacity: 0.85, fontSize: '0.9em' }}>കേരളത്തിൽ സ്വന്തം ഉൽപ്പന്നങ്ങൾ ഓൺലൈനായി വിൽക്കാം.</em>
           </p>
 
@@ -218,6 +218,8 @@ export default function SellOnlineKeralaPage() {
             <li><Link href="/for/instagram-sellers">Instagram Sellers</Link></li>
             <li><Link href="/for/whatsapp-sellers">WhatsApp Sellers</Link></li>
             <li><Link href="/for/home-businesses">Home Businesses</Link></li>
+            <li><Link href="/for/home-bakeries">Home bakery online store and order setup</Link></li>
+            <li><Link href="/for/boutiques">Boutique and clothing online stores</Link></li>
             <li><Link href="/for/small-businesses">Small Businesses</Link></li>
             <li><Link href="/features">All Features &amp; Add-ons</Link></li>
             <li><Link href="/features/online-store-builder">Store Builder</Link></li>

@@ -13,7 +13,7 @@ export default function HowItWorksSteps({
   steps = [
     { n: '01', title: 'Register Free Account', desc: 'Sign up with your mobile phone number. No credit card or developer needed.' },
     { n: '02', title: 'Add Shop Name & Products', desc: 'Upload product photos, set prices, stock quantities, and custom options.' },
-    { n: '03', title: 'Share Your Store Link', desc: 'Put your link in Instagram bio, WhatsApp status, or share directly with buyers.' },
+    { n: '03', title: 'Activate & Share Your Store', desc: 'Choose a paid plan and configure your payment and delivery settings. Share your live link on Instagram, WhatsApp or directly with buyers.' },
     { n: '04', title: 'Receive Orders & Grow', desc: 'Orders land directly in your dashboard with customer details and UPI payment status.' },
   ],
 }) {

@@ -11,7 +11,7 @@ export default function sitemap() {
     // ── Core seller-facing & pillar pages ──
     { url: `${BRAND.url}/`,                              lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 1.0 },
     { url: `${BRAND.url}/affordable-ecommerce-kerala`,   lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.95 },
-    { url: `${BRAND.url}/sell-online-kerala`,            lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.95 },
+    { url: `${BRAND.url}/sell-online-kerala`,            lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.95 },
     { url: `${BRAND.url}/register/seller`,               lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.85 },
     { url: `${BRAND.url}/list-your-business-kerala`,     lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.85 },
 
@@ -25,12 +25,15 @@ export default function sitemap() {
     { url: `${BRAND.url}/mobile-app`,                    lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
 
     // ── Seller persona pages ──
-    { url: `${BRAND.url}/for/instagram-sellers`,         lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
-    { url: `${BRAND.url}/for/whatsapp-sellers`,          lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
-    { url: `${BRAND.url}/for/social-media-sellers`,      lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.8 },
+    { url: `${BRAND.url}/for/instagram-sellers`,         lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/for/whatsapp-sellers`,          lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/for/social-media-sellers`,      lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.8 },
     { url: `${BRAND.url}/for/small-businesses`,          lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/for/home-businesses`,           lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/for/resellers`,                 lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.8 },
+
+    { url: `${BRAND.url}/for/home-bakeries`,             lastModified: PRICING_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BRAND.url}/for/boutiques`,                 lastModified: PRICING_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
 
     // ── FAQ ──
     { url: `${BRAND.url}/faq`,                           lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.75 },

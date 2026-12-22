@@ -5,7 +5,7 @@ const PAGE_URL = `${BRAND.url}/sell-online-kerala`;
 const faqs = [
   {
     q: 'How do I sell my products online in Kerala?',
-    a: 'Register on Kerala Sellers for free, add your shop name and logo, upload your products with photos and prices, then share your unique store link on Instagram, WhatsApp, or Facebook. Customers browse and order without DMs.',
+    a: 'Register free, create your profile and catalogue, choose a paid plan and configure payment and delivery settings. Share the activated store link on Instagram or WhatsApp; store orders appear in your dashboard.',
   },
   {
     q: 'Can I sell only in Kerala?',
@@ -21,11 +21,11 @@ const faqs = [
   },
   {
     q: 'How much does it cost to start an online store in Kerala?',
-    a: 'Creating an account is free. Then you choose a monthly plan based on how many products you sell.',
+    a: 'Account registration is free. Starter store activation is ₹99 for 30 days and includes up to 20 products, store and POS tools. Gateway fees, applicable taxes and optional extras are separate.',
   },
   {
     q: 'I run a home bakery or sell homemade food. Can I use this?',
-    a: 'Yes. Home bakeries, pickles, handicrafts, and jewellery sellers use Kerala Sellers to take local orders online.',
+    a: 'Eligible home businesses can list lawful products with descriptions, prices and quantities. Check applicable food or other business requirements and arrange fulfilment yourself.',
   },
   {
     q: 'Do I need technical knowledge to set up my online store?',
@@ -46,9 +46,9 @@ const faqs = [
 ];
 
 export const metadata = {
-  title: 'Sell Online in Kerala: Direct Selling for Beginners',
+  title: 'Start an Online Business in Kerala | Sell Products from ₹99',
   description:
-    'Start selling online in Kerala with your own store link from ₹99/month. Built for beginners, WhatsApp & Instagram sellers and local shops. 0% commission.',
+    'Want to sell products online in Kerala? Create a store link for Instagram, WhatsApp or your local shop. Free registration; ₹99 per 30 days for 20 products.',
   keywords: [
     'sell products online Kerala',
     'direct selling for beginners in kerala',
