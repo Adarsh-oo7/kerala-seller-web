@@ -181,13 +181,13 @@ export const FOR_PAGES = {
       { emoji: '🏪', title: 'Your Own Online Store', desc: 'A branded store link for your business — keralasellers.in/shop/yourshopname. Professional, shareable, works on all phones.' },
       { emoji: '📊', title: 'Order Dashboard', desc: 'See all orders in one clean view. Filter by status, date, or customer. No more scattered order tracking.' },
       { emoji: '📦', title: 'Inventory Management', desc: 'Set quantities per product. Get alerts when stock is low. Auto-updates when products sell.' },
-      { emoji: '🧾', title: 'Billing Add-on', desc: 'Generate receipts for offline and online sales. Bridge your physical shop with your online store.' },
+      { emoji: '🧾', title: 'Billing & POS', desc: 'Generate receipts for offline and online sales. Bridge your physical shop with your online store.' },
       { emoji: '💳', title: 'All Payment Methods', desc: 'UPI, cards, net banking, wallets — all via Razorpay. Money goes directly to your account.' },
     ],
     faqs: [
       { q: 'Cheriya businessinu online tool — do I really need it?', a: 'If you are taking orders on WhatsApp or phone, losing track of stock, or manually managing payments, yes. Kerala Sellers organises all of that in one place with a guided setup workflow.' },
-      { q: 'Is this suitable for a shop that also sells offline?', a: 'Yes. The billing add-on lets you generate receipts for offline sales too. You manage physical shop and online store from the same dashboard.' },
-      { q: 'How is this different from using Swiggy/Zomato/Amazon?', a: 'Those platforms take 15–40% commission and own the customer relationship. On Kerala Sellers, it is your store, your customer data, and 0% commission.' },
+      { q: 'Is this suitable for a shop that also sells offline?', a: 'Yes. Current paid plans include billing and POS for offline sales too. You manage physical shop and online store from the same dashboard.' },
+      { q: 'How is this different from using Swiggy/Zomato/Amazon?', a: 'Kerala Sellers provides your own branded online store with 0% platform commission. Compare each service’s current fees; payment-provider charges and taxes may still apply.' },
       { q: 'Can I manage multiple product categories?', a: 'Yes. Create categories and subcategories for your products. Customers can filter and browse your catalogue just like a proper e-commerce store.' },
       { q: 'What if my business is not registered?', a: 'No GST number is required simply to create an account. Registration and tax obligations depend on your products, turnover and business circumstances.' },
     ],
@@ -203,15 +203,15 @@ export const FOR_PAGES = {
   'home-businesses': {
     slug: 'home-businesses',
     meta: {
-      title: 'Home Based Business in Kerala & Direct Selling for Beginners',
+      title: 'Sell Products from Home in Kerala | Online Store from ₹99',
       description:
-        'Start a home based business or direct selling in Kerala with your own store link. Perfect for beginners: home bakery, tailoring, reselling & crafts. 0% commission, from ₹99/mo.',
+        'Sell home-baked goods, tailoring, crafts or resale products online in Kerala. Free seller registration; own store from ₹99 per 30 days for 20 products. 0% platform commission.',
     },
     hero: {
       badge: '🏠 For Home Businesses & Direct Selling',
-      h1: ['Start a Home Based Business ', 'in Kerala'],
+      h1: ['Sell Products from Home ', 'in Kerala'],
       sub: 'Running a home bakery, direct selling, tailoring, or selling handmade goods? Kerala Sellers gives your home business a professional online store without renting a shop, building a website, or paying platform commission.',
-      pills: ['✓ Sell from home', '✓ Direct selling beginners', '✓ UPI payments', '✓ 0% commission'],
+      pills: ['✓ Sell from home', '✓ Store from ₹99', '✓ UPI payments', '✓ 0% commission'],
     },
     stats: [
       { n: 'Trusted', l: 'By Home Sellers' },
@@ -268,8 +268,8 @@ export const FOR_PAGES = {
   resellers: {
     slug: 'resellers',
     meta: {
-      title: 'Online Reseller Store & Dropshipping Kerala | Kerala Sellers',
-      description: 'Start reselling online in Kerala with your own store link. Add supplier products, set your margin, take UPI orders and keep 100% of profit. From ₹99/month.',
+      title: 'Online Store for Resellers in Kerala | From ₹99',
+      description: 'Create your own reseller store in Kerala. List products, set prices and share one order link on Instagram or WhatsApp. Paid activation from ₹99 for 20 products.',
     },
     hero: {
       badge: '🔁 For Resellers',

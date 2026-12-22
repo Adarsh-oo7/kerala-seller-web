@@ -5,19 +5,19 @@ const PAGE_URL = `${BRAND.url}/affordable-ecommerce-kerala`;
 const faqs = [
   {
     q: 'How much does an affordable ecommerce platform in Kerala cost?',
-    a: 'Kerala Sellers (keralasellers.in) is the leading affordable ecommerce platform in Kerala. You get your own branded online store (keralasellers.in/shop/yourname or custom subdomain yourshop.keralasellers.in), integrated POS billing system, real-time stock management, and a full seller admin panel starting at just ₹99/month with 0% commission on sales.',
+    a: 'Registration is free. Starter activation is ₹99 per 30 days for up to 20 products, a store link, billing and POS, inventory and order tools. Growth and Pro add custom subdomains. Platform commission is 0%; taxes, payment-provider fees and eligible add-ons may apply.',
   },
   {
     q: 'Who needs their own affordable ecommerce store instead of selling only on marketplaces or DMs?',
-    a: 'Retail shops, supermarkets, clothing boutiques, home bakers, homemade food sellers, electronics stores, pharmacies, spice merchants, resellers, and Instagram or WhatsApp sellers who want to own their customer relationship, avoid paying 15%–40% commission to aggregators, and avoid spending ₹35,000–₹1,00,000 on custom web developers.',
+    a: 'Retailers, boutiques, home bakers, craft businesses, resellers, and Instagram or WhatsApp sellers who need a branded store link and a way to manage orders without custom website development. Sellers remain responsible for applicable product and business requirements.',
   },
   {
     q: 'How does the Kerala Sellers platform work from start to finish?',
-    a: '1) Register with mobile OTP in 60 seconds and set up your store profile. 2) Upload products with photos, variants, prices, and stock quantities from your phone or PC admin panel. 3) Share your store link on WhatsApp, Instagram, and Google. 4) Customers self-browse, add to cart, and pay via Razorpay UPI/cards or COD. 5) Use the built-in POS billing system for walk-in counter sales — online and offline stock sync automatically in real time.',
+    a: 'Register with mobile OTP, create a shop profile, and upload products, prices and stock. Choose a paid plan to activate your store, configure payment and delivery settings, then share your live link. Use the included POS billing tools to record counter sales.',
   },
   {
     q: 'Does Kerala Sellers include a billing system, stock management, and admin panel in the same platform?',
-    a: 'Yes. Every seller gets a complete 22-module Seller Admin Panel covering ecommerce storefront management, GST/non-GST counter POS billing with 58mm Bluetooth thermal receipt printing, barcode generation, live stock tracking, stock audit history, supplier & purchase order management, shop expense tracking, customer loyalty points, and staff role permissions.',
+    a: 'All current paid plans include an online store, basic inventory, orders, billing and POS, barcode/SKU, supplier and purchase tools, expense and profit reports. Custom subdomain, GST invoice layout, loyalty, advanced inventory and staff limits depend on plan or eligible add-on. Printer hardware is separate.',
   },
   {
     q: 'How much does Kerala Sellers cost compared to Shopify or hiring a web agency?',
@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: 'Can I manage my ecommerce store, billing, and stock from my smartphone?',
-    a: 'Yes. Both the web Seller Admin Panel and the Kerala Sellers mobile app (Android & iOS) let you add products, process online orders, print Bluetooth thermal bills in 2 seconds, scan barcodes with your phone camera, and update stock from anywhere.',
+    a: 'Use the mobile-friendly seller dashboard to add products, process orders and manage stock. Barcode and receipt printing workflows depend on compatible device and hardware.',
   },
 ];
 
@@ -99,13 +99,11 @@ function AffordableEcommerceJsonLd() {
 }
 
 export const metadata = {
-  title: 'Affordable Ecommerce Platform in Kerala | Kerala Sellers',
+  title: 'Affordable E-commerce Kerala | Online Store from ₹99',
   description:
-    'Looking for affordable ecommerce for your own business? Launch your own online store, POS billing system, stock management & seller admin panel from ₹99/mo with 0% commission.',
+    'Sell products online in Kerala. Free registration; Starter ₹99 per 30 days includes 20 products, store, POS and inventory. 0% platform commission.',
   keywords: [
     'affordable ecommerce platform kerala',
-    'best ecommerce platform in kerala',
-    'leading ecommerce platform kerala',
     'own ecommerce store kerala',
     'low cost ecommerce website builder india',
     'ecommerce with billing and stock management',

@@ -1,6 +1,7 @@
 import { BRAND } from './lib/brand';
 
 const CONTENT_UPDATED = new Date('2026-11-22');
+const PRICING_UPDATED = new Date('2026-12-22');
 const LEGAL_UPDATED = new Date('2026-09-01');
 
 export default function sitemap() {
@@ -8,14 +9,14 @@ export default function sitemap() {
 
   return [
     // ── Core seller-facing & pillar pages ──
-    { url: `${BRAND.url}/`,                              lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 1.0 },
-    { url: `${BRAND.url}/affordable-ecommerce-kerala`,   lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.95 },
+    { url: `${BRAND.url}/`,                              lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 1.0 },
+    { url: `${BRAND.url}/affordable-ecommerce-kerala`,   lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.95 },
     { url: `${BRAND.url}/sell-online-kerala`,            lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.95 },
     { url: `${BRAND.url}/register/seller`,               lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.85 },
     { url: `${BRAND.url}/list-your-business-kerala`,     lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.85 },
 
     // ── Features hub & core system pages ──
-    { url: `${BRAND.url}/features`,                      lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
+    { url: `${BRAND.url}/features`,                      lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
     { url: `${BRAND.url}/features/seller-admin-panel`,   lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
     { url: `${BRAND.url}/features/online-store-builder`, lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/features/pos-billing-software`, lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
@@ -27,9 +28,9 @@ export default function sitemap() {
     { url: `${BRAND.url}/for/instagram-sellers`,         lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/for/whatsapp-sellers`,          lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/for/social-media-sellers`,      lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.8 },
-    { url: `${BRAND.url}/for/small-businesses`,          lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
-    { url: `${BRAND.url}/for/home-businesses`,           lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
-    { url: `${BRAND.url}/for/resellers`,                 lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.8 },
+    { url: `${BRAND.url}/for/small-businesses`,          lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/for/home-businesses`,           lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/for/resellers`,                 lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.8 },
 
     // ── FAQ ──
     { url: `${BRAND.url}/faq`,                           lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.75 },
@@ -50,10 +51,10 @@ export default function sitemap() {
     { url: `${BRAND.url}/shipping-delivery`,             lastModified: LEGAL_UPDATED, changeFrequency: 'yearly', priority: 0.3 },
 
     // ── Malayalam pages (മലയാളം SEO) ──
-    { url: `${BRAND.url}/ml`,                            lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
-    { url: `${BRAND.url}/ml/online-vilpana`,             lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
-    { url: `${BRAND.url}/ml/instagram-vilpanakkar`,      lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
-    { url: `${BRAND.url}/ml/whatsapp-vilpanakkar`,       lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
-    { url: `${BRAND.url}/ml/veetu-business`,             lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/ml`,                            lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/ml/online-vilpana`,             lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/ml/instagram-vilpanakkar`,      lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/ml/whatsapp-vilpanakkar`,       lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/ml/veetu-business`,             lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
   ];
 }

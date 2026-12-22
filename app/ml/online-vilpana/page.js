@@ -21,7 +21,7 @@ const mlFaqs = [
   },
   {
     q: 'കമ്മീഷൻ ഇല്ലാതെ എങ്ങനെ കമ്പനിക്ക് ലാഭം ലഭിക്കുന്നു?',
-    a: 'കേരള സെല്ലേഴ്സ് നിങ്ങളുടെ ഓരോ വിൽപ്പനയിൽ നിന്നും വിഹിതം ഈടാക്കുന്നില്ല. പകരം ചെറിയ പ്രതിമാസ പ്ലാൻ (₹99/മാസം മുതൽ) മാത്രമാണ് ചാർജ് ചെയ്യുന്നത്. അതിനാൽ നിങ്ങളുടെ ലാഭം 100% നിങ്ങൾക്ക് സ്വന്തം.',
+    a: 'കേരള സെല്ലേഴ്സ് വിൽപ്പനയ്ക്ക് പ്ലാറ്റ്‌ഫോം കമ്മീഷൻ ഈടാക്കുന്നില്ല. 30 ദിവസത്തെ പ്ലാൻ ₹99 മുതൽ; പേയ്‌മെന്റ് സേവനച്ചെലവും ബാധകമായ നികുതിയും വേറെയാകാം.',
   },
 ];
 
@@ -71,12 +71,13 @@ export default function MlOnlineVilpanaPage() {
           <div className="seo-hero__cta">
             <Link href="/register/seller" className="seo-btn-primary" id="ml-online-start-btn">
               <Store size={20} />
-              <span>ഉടൻ വിൽപന തുടങ്ങൂ Free →</span>
+              <span>സൗജന്യമായി രജിസ്റ്റർ ചെയ്യൂ →</span>
             </Link>
             <Link href="/sell-online-kerala" className="seo-btn-secondary">
               <span>View English Details</span>
             </Link>
           </div>
+          <p lang="ml" style={{ fontSize: "0.9rem", marginTop: 12 }}>രജിസ്ട്രേഷൻ സൗജന്യം. ഓൺലൈൻ കട സജീവമാക്കാൻ 30 ദിവസത്തേക്ക് ₹99 മുതൽ; സ്റ്റാർട്ടർ പ്ലാനിൽ 20 ഉൽപ്പന്നങ്ങൾ വരെ. പേയ്‌മെന്റ് സേവനച്ചെലവ്, നികുതി, അധിക സൗകര്യങ്ങൾ എന്നിവ വേറെയാകാം.</p>
         </div>
       </section>
 
@@ -114,7 +115,7 @@ export default function MlOnlineVilpanaPage() {
         </p>
         <Link href="/register/seller" className="seo-btn-primary" id="ml-online-bottom-cta" style={{ background: '#a3e635', color: '#1a4845' }}>
           <Store size={18} />
-          <span>ഉടൻ കട തുടങ്ങൂ Free →</span>
+          <span>സൗജന്യമായി രജിസ്റ്റർ ചെയ്യൂ →</span>
         </Link>
       </section>
 

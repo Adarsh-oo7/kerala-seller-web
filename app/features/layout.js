@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     q: 'What add-ons are available for my shop?',
-    a: 'We offer flexible add-ons so you only pay for what your shop needs. Add-ons include: POS & Billing for offline receipts, Custom Subdomain (yourshop.keralasellers.in), Multi-Staff Logins, Multi-Location management, Barcode scanner & Thermal printer support, and Extra Product Capacity.',
+    a: 'Billing and POS are included in all current paid plans. Growth and Pro include a custom subdomain and GST invoicing. Eligible optional add-ons include extra products, GST invoicing, loyalty points, custom subdomain and extra locations. Review your account before purchasing an add-on.',
   },
   {
     q: 'Is there really 0% commission on sales?',
@@ -35,7 +35,7 @@ function FeaturesJsonLd() {
         url: PAGE_URL,
         name: 'All Features & Add-ons | Kerala Sellers',
         description:
-          'Explore all features of Kerala Sellers — mobile store builder, order tracking, inventory sync, 0% commission payment, POS billing add-on, custom subdomain, and barcode support. Affordable plans for Kerala sellers.',
+          'Explore all features of Kerala Sellers — mobile store builder, order tracking, inventory sync, 0% commission payment, POS billing included in paid plans, custom subdomain, and barcode support. Affordable plans for Kerala sellers.',
         inLanguage: 'en-IN',
         isPartOf: { '@id': `${BRAND.url}/#website` },
         breadcrumb: {
@@ -87,7 +87,7 @@ export const metadata = {
   openGraph: {
     title: 'All Features & Add-ons | Kerala Sellers',
     description:
-      'Mobile-first online store, order tracking, stock management, 0% commission payments, POS billing add-on & custom subdomains. Designed for Kerala small businesses.',
+      'Mobile-first online store, order tracking, stock management, 0% commission payments, POS billing included in paid plans & custom subdomains. Designed for Kerala small businesses.',
     url: PAGE_URL,
     siteName: BRAND.name,
     locale: 'en_IN',
@@ -97,7 +97,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'All Features & Add-ons | Kerala Sellers',
     description:
-      'Mobile store builder, order tracking, POS billing add-on & 0% commission. Easy to use anywhere.',
+      'Mobile store builder, order tracking, POS billing included in paid plans & 0% commission. Easy to use anywhere.',
   },
   robots: { index: true, follow: true },
 };

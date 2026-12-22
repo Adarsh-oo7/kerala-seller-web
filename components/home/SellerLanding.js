@@ -220,11 +220,11 @@ export default function SellerLanding() {
                   </div>
                 </div>
                 <p style={{ fontSize: '0.94rem', color: '#475569', lineHeight: 1.6, marginBottom: 16 }}>
-                  Manage walk-in counter sales with fast digital billing. Connect 58mm Bluetooth thermal printers to issue paper receipts in 2 seconds, with barcode scanning and cash/UPI tracking.
+                  Manage walk-in counter sales with fast digital billing. Use compatible 58mm Bluetooth thermal printers to issue paper receipts, with barcode scanning and cash/UPI tracking. Hardware is separate.
                 </p>
                 <div style={{ background: '#f8fafc', borderRadius: 12, padding: '12px 14px', borderLeft: '4px solid #3b82f6' }}>
                   <p style={{ margin: 0, fontSize: '0.86rem', color: '#1e293b', fontWeight: 600 }}>
-                    💡 How it solves your problem: Replaces expensive ₹15,000/yr legacy billing desktop systems with simple mobile and cloud-based POS tools.
+                    💡 How it solves your problem: Starter includes billing and POS tools, so you can organise counter sales and online orders without maintaining separate systems.
                   </p>
                 </div>
               </div>
@@ -363,16 +363,16 @@ export default function SellerLanding() {
                     <ShieldCheck size={24} />
                   </div>
                   <div>
-                    <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#a3e635', textTransform: 'uppercase' }}>Guarantee</span>
+                    <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#a3e635', textTransform: 'uppercase' }}>Platform pricing</span>
                     <h3 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 800, color: '#ffffff' }}>0% Platform Commission</h3>
                   </div>
                 </div>
                 <p style={{ fontSize: '0.94rem', color: '#e2e8f0', lineHeight: 1.6, marginBottom: 16 }}>
-                  Unlike food or marketplace aggregators that take 15% to 30% of your earnings, Kerala Sellers charges <strong>0% commission</strong> on your sales.
+                  Kerala Sellers charges <strong>0% commission</strong> on your sales.
                 </p>
                 <div style={{ background: 'rgba(255,255,255,0.1)', borderRadius: 12, padding: '12px 14px', borderLeft: '4px solid #a3e635' }}>
                   <p style={{ margin: 0, fontSize: '0.86rem', color: '#ffffff', fontWeight: 600 }}>
-                    💡 Flat monthly subscription of ₹99. Every single rupee of customer profit goes straight into your bank account.
+                    💡 Store activation starts at ₹99 per 30 days. Payment-provider fees and taxes may still apply.
                   </p>
                 </div>
               </div>
@@ -428,12 +428,12 @@ export default function SellerLanding() {
               </div>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 14 }}>
                 {[
-                  'Spending ₹35,000–₹1,00,000 upfront on custom web agencies + hosting fees',
-                  'Losing 15% to 30% of every sale to third-party delivery aggregators',
+                  'Paying upfront for a custom website and ongoing hosting',
+                  'Paying variable commissions to third-party marketplaces',
                   'Hours lost replying to "Price please?", "Available?", and "Size?" in messy WhatsApp DMs',
                   'Chasing customers for UPI payment screenshots and manual bank cross-checking',
                   'Handwritten registers and notebooks causing stock mix-ups and double-selling',
-                  'Separate expensive POS software (₹15,000/yr) for the physical shop counter'
+                  'Maintaining separate POS software for the physical shop counter'
                 ].map((item, i) => (
                   <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: 10, fontSize: '0.92rem', color: '#881337', lineHeight: 1.5 }}>
                     <span style={{ color: '#e11d48', fontWeight: 800, marginTop: 1 }}>✕</span>
@@ -458,12 +458,12 @@ export default function SellerLanding() {
               </div>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 14 }}>
                 {[
-                  'Starting at just ₹99/month. Zero upfront investment, no developer needed',
+                  'Free registration; paid activation starts at ₹99/month, no developer needed',
                   '0% marketplace commission; payment gateway fees and applicable taxes may still apply',
                   '1 branded store link in your bio and status: customers self-browse & order 24/7',
                   'Instant Razorpay UPI, card, and net banking checkout with automated verification',
                   'Unified real-time inventory: counter sales and online orders auto-sync live',
-                  'Built-in mobile POS billing with 2-second thermal printing included from phone'
+                  'POS billing included in paid plans; compatible printer hardware sold separately'
                 ].map((item, i) => (
                   <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: 10, fontSize: '0.92rem', color: '#14532d', fontWeight: 600, lineHeight: 1.5 }}>
                     <span style={{ color: '#16a34a', fontWeight: 900, marginTop: 1 }}>✓</span>
@@ -901,7 +901,7 @@ export default function SellerLanding() {
               { icon: <TrendingUp size={22} color="#1a4845" />, title: 'Real-Time Stock Updates', text: 'Unified inventory updates automatically when an item is sold online or at the counter.' },
               { icon: <CreditCard size={22} color="#1a4845" />, title: 'Track Payments & Status', text: 'Monitor UPI, card payments, and COD settlements with live analytics.' },
               { icon: <Globe size={22} color="#1a4845" />, title: 'Share Store Link Instantly', text: '1-tap store link sharing to your Instagram bio, WhatsApp status, and direct messages.' },
-              { icon: <Printer size={22} color="#1a4845" />, title: 'Mobile POS & Thermal Billing', text: 'Connect 58mm Bluetooth thermal printers for fast 2-second walk-in receipts.' },
+              { icon: <Printer size={22} color="#1a4845" />, title: 'Mobile POS & Thermal Billing', text: 'Connect compatible 58mm Bluetooth thermal printers for walk-in receipts.' },
               { icon: <Bell size={22} color="#1a4845" />, title: 'Instant Seller Notifications', text: 'Real-time order alerts pushed directly to your phone lock screen.' },
               { icon: <Award size={22} color="#1a4845" />, title: 'Customer Details & History', text: 'View buyer contact details, delivery addresses, and WhatsApp chats in one place.' },
             ].map((f, i) => (

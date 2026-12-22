@@ -71,12 +71,13 @@ export default function MlInstagramVilpanakkarPage() {
           <div className="seo-hero__cta">
             <Link href="/register/seller" className="seo-btn-primary" id="ml-insta-start-btn">
               <Store size={20} />
-              <span>ബയോ ലിങ്ക് ഉണ്ടാക്കൂ Free →</span>
+              <span>സൗജന്യമായി രജിസ്റ്റർ ചെയ്യൂ →</span>
             </Link>
             <Link href="/for/instagram-sellers" className="seo-btn-secondary">
               <span>View English Details</span>
             </Link>
           </div>
+          <p lang="ml" style={{ fontSize: "0.9rem", marginTop: 12 }}>രജിസ്ട്രേഷൻ സൗജന്യം. ഓൺലൈൻ കട സജീവമാക്കാൻ 30 ദിവസത്തേക്ക് ₹99 മുതൽ; സ്റ്റാർട്ടർ പ്ലാനിൽ 20 ഉൽപ്പന്നങ്ങൾ വരെ. പേയ്‌മെന്റ് സേവനച്ചെലവ്, നികുതി, അധിക സൗകര്യങ്ങൾ എന്നിവ വേറെയാകാം.</p>
         </div>
       </section>
 
@@ -114,7 +115,7 @@ export default function MlInstagramVilpanakkarPage() {
         </p>
         <Link href="/register/seller" className="seo-btn-primary" id="ml-insta-bottom-cta" style={{ background: '#a3e635', color: '#1a4845' }}>
           <Store size={18} />
-          <span>ബയോ ലിങ്ക് ഉണ്ടാക്കൂ Free →</span>
+          <span>സൗജന്യമായി രജിസ്റ്റർ ചെയ്യൂ →</span>
         </Link>
       </section>
 

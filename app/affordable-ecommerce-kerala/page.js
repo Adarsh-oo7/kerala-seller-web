@@ -17,19 +17,19 @@ import {
 const faqs = [
   {
     q: 'How much does an affordable ecommerce platform in Kerala cost?',
-    a: 'Kerala Sellers (keralasellers.in) is the leading affordable ecommerce platform in Kerala. You get your own branded online store (keralasellers.in/shop/yourname or custom subdomain yourshop.keralasellers.in), integrated POS billing system, real-time stock management, and a full seller admin panel starting at just ₹99/month with 0% commission on sales.',
+    a: 'Registration is free. Starter activation is ₹99 per 30 days for up to 20 products, a store link, billing and POS, inventory and order tools. Growth and Pro add custom subdomains. Platform commission is 0%; taxes, payment-provider fees and eligible add-ons may apply.',
   },
   {
     q: 'Who needs their own affordable ecommerce store instead of selling only on marketplaces or DMs?',
-    a: 'Retail shops, supermarkets, clothing boutiques, home bakers, homemade food sellers, electronics stores, pharmacies, spice merchants, resellers, and Instagram or WhatsApp sellers who want to own their customer relationship, avoid paying 15%–40% commission to aggregators, and avoid spending ₹35,000–₹1,00,000 on custom web developers.',
+    a: 'Retailers, boutiques, home bakers, craft businesses, resellers, and Instagram or WhatsApp sellers who need a branded store link and a way to manage orders without custom website development. Sellers remain responsible for applicable product and business requirements.',
   },
   {
     q: 'How does the Kerala Sellers platform work from start to finish?',
-    a: '1) Register with mobile OTP in 60 seconds and set up your store profile. 2) Upload products with photos, variants, prices, and stock quantities from your phone or PC admin panel. 3) Share your store link on WhatsApp, Instagram, and Google. 4) Customers self-browse, add to cart, and pay via Razorpay UPI/cards or COD. 5) Use the built-in POS billing system for walk-in counter sales — online and offline stock sync automatically in real time.',
+    a: 'Register with mobile OTP, create a shop profile, and upload products, prices and stock. Choose a paid plan to activate your store, configure payment and delivery settings, then share your live link. Use the included POS billing tools to record counter sales.',
   },
   {
     q: 'Does Kerala Sellers include a billing system, stock management, and admin panel in the same platform?',
-    a: 'Yes. Every seller gets a complete 22-module Seller Admin Panel covering ecommerce storefront management, GST/non-GST counter POS billing with 58mm Bluetooth thermal receipt printing, barcode generation, live stock tracking, stock audit history, supplier & purchase order management, shop expense tracking, customer loyalty points, and staff role permissions.',
+    a: 'All current paid plans include an online store, basic inventory, orders, billing and POS, barcode/SKU, supplier and purchase tools, expense and profit reports. Custom subdomain, GST invoice layout, loyalty, advanced inventory and staff limits depend on plan or eligible add-on. Printer hardware is separate.',
   },
   {
     q: 'How much does Kerala Sellers cost compared to Shopify or hiring a web agency?',
@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: 'Can I manage my ecommerce store, billing, and stock from my smartphone?',
-    a: 'Yes. Both the web Seller Admin Panel and the Kerala Sellers mobile app (Android & iOS) let you add products, process online orders, print Bluetooth thermal bills in 2 seconds, scan barcodes with your phone camera, and update stock from anywhere.',
+    a: 'Use the mobile-friendly seller dashboard to add products, process orders and manage stock. Barcode and receipt printing workflows depend on compatible device and hardware.',
   },
 ];
 
@@ -50,15 +50,15 @@ const stats = [
 
 const problems = [
   {
-    problem: 'Web agencies charge ₹35,000–₹1,00,000 upfront + annual hosting and developer maintenance fees',
+    problem: 'Custom website development can involve initial setup and recurring hosting or maintenance costs',
     solution: 'Create an account and prepare your product catalogue. Activate a Starter store from ₹99/month for up to 20 products.',
   },
   {
-    problem: 'Global builders like Shopify cost ₹1,999+/month and charge extra for POS billing, WhatsApp, and staff tools',
+    problem: 'Store builders may price online selling, POS and staff tools separately',
     solution: 'Built specifically for Indian & Kerala businesses: ₹99/month base plan with modular add-ons so you pay only for what your shop needs.',
   },
   {
-    problem: 'Marketplaces (Amazon, Flipkart, Swiggy, Meesho) take 15%–40% commission and own your customers',
+    problem: 'Marketplaces may charge variable fees and commission',
     solution: '0% platform commission. Customers pay through your configured gateway; gateway fees and applicable taxes may apply.',
   },
   {
@@ -101,7 +101,7 @@ const whoNeedsIt = [
   {
     icon: <Receipt size={24} color="#1a4845" />,
     title: 'Cafes, Hotels, Hardware & Multi-Branch Stores',
-    desc: 'Run fast 2-second thermal counter billing, track daily shop expenses, manage suppliers & purchase bills, and control multi-staff access.',
+    desc: 'Run counter billing, track shop expenses and manage supplier purchases. Staff limits and advanced tools depend on plan.',
     href: '/features/pos-billing-software',
   },
 ];
@@ -111,7 +111,7 @@ const platformPillars = [
     badge: 'SYSTEM 1 · OWN ECOMMERCE',
     icon: <Globe size={28} color="#1a4845" />,
     title: 'Your Own Branded Ecommerce Storefront',
-    desc: 'Get your dedicated store URL (keralasellers.in/shop/yourname) or official custom subdomain (yourshop.keralasellers.in). Includes mobile-first product catalog, nested categories, size/color variants, shopping cart, wishlists, custom delivery zones & weight slabs, and automatic Google SEO schema.',
+    desc: 'Get your store URL (keralasellers.in/shop/yourname); custom subdomains are included in Growth and Pro or available as an eligible add-on. Includes mobile-first product catalog, nested categories, size/color variants, shopping cart, wishlists, custom delivery zones & weight slabs, and automatic Google SEO schema.',
     link: '/features/online-store-builder',
     linkText: 'Explore Online Store Builder →',
   },
@@ -119,7 +119,7 @@ const platformPillars = [
     badge: 'SYSTEM 2 · POS BILLING',
     icon: <Printer size={28} color="#1a4845" />,
     title: 'Integrated POS & Walk-In Counter Billing System',
-    desc: 'Turn any smartphone or computer into a billing counter. Generate GST (CGST/SGST/HSN) or Non-GST receipts, print in 2 seconds via 58mm/80mm Bluetooth thermal printers, scan barcodes with your phone camera, edit saved bills, and share digital PDF invoices on WhatsApp in one tap.',
+    desc: 'Turn any smartphone or computer into a billing counter. Generate receipts (GST layout where entitled and correctly configured), print using compatible thermal printers, scan barcodes with your phone camera, edit saved bills, and share digital PDF invoices on WhatsApp in one tap.',
     link: '/features/pos-billing-software',
     linkText: 'Explore POS Billing System →',
   },
@@ -135,7 +135,7 @@ const platformPillars = [
     badge: 'SYSTEM 4 · SELLER ADMIN PANEL',
     icon: <LayoutDashboard size={28} color="#1a4845" />,
     title: '22-Module Seller Admin Panel & Mobile ERP App',
-    desc: 'Control your entire business from one clean dashboard on web or mobile app: live revenue analytics, unified order pipeline, customer CRM, loyalty points program, daily shop expense tracker, staff logins with role permissions, Razorpay payouts, and modular add-ons.',
+    desc: 'Control your entire business from one clean dashboard on web or mobile app: sales reporting, order management, customer records and expense tracking. Loyalty, staff limits and advanced reports depend on subscription entitlements.',
     link: '/features/seller-admin-panel',
     linkText: 'Explore Seller Admin Panel →',
   },
@@ -145,7 +145,7 @@ const workingSteps = [
   {
     step: 'Step 1',
     title: 'Instant Seller Registration & Store Profile Setup',
-    desc: 'Sign up free with mobile OTP verification. Enter your business name, upload your logo and banner, set your store policies, and claim your store link (keralasellers.in/shop/yourbrand or custom subdomain).',
+    desc: 'Sign up free with mobile OTP verification. Enter your business name, upload your logo and banner, set your store policies, and activate the store link by choosing an eligible paid plan.',
   },
   {
     step: 'Step 2',
@@ -185,7 +185,7 @@ export default function AffordableEcommerceKeralaPage() {
           </h1>
 
           <p className="seo-hero__sub">
-            Own your online store from just <strong>₹99/month</strong> with <strong>0% commission</strong>. Kerala Sellers combines your branded ecommerce website, walk-in POS billing system, real-time stock management, and a 22-module seller admin panel in one simple platform.
+            Own your online store from just <strong>₹99/month</strong> with <strong>0% commission</strong>. Kerala Sellers combines your branded ecommerce website, walk-in POS billing system, real-time stock management, and a seller admin panel in one simple platform.
           </p>
 
           <div className="seo-hero__pills">
@@ -334,7 +334,7 @@ export default function AffordableEcommerceKeralaPage() {
               Compare Kerala Sellers Subscription Plans
             </h2>
             <p className="seo-section__lead">
-              Compare the true cost of owning and running an online + offline store across platforms.
+              Compare the current Kerala Sellers plans. Payment-provider fees, taxes and optional extras are separate.
             </p>
           </div>
 

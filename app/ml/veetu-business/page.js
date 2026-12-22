@@ -17,7 +17,7 @@ const mlFaqs = [
   },
   {
     q: 'കട ആരംഭിക്കാൻ വലിയ തുക ചെലവാകുമോ?',
-    a: 'ഇല്ല. തികച്ചും സൗജന്യമായി അക്കൗണ്ട് തുടങ്ങി നിങ്ങളുടെ പ്രോഡക്റ്റുകൾ ലിസ്റ്റ് ചെയ്യാം. വിൽപ്പനയ്ക്ക് 0% കമ്മീഷൻ.',
+    a: 'അക്കൗണ്ട് രജിസ്ട്രേഷൻ സൗജന്യമാണ്. ഓൺലൈൻ കട സജീവമാക്കാൻ 30 ദിവസത്തേക്ക് ₹99 മുതൽ; സ്റ്റാർട്ടർ പ്ലാനിൽ 20 ഉൽപ്പന്നങ്ങൾ വരെ. പ്ലാറ്റ്‌ഫോം കമ്മീഷൻ 0%.',
   },
   {
     q: 'കേരളത്തിലെ മറ്റ് ജില്ലകളിലേക്ക് സാധനങ്ങൾ അയക്കാൻ സാധിക്കുമോ?',
@@ -29,7 +29,7 @@ const mlStats = [
   { n: '100%', l: 'വീട്ടിലിരുന്ന് ചെയ്യാം' },
   { n: '0%', l: 'കമ്മീഷൻ Cut' },
   { n: '20', l: 'സ്റ്റാർട്ടർ ഉൽപ്പന്നങ്ങൾ' },
-  { n: '₹0', l: 'സൗജന്യ തുടക്കം' },
+  { n: '₹0', l: 'രജിസ്ട്രേഷൻ' },
 ];
 
 const mlProblems = [
@@ -71,12 +71,13 @@ export default function MlVeetuBusinessPage() {
           <div className="seo-hero__cta">
             <Link href="/register/seller" className="seo-btn-primary" id="ml-homebiz-start-btn">
               <Store size={20} />
-              <span>വീട്ടു കട തുടങ്ങൂ Free →</span>
+              <span>സൗജന്യമായി രജിസ്റ്റർ ചെയ്യൂ →</span>
             </Link>
             <Link href="/for/home-businesses" className="seo-btn-secondary">
               <span>View English Details</span>
             </Link>
           </div>
+          <p lang="ml" style={{ fontSize: "0.9rem", marginTop: 12 }}>രജിസ്ട്രേഷൻ സൗജന്യം. ഓൺലൈൻ കട സജീവമാക്കാൻ 30 ദിവസത്തേക്ക് ₹99 മുതൽ; സ്റ്റാർട്ടർ പ്ലാനിൽ 20 ഉൽപ്പന്നങ്ങൾ വരെ. പേയ്‌മെന്റ് സേവനച്ചെലവ്, നികുതി, അധിക സൗകര്യങ്ങൾ എന്നിവ വേറെയാകാം.</p>
         </div>
       </section>
 
@@ -114,7 +115,7 @@ export default function MlVeetuBusinessPage() {
         </p>
         <Link href="/register/seller" className="seo-btn-primary" id="ml-homebiz-bottom-cta" style={{ background: '#a3e635', color: '#1a4845' }}>
           <Store size={18} />
-          <span>വീട്ടു കട തുടങ്ങൂ Free →</span>
+          <span>സൗജന്യമായി രജിസ്റ്റർ ചെയ്യൂ →</span>
         </Link>
       </section>
 

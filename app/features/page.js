@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: 'Do you provide a custom subdomain for my store?',
-    a: 'Yes! Kerala Sellers provides custom subdomains (e.g. yourshop.keralasellers.in) so you get your own official, branded web address. It builds instant customer trust and looks highly professional on Instagram, WhatsApp, and business cards.',
+    a: 'Growth and Pro include a branded subdomain such as yourshop.keralasellers.in. Starter provides a path-based store link; a custom subdomain may be added if eligible.',
   },
   {
     q: 'How does shipping and delivery work for sellers?',
@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: 'What add-ons are available for my shop?',
-    a: 'We offer flexible add-ons so you only pay for what your shop needs. Add-ons include: Custom Subdomain (yourshop.keralasellers.in), POS & Billing for offline receipts, Multi-Staff Logins, Multi-Location management, Barcode scanner & Thermal printer support, and Extra Product Capacity.',
+    a: 'Billing and POS are included in all current paid plans. Growth and Pro include a custom subdomain and GST invoicing. Eligible optional add-ons include extra products, GST invoicing, loyalty points, custom subdomain and extra locations. Review your account before purchasing an add-on.',
   },
   {
     q: 'Is there really 0% commission on sales?',
@@ -47,7 +47,7 @@ const coreFeatures = [
   {
     icon: <Globe size={28} color="#1a4845" />,
     title: 'Custom Subdomain (yourshop.keralasellers.in)',
-    desc: 'Get your own branded subdomain address (yourshop.keralasellers.in). Give your business an official online identity that customers trust instantly.',
+    desc: 'Growth and Pro include a custom branded subdomain. Starter includes a store path; check eligible custom subdomain add-ons in your account.',
     tag: 'Branded Link',
   },
   {
@@ -97,32 +97,32 @@ const coreFeatures = [
 const addonFeatures = [
   {
     icon: <Globe size={28} color="#059669" />,
-    title: 'Custom Subdomain Add-on (yourshop.keralasellers.in)',
-    desc: 'Upgrade your store link to a custom subdomain (e.g. fashion.keralasellers.in) for higher brand authority, trust, and memorability.',
+    title: 'Custom Subdomain (yourshop.keralasellers.in)',
+    desc: 'Growth and Pro include this. Eligible Starter users can check the custom subdomain add-on in their account.',
     price: 'Branding Extra',
   },
   {
     icon: <Receipt size={28} color="#059669" />,
-    title: 'POS & Billing Add-on',
+    title: 'POS & Billing Included in Paid Plans',
     desc: 'Generate digital and printable invoices for offline walk-in customers. Combine physical shop billing with online store sales in one system.',
-    price: 'Affordable Add-on',
+    price: 'Included in paid plans',
   },
   {
     icon: <Truck size={28} color="#059669" />,
-    title: 'Delivery Partner Integrations',
-    desc: 'Automated shipping partner integrations to generate dispatch labels, book pickups, and ship orders across Kerala and India with ease.',
-    price: 'Seller Growth',
+    title: 'Delivery Partner Integrations (Coming Soon)',
+    desc: 'Automated partner integrations are planned, not currently available. Configure delivery rules and arrange dispatch separately.',
+    price: 'Coming soon',
   },
   {
     icon: <Users size={28} color="#059669" />,
     title: 'Multi-Staff Logins',
-    desc: 'Add staff or helpers with role permissions to manage orders, stock, and customer enquiries without sharing admin credentials.',
+    desc: 'Staff limits depend on the plan: Starter 1, Growth 3, Pro 10. Use role permissions instead of sharing admin credentials.',
     price: 'Team Tool',
   },
   {
     icon: <Barcode size={28} color="#059669" />,
     title: 'Barcode & Thermal Printer Integration',
-    desc: 'Scan barcodes directly with smartphone cameras and connect Bluetooth/USB thermal printers to print instant receipts.',
+    desc: 'Use barcode tools and connect compatible thermal printers. Printing depends on device and browser support; hardware is separate.',
     price: 'Retail Ready',
   },
   {
@@ -154,15 +154,15 @@ export default function FeaturesPage() {
           </h1>
 
           <p className="seo-hero__sub">
-            Run your entire business from your mobile phone. Get your own custom subdomain (yourshop.keralasellers.in), store link, order tracking, stock sync, 0% commission payments, POS billing, and easy shipping partner integrations.
+            Manage your store, orders, inventory and POS billing from your phone. Paid plans start at ₹99 for 30 days; custom subdomains are included in Growth and Pro or eligible add-ons. Automated shipping partner integrations are coming soon.
           </p>
 
           <div className="seo-hero__pills">
             <span className="seo-hero__pill">✓ Custom Subdomains</span>
-            <span className="seo-hero__pill">✓ Easy Shipping Partners</span>
+            <span className="seo-hero__pill">✓ Custom Delivery Rules</span>
             <span className="seo-hero__pill">✓ 100% Mobile Ready</span>
             <span className="seo-hero__pill">✓ 0% platform commission</span>
-            <span className="seo-hero__pill">✓ POS Billing Add-on</span>
+            <span className="seo-hero__pill">✓ POS Billing Included</span>
           </div>
 
           <div className="seo-hero__cta">
@@ -180,10 +180,10 @@ export default function FeaturesPage() {
       {/* STATS BAR */}
       <div className="seo-stats" role="region" aria-label="Key features summary">
         {[
-          { n: 'Trusted', l: 'Across Kerala' },
+          { n: '₹99', l: 'Starting Plan / 30 days' },
           { n: '0%', l: 'Commission Cut' },
           { n: 'yourshop.', l: 'Custom Subdomains' },
-          { n: 'Kerala', l: 'Shipping Partners' },
+          { n: '20', l: 'Starter Product Limit' },
         ].map((s) => (
           <div key={s.l} className="seo-stat">
             <span className="seo-stat__number">{s.n}</span>
@@ -227,7 +227,7 @@ export default function FeaturesPage() {
               </ul>
             </div>
             <Link href="/register/seller" className="seo-btn-primary" style={{ justifyContent: 'center' }}>
-              Claim Your Subdomain →
+              Register &amp; Compare Plans →
             </Link>
           </div>
 
@@ -381,7 +381,7 @@ export default function FeaturesPage() {
           <p className="seo-section__eyebrow">Flexible Add-ons</p>
           <h2 className="seo-section__h2">Add-ons Section — Buy Only What Your Shop Needs</h2>
           <p className="seo-section__lead">
-            Keep your monthly plan low and add powerful extras (like Custom Subdomains &amp; POS Billing) only when your business expands. No forced expensive tiers.
+            Compare plan features first. Billing and POS are included in paid plans; eligible optional upgrades can add capacity or features not already included.
           </p>
 
           <div className="seo-features">
@@ -425,7 +425,7 @@ export default function FeaturesPage() {
               Pay only a fixed monthly plan for your store. 0% platform commission; payment-gateway fees, applicable taxes and selected add-ons are separate.
             </p>
             <p style={{ fontSize: '0.88rem', color: '#64748b', maxWidth: 720, margin: '0 auto 32px', lineHeight: 1.6 }}>
-              ⚠️ Note: Razorpay payment gateway fees (typically ~2% + GST per transaction) apply when your customer pays online. These are charged by Razorpay, not Kerala Sellers. You can also collect cash on delivery at 0% fee.
+              ⚠️ Note: Payment-provider fees and applicable taxes may apply when customers pay online. Review the provider’s current terms. Kerala Sellers charges 0% platform commission; separate delivery or cash-collection costs may apply.
             </p>
           </div>
 
@@ -462,21 +462,23 @@ export default function FeaturesPage() {
               <div>
                 <span style={{ background: '#f0fdf4', color: '#166534', padding: '4px 12px', borderRadius: 12, fontSize: 12, fontWeight: 700 }}>STARTER</span>
                 <div style={{ fontSize: '2rem', fontWeight: 900, color: '#1a4845', margin: '12px 0 2px' }}>₹99<span style={{ fontSize: '1rem', fontWeight: 400, color: '#64748b' }}>/month</span></div>
-                <div style={{ fontSize: '0.85rem', color: '#64748b' }}>billed monthly · cancel anytime</div>
+                <div style={{ fontSize: '0.85rem', color: '#64748b' }}>30-day plan · check renewal terms before purchase</div>
                 <p style={{ fontSize: '0.88rem', color: '#374151', marginTop: 10, lineHeight: 1.5 }}>
                   Starter plan: ₹99/month, excluding applicable payment-gateway charges and taxes. Includes up to 20 products. POS hardware and selected add-ons are charged separately.
                 </p>
               </div>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 8, fontSize: '0.88rem', color: '#374151' }}>
                 {[
-                  'Live online store link',
+                  'Live store link (keralasellers.in/shop/yourname)',
+                  'Billing & POS software included; hardware separate',
+                  '1 staff limit; 1 location',
                   'Up to 20 products catalogue',
                   'Order management dashboard',
                   'Real-time inventory sync',
                   'Razorpay UPI/card checkout support',
                   '0% platform commission on sales',
                   'WhatsApp & Instagram sharing',
-                  'Cancel anytime before renewal date',
+                  'Check plan duration and renewal in your seller dashboard',
                 ].map(f => (
                   <li key={f} style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}><CheckCircle2 size={15} color="#1a4845" style={{ marginTop: 2, flexShrink: 0 }} />{f}</li>
                 ))}
@@ -488,6 +490,24 @@ export default function FeaturesPage() {
               </Link>
             </div>
 
+            {/* Current Growth and Pro plans, verified against the public plan catalogue. */}
+            {[
+              { name: 'Growth', price: '299', features: ['Up to 200 products', '3 staff limit; 1 location', 'Branded custom subdomain', 'Billing and POS, GST invoice and coupons', 'Advanced reports and customer history'] },
+              { name: 'Pro', price: '599', features: ['No listed product or location cap', '10 staff limit', 'Branded custom subdomain', 'Growth features plus advanced inventory', 'Loyalty and multi-branch tools'] },
+            ].map(plan => (
+              <div key={plan.name} style={{ background: '#fff', border: '1px solid #e5e7eb', borderRadius: 20, padding: '28px 24px', display: 'flex', flexDirection: 'column', gap: 16 }}>
+                <div>
+                  <span style={{ background: '#ecfdf5', color: '#047857', padding: '4px 12px', borderRadius: 12, fontSize: 12, fontWeight: 700 }}>{plan.name.toUpperCase()}</span>
+                  <div style={{ fontSize: '2rem', fontWeight: 900, color: '#1a4845', margin: '12px 0 2px' }}>₹{plan.price}<span style={{ fontSize: '1rem', fontWeight: 400, color: '#64748b' }}>/30 days</span></div>
+                  <p style={{ fontSize: '0.88rem', color: '#374151' }}>Payment-provider fees, applicable taxes, hardware and selected add-ons are separate.</p>
+                </div>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 8, fontSize: '0.88rem', color: '#374151' }}>
+                  {plan.features.map(feature => <li key={feature} style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}><CheckCircle2 size={15} color="#1a4845" style={{ marginTop: 2, flexShrink: 0 }} />{feature}</li>)}
+                </ul>
+                <Link href="/register/seller" style={{ display: 'block', textAlign: 'center', background: '#f0fdf4', color: '#166534', fontWeight: 700, padding: '12px', borderRadius: 12, textDecoration: 'none', fontSize: '0.95rem' }}>Register &amp; compare plans</Link>
+              </div>
+            ))}
+
             {/* ADD-ONS */}
             <div style={{ background: '#fff', border: '1px solid #e5e7eb', borderRadius: 20, padding: '28px 24px', display: 'flex', flexDirection: 'column', gap: 16 }}>
               <div>
@@ -495,16 +515,15 @@ export default function FeaturesPage() {
                 <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#1a4845', margin: '12px 0 2px' }}>Flexible extras</div>
                 <div style={{ fontSize: '0.85rem', color: '#64748b' }}>add only what you need</div>
                 <p style={{ fontSize: '0.9rem', color: '#374151', marginTop: 10, lineHeight: 1.5 }}>
-                  Extend your plan with modular add-ons without upgrading to a forced expensive tier.
+                  Check eligible add-ons after signing in; avoid buying a feature already included in your plan.
                 </p>
               </div>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 8, fontSize: '0.88rem', color: '#374151' }}>
                 {[
-                  'Custom subdomain (yourshop.keralasellers.in)',
-                  'Extra capacity and selected upgraded features',
-                  'Multi-staff logins',
-                  'Extra product capacity',
-                  'Barcode & thermal printer support',
+                  'Custom store subdomain (if not included)',
+                  'Extra 50 products (where eligible)',
+                  'GST invoice (if not included)',
+                  'Loyalty points and extra locations (where eligible)',
                   'Delivery partner integrations (coming soon)',
                 ].map(f => (
                   <li key={f} style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}><CheckCircle2 size={15} color="#059669" style={{ marginTop: 2, flexShrink: 0 }} />{f}</li>
