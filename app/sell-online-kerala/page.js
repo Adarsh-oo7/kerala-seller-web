@@ -217,7 +217,8 @@ export default function SellOnlineKeralaPage() {
           <ul className="seo-links-box__list">
             <li><Link href="/for/instagram-sellers">Instagram Sellers</Link></li>
             <li><Link href="/for/whatsapp-sellers">WhatsApp Sellers</Link></li>
-            <li><Link href="/for/home-businesses">Home Businesses</Link></li>
+            <li><Link href="/for/home-businesses">Online home business ideas in Kerala</Link></li>
+            <li><Link href="/guides/price-products-online-kerala">Product pricing and cost worksheet for online sellers</Link></li>
             <li><Link href="/for/home-bakeries">Home bakery online store and order setup</Link></li>
             <li><Link href="/for/boutiques">Boutique and clothing online stores</Link></li>
             <li><Link href="/for/small-businesses">Small Businesses</Link></li>

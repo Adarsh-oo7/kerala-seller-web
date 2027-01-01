@@ -2,6 +2,7 @@ import { BRAND } from './lib/brand';
 
 const CONTENT_UPDATED = new Date('2026-11-22');
 const PRICING_UPDATED = new Date('2026-12-22');
+const GUIDE_UPDATED = new Date('2027-01-01');
 const LEGAL_UPDATED = new Date('2026-09-01');
 
 export default function sitemap() {
@@ -11,13 +12,13 @@ export default function sitemap() {
     // ── Core seller-facing & pillar pages ──
     { url: `${BRAND.url}/`,                              lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 1.0 },
     { url: `${BRAND.url}/affordable-ecommerce-kerala`,   lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.95 },
-    { url: `${BRAND.url}/sell-online-kerala`,            lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.95 },
+    { url: `${BRAND.url}/sell-online-kerala`,            lastModified: GUIDE_UPDATED, changeFrequency: 'weekly',  priority: 0.95 },
     { url: `${BRAND.url}/register/seller`,               lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.85 },
     { url: `${BRAND.url}/list-your-business-kerala`,     lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.85 },
 
     // ── Features hub & core system pages ──
     { url: `${BRAND.url}/features`,                      lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
-    { url: `${BRAND.url}/features/seller-admin-panel`,   lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
+    { url: `${BRAND.url}/features/seller-admin-panel`,   lastModified: GUIDE_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
     { url: `${BRAND.url}/features/online-store-builder`, lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/features/pos-billing-software`, lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/features/inventory-management`, lastModified: CONTENT_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
@@ -29,11 +30,13 @@ export default function sitemap() {
     { url: `${BRAND.url}/for/whatsapp-sellers`,          lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/for/social-media-sellers`,      lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.8 },
     { url: `${BRAND.url}/for/small-businesses`,          lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
-    { url: `${BRAND.url}/for/home-businesses`,           lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
+    { url: `${BRAND.url}/for/home-businesses`,           lastModified: GUIDE_UPDATED, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${BRAND.url}/for/resellers`,                 lastModified: PRICING_UPDATED, changeFrequency: 'weekly',  priority: 0.8 },
 
     { url: `${BRAND.url}/for/home-bakeries`,             lastModified: PRICING_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BRAND.url}/for/boutiques`,                 lastModified: PRICING_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
+
+    { url: `${BRAND.url}/guides/price-products-online-kerala`, lastModified: GUIDE_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
 
     // ── FAQ ──
     { url: `${BRAND.url}/faq`,                           lastModified: CONTENT_UPDATED, changeFrequency: 'monthly', priority: 0.75 },

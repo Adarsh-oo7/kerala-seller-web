@@ -21,15 +21,15 @@ const faqs = [
   },
   {
     q: 'Can I access the Seller Admin Panel on both mobile phone and desktop computer?',
-    a: 'Yes. The Seller Admin Panel is 100% responsive on any mobile browser, desktop computer, or tablet, and also syncs live with the dedicated Kerala Sellers Android & iOS mobile application.',
+    a: 'The Seller Admin Panel is designed for web browsers on phones, tablets and computers. Check the Mobile App page for current app availability.',
   },
   {
     q: 'Does the admin panel connect my ecommerce store, POS billing, and stock automatically?',
-    a: 'Yes. All modules run on a single real-time database. When you create a walk-in bill in the POS module or receive an online order from WhatsApp/Instagram, stock quantities, revenue analytics, customer purchase history, and stock audit logs update automatically.',
+    a: 'Store orders and POS bills use the seller dashboard product and inventory records. Orders created through your store link can appear in the dashboard; orders that remain in ordinary WhatsApp or Instagram chats are not automatically imported.',
   },
   {
     q: 'Can I add staff members with restricted permissions to my admin panel?',
-    a: 'Yes. With the Multi-Staff module, store owners can create individual logins for cashiers, packing staff, or store managers and control exactly which dashboard tools (such as POS billing, stock updates, or order viewing) each staff member can access.',
+    a: 'Eligible plans include staff logins and permissions. Growth supports up to 3 staff and 1 location; Pro supports up to 10 staff and multiple locations. Check current plan terms before activation.',
   },
   {
     q: 'Can I track shop expenses, suppliers, and purchase bills inside the admin dashboard?',
@@ -66,7 +66,7 @@ const moduleGroups = [
     modules: [
       { icon: <LayoutDashboard size={22} color="#1a4845" />, title: 'Store Overview & Live KPIs', desc: 'Instant view of Total Revenue, Total Orders, Total Products, Total Customers, top-selling product rankings, and one-tap store link copy.' },
       { icon: <Package size={22} color="#1a4845" />, title: 'Products, Variants & Nested Categories', desc: 'Upload multiple product photos, create nested categories, set size/color/weight variants, configure GST rates, and pick products for the Kerala Sellers homepage.' },
-      { icon: <ShoppingCart size={22} color="#1a4845" />, title: 'Unified Order Management', desc: 'Process all website, Instagram bio, and WhatsApp orders in one pipeline: Confirmed → Packed → Shipped → Delivered with payment status verification.' },
+      { icon: <ShoppingCart size={22} color="#1a4845" />, title: 'Unified Order Management', desc: 'Process orders submitted through your store link in one pipeline, whether buyers discovered the link on your website, Instagram or WhatsApp. Ordinary chat orders are not imported automatically.' },
       { icon: <Users size={22} color="#1a4845" />, title: 'Customer Directory (CRM)', desc: 'Automatic customer database recording buyer contact details, delivery addresses, total orders, and lifetime purchase value across online and walk-in sales.' },
       { icon: <BarChart3 size={22} color="#1a4845" />, title: 'Sales Reports & Revenue Analytics', desc: 'Detailed daily, weekly, and monthly financial reports breaking down online vs counter sales, tax summaries, and growth trends.' },
       { icon: <Wallet size={22} color="#1a4845" />, title: 'Shop Expense Tracker', desc: 'Record and categorize operational shop expenses (inventory restocks, rent, packaging, utilities, wages) to monitor true business profitability.' },
@@ -101,7 +101,7 @@ const moduleGroups = [
       { icon: <Users size={22} color="#1a4845" />, title: 'Multi-Staff Accounts & Role Permissions', desc: 'Add staff logins with granular permissions (e.g., cashier access for POS billing only, or manager access for products and stock).' },
       { icon: <Truck size={22} color="#1a4845" />, title: 'Custom Delivery Zones & Weight Slabs', desc: 'Set local panchayat, district, or state delivery fees and weight-slab shipping rates tailored to your products.' },
       { icon: <CreditCard size={22} color="#1a4845" />, title: 'Direct Razorpay Payouts & Bank Setup', desc: 'Connect your Razorpay account to accept UPI (GPay, PhonePe, Paytm), cards, and net banking with 0% platform commission.' },
-      { icon: <Crown size={22} color="#1a4845" />, title: 'Subscriptions & Modular Add-ons', desc: 'Start at ₹99/month and activate modular add-ons (POS billing, extra product capacity, custom subdomain, staff logins, loyalty) only when needed.' },
+      { icon: <Crown size={22} color="#1a4845" />, title: 'Subscriptions & Modular Add-ons', desc: 'Starter ₹99 per 30 days includes up to 20 products, basic billing and inventory. Higher product/staff limits and additional tools depend on your plan; optional hardware and fees are separate.' },
       { icon: <Bell size={22} color="#1a4845" />, title: 'Real-Time Alerts & Push Notifications', desc: 'Instant dashboard and mobile app notifications for new customer orders, payment confirmations, and low-stock warnings.' },
     ],
   },
@@ -125,7 +125,7 @@ export default function SellerAdminPanelPage() {
           </div>
 
           <h1 className="seo-hero__h1" id="admin-h1">
-            Powerful <em>Seller Admin Panel</em> for Ecommerce, POS Billing &amp; Stock Management
+            Kerala Sellers <em>Seller Admin Dashboard</em> for Store, POS Billing &amp; Inventory
           </h1>
 
           <p className="seo-hero__sub">
@@ -145,10 +145,11 @@ export default function SellerAdminPanelPage() {
               <Store size={19} />
               <span>Create Free Seller Account →</span>
             </Link>
-            <Link href="/affordable-ecommerce-kerala" className="seo-btn-secondary">
-              <span>See Full Platform Architecture</span>
+            <Link href="/login/seller" className="seo-btn-secondary">
+              <span>Existing seller? Sign in →</span>
             </Link>
           </div>
+          <p style={{marginTop: 14, fontSize: "0.9rem"}}>Registration is free. Starter activation is ₹99 per 30 days for up to 20 products; plan-specific staff and advanced tools, payment fees, taxes and optional hardware are separate.</p>
         </div>
       </section>
 

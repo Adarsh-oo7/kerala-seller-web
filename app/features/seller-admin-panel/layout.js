@@ -9,15 +9,15 @@ const faqs = [
   },
   {
     q: 'Can I access the Seller Admin Panel on both mobile phone and desktop computer?',
-    a: 'Yes. The Seller Admin Panel is 100% responsive on any mobile browser, desktop computer, or tablet, and also syncs live with the dedicated Kerala Sellers Android & iOS mobile application.',
+    a: 'The Seller Admin Panel is designed for web browsers on phones, tablets and computers. Check the Mobile App page for current app availability.',
   },
   {
     q: 'Does the admin panel connect my ecommerce store, POS billing, and stock automatically?',
-    a: 'Yes. All modules run on a single real-time database. When you create a walk-in bill in the POS module or receive an online order from WhatsApp/Instagram, stock quantities, revenue analytics, customer purchase history, and stock audit logs update automatically.',
+    a: 'Store orders and POS bills use the seller dashboard product and inventory records. Orders created through your store link can appear in the dashboard; orders that remain in ordinary WhatsApp or Instagram chats are not automatically imported.',
   },
   {
     q: 'Can I add staff members with restricted permissions to my admin panel?',
-    a: 'Yes. With the Multi-Staff module, store owners can create individual logins for cashiers, packing staff, or store managers and control exactly which dashboard tools (such as POS billing, stock updates, or order viewing) each staff member can access.',
+    a: 'Eligible plans include staff logins and permissions. Growth supports up to 3 staff and 1 location; Pro supports up to 10 staff and multiple locations. Check current plan terms before activation.',
   },
   {
     q: 'Can I track shop expenses, suppliers, and purchase bills inside the admin dashboard?',
@@ -33,7 +33,7 @@ function SellerAdminPanelJsonLd() {
         '@type': 'WebPage',
         '@id': `${PAGE_URL}#webpage`,
         url: PAGE_URL,
-        name: 'Seller Admin Panel & Complete Store Management Dashboard | Kerala Sellers',
+        name: 'Kerala Sellers Dashboard & Seller Login',
         description:
           'Explore the 22-module Kerala Sellers Admin Panel: manage your online ecommerce store, walk-in POS billing, stock & purchase inventory, suppliers, expenses, staff roles, and analytics from one dashboard.',
         inLanguage: 'en-IN',
@@ -52,7 +52,7 @@ function SellerAdminPanelJsonLd() {
         '@id': `${PAGE_URL}#software`,
         name: 'Kerala Sellers Admin Panel & Retail ERP Dashboard',
         applicationCategory: 'BusinessApplication',
-        operatingSystem: 'Web, Android, iOS',
+        operatingSystem: 'Web',
         description:
           'All-in-one seller admin panel and business management dashboard combining ecommerce store control, POS thermal billing, stock & supplier management, expense tracking, customer loyalty, and staff permissions.',
         url: PAGE_URL,
@@ -95,9 +95,9 @@ function SellerAdminPanelJsonLd() {
 }
 
 export const metadata = {
-  title: 'Seller Admin Panel: Ecommerce, POS Billing & Stock Dashboard | Kerala Sellers',
+  title: 'Kerala Sellers Dashboard & Seller Login | Store, POS and Stock',
   description:
-    'Manage your entire business from one 22-module Seller Admin Panel: ecommerce store, walk-in POS billing, stock & supplier ERP, expenses, loyalty & staff roles from ₹99/mo.',
+    'Already a Kerala Sellers merchant? Sign in to your seller admin or explore catalogue, orders, POS billing and inventory tools. Starter ₹99 per 30 days.',
   keywords: [
     'ecommerce admin panel',
     'seller admin panel kerala',
@@ -113,7 +113,7 @@ export const metadata = {
     languages: { 'en-IN': PAGE_URL, 'x-default': PAGE_URL },
   },
   openGraph: {
-    title: 'Seller Admin Panel & Complete Store Management Dashboard | Kerala Sellers',
+    title: 'Kerala Sellers Dashboard & Seller Login',
     description:
       '22 integrated tools in one Seller Admin Panel: Ecommerce storefront, POS billing, stock history, suppliers, purchases, expenses, loyalty & staff roles.',
     url: PAGE_URL,
@@ -123,7 +123,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Seller Admin Panel — Ecommerce, Billing & Stock Dashboard | Kerala Sellers',
+    title: 'Kerala Sellers Dashboard & Seller Login',
     description: 'Run your online store, counter billing, inventory, expenses, and staff from one admin panel.',
   },
   robots: { index: true, follow: true },

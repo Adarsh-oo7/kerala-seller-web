@@ -208,14 +208,14 @@ export const FOR_PAGES = {
   'home-businesses': {
     slug: 'home-businesses',
     meta: {
-      title: 'Sell Products from Home in Kerala | Online Store from ₹99',
+      title: 'Online Home Business Ideas in Kerala | Sell from Home',
       description:
-        'Sell home-baked goods, tailoring, crafts or resale products online in Kerala. Free seller registration; own store from ₹99 per 30 days for 20 products. 0% platform commission.',
+        'Start an online home business in Kerala: bakery, crafts, clothing or reselling. Compare ideas, prepare a small catalogue and activate a store from ₹99 per 30 days.',
     },
     hero: {
       badge: '🏠 For Home Businesses & Direct Selling',
-      h1: ['Sell Products from Home ', 'in Kerala'],
-      sub: 'Running a home bakery, direct selling, tailoring, or selling handmade goods? Kerala Sellers gives your home business a professional online store without renting a shop, building a website, or paying platform commission.',
+      h1: ['Start an Online Home Business ', 'in Kerala'],
+      sub: 'Have a product you can make or source? Explore practical ideas for starting an online business from home in Kerala, then create a catalogue to share with local buyers. Start with a small selection and set prices you can fulfil profitably.',
       pills: ['✓ Sell from home', '✓ Store from ₹99', '✓ UPI payments', '✓ 0% commission'],
     },
     stats: [
@@ -240,27 +240,28 @@ export const FOR_PAGES = {
     ],
     guide: {
       eyebrow: 'HOME BUSINESS IDEAS IN KERALA',
-      title: 'Home Based Business Ideas That Sell Well in Kerala',
-      lead: 'Popular low-investment businesses Kerala sellers already run from home. Each one works with a store link shared on WhatsApp and Instagram.',
+      title: 'Six Online Home Business Ideas in Kerala',
+      lead: 'Examples to evaluate with your own skills, budget, local demand and delivery limits. None guarantees sales or profit. Use a store link to share your products on WhatsApp and Instagram.',
       items: [
         { title: 'Home Bakery & Cakes', desc: 'Birthday cakes, brownies, and plum cakes for Christmas. Set daily quantities so you never take more orders than your oven can handle. Check the applicable FSSAI registration or licence requirements before selling food.' },
-        { title: 'Pickles, Masala & Snacks', desc: 'Homemade achar, chammanthi podi, banana chips, and halwa sell all year to Keralites in Kerala and the Gulf. List each pack size as its own product.' },
+        { title: 'Pickles, Masala & Snacks', desc: 'Homemade achar, chammanthi podi, banana chips, and halwa are examples of products local buyers may look for. List each pack size as its own product.' },
         { title: 'Boutique & Tailoring', desc: 'Churidar stitching, kurtis, set mundu, and kids wear. Post new designs on Instagram and let customers order sizes directly from your store.' },
-        { title: 'Handmade Jewellery & Crafts', desc: 'Resin art, terracotta, thread bangles, and gift hampers. Good photos and a store link do the selling while you make the next piece.' },
+        { title: 'Handmade Jewellery & Crafts', desc: 'Resin art, terracotta, thread bangles, and gift hampers. Use clear photos, dimensions, materials, stock and care instructions so buyers can decide.' },
         { title: 'Plants & Terrace Garden', desc: 'Indoor plants, grow bags, seeds, and organic vegetables for local buyers. Use delivery zones to limit orders to your panchayat or district.' },
-        { title: 'Reselling From Home', desc: 'Sell sarees, cosmetics, or home products sourced from a supplier. Add their catalogue to your own store and keep the full margin.' },
+        { title: 'Reselling From Home', desc: 'Sell sarees, cosmetics, or home products sourced from a supplier. Confirm the supplier’s permission, actual stock, cost and returns policy before listing products.' },
       ],
     },
     faqs: [
-      { q: 'What is the best home based business in Kerala to start with low investment?', a: 'The easiest are the ones that use skills you already have: a home bakery, pickles and snacks, tailoring, handmade crafts, or reselling. Start with a few products, share your Kerala Sellers store link on WhatsApp and Instagram, and add more as orders grow. Plans start at ₹99/month with no commission.' },
+      { q: 'What is the best home based business in Kerala to start with low investment?', a: 'Start with skills you already have and products you can fulfil reliably: bakery items, snacks, tailoring, crafts or lawful resale products. Price a small trial catalogue including packaging, delivery and fees, then test demand locally before expanding. Starter store activation is ₹99 per 30 days for up to 20 products; 0% platform commission, with other charges separate.' },
       { q: 'Veetil ninnu business online aakkan enthu cheyyanam?', a: 'Register on Kerala Sellers with your phone number, add your shop name and logo, upload your products with photos and prices, and share your store link on Instagram and WhatsApp. Complete plan and payment setup requirements before going live.' },
-      { q: 'Can direct sellers and resellers in Kerala use Kerala Sellers?', a: 'Yes. Kerala Sellers is built for direct sellers, resellers, and home entrepreneurs across Kerala. You can upload products, share your store link in WhatsApp groups and Instagram, and take online payments with zero marketplace commission.' },
+      { q: 'Can direct sellers and resellers in Kerala use Kerala Sellers?', a: 'Yes, for direct sale of your own or lawfully sourced physical products. Kerala Sellers provides catalogue, order and billing tools; it is not a direct-selling recruitment, multilevel marketing or guaranteed earnings programme.' },
       { q: 'I am a home baker — can I take pre-orders and limit quantities?', a: 'Set available quantities per product and update stock as you reach capacity. State the lead time and confirm requested dates or custom details directly; this is not an automatic appointment calendar.' },
       { q: 'Do I need a FSSAI license or any registration to sell food online?', a: 'An account is not a food business licence. Before selling food, check the registration or licensing requirements applicable to your business through the official FSSAI FoSCoS website, and comply with local requirements.' },
       { q: 'Can I set different prices for different customer groups?', a: 'Currently each product has one price. You can create multiple product listings for different variants or package sizes at different price points.' },
       { q: 'What happens if a customer orders and I cannot fulfil it?', a: 'You can cancel orders from your dashboard and initiate a refund through Razorpay. It is best to set accurate stock quantities to avoid this — but the option is there.' },
     ],
     links: [
+      { href: '/guides/price-products-online-kerala', label: 'Calculate your product price, costs and profit before selling' },
       { href: '/for/home-bakeries', label: 'Home bakery online store and order guide' },
       { href: '/for/boutiques', label: 'Online clothing store for boutique sellers' },
       { href: '/for/resellers', label: 'Resellers & Dropshipping' },
